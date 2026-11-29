@@ -1,0 +1,15 @@
+# 기사 전문·원문 캐시: 절대 커밋하지 않는다 (CLAUDE.md 2절)
+.cache/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Node / site
+node_modules/
+site/dist/
+site/.astro/
+site/src/generated/
+# OS / editor
+.DS_Store
+*.swp

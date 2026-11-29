@@ -1,0 +1,110 @@
+# 1차 자료 출처 목록
+#
+# 기사 서술을 원문과 대조하기 위한 곳들. 에이전트는 scripts/source.py로 원문을 내려받아
+# .cache/sources/에 두고 대조한다(원문 전체는 커밋하지 않는다. 발췌는 300자·5개 이내).
+#
+# domains는 클라우드 환경 네트워크 허용 목록(config/allowed-domains.txt) 생성에 쓰인다.
+# "*.go.kr"처럼 앞에 "*."을 붙이면 모든 하위 도메인을 허용한다(공식 문서 기준).
+
+sources:
+  - id: korea_kr
+    name: 정책브리핑(정부 부처 보도자료)
+    type: press_release
+    domains: [www.korea.kr, korea.kr]
+    how_to_find: "https://www.korea.kr/briefing/pressReleaseList.do 에서 날짜·부처로 찾는다. 부처 원문 PDF·HWP는 각 부처 사이트(*.go.kr)에 있다."
+
+  - id: gov_sites
+    name: 정부 부처·공공기관 누리집 전체
+    type: press_release
+    domains: ["*.go.kr"]
+    how_to_find: "부처 보도자료 원문, 대통령실 브리핑(www.president.go.kr), 통계청(kostat.go.kr) 등."
+
+  - id: assembly_bill
+    name: 국회 의안정보시스템
+    type: bill
+    domains: [likms.assembly.go.kr]
+    how_to_find: "https://likms.assembly.go.kr/bill/main.do 에서 의안명·의안번호로 검색. 제안이유·주요내용·심사경과가 있다."
+
+  - id: assembly_record
+    name: 국회 회의록
+    type: assembly_record
+    domains: [record.assembly.go.kr, open.assembly.go.kr, www.assembly.go.kr]
+    how_to_find: "https://record.assembly.go.kr 에서 회의일·위원회로 찾는다. 발언 인용은 회의록 원문과 글자 단위로 대조한다."
+
+  - id: law
+    name: 국가법령정보센터
+    type: law
+    domains: [www.law.go.kr]
+    how_to_find: "법령 조문·연혁. 기사가 '법에 따르면'이라고 할 때 해당 조문을 확인한다."
+
+  - id: scourt
+    name: 대법원 종합법률정보·판결서
+    type: court_ruling
+    domains: [glaw.scourt.go.kr, www.scourt.go.kr, portal.scourt.go.kr]
+    how_to_find: "대법원 판례는 glaw.scourt.go.kr. 하급심 판결문 인터넷 열람은 로그인이 필요해 접근 불가일 수 있다(그러면 status: inaccessible)."
+
+  - id: ccourt
+    name: 헌법재판소
+    type: constitutional_court
+    domains: [www.ccourt.go.kr, search.ccourt.go.kr]
+    how_to_find: "결정문 전문은 search.ccourt.go.kr. 선고 당일 보도자료는 www.ccourt.go.kr."
+
+  - id: dart
+    name: DART 전자공시
+    type: disclosure
+    domains: [dart.fss.or.kr, opendart.fss.or.kr]
+    how_to_find: "기업 공시 원문. 기사 속 실적·지분·거래 수치를 공시와 대조한다."
+
+  - id: kosis
+    name: KOSIS 국가통계포털
+    type: statistics
+    domains: [kosis.kr, www.kosis.kr]
+    how_to_find: "통계표 원자료. 기준 시점·단위·계절조정 여부를 반드시 확인한다."
+
+  - id: bok
+    name: 한국은행·ECOS
+    type: statistics
+    domains: [www.bok.or.kr, ecos.bok.or.kr]
+    how_to_find: "통화정책 결정문, 보도자료, ECOS 시계열."
+
+  - id: data_go_kr
+    name: 공공데이터포털
+    type: statistics
+    domains: [www.data.go.kr]
+    how_to_find: "공공기관 원자료."
+
+  - id: nec
+    name: 중앙선거관리위원회
+    type: election
+    domains: [www.nec.go.kr, info.nec.go.kr]
+    how_to_find: "선거 결과·정치자금·여론조사 등록 현황(여론조사 기사는 nesdc.go.kr 중앙선거여론조사심의위원회 등록 내용과 대조)."
+
+  - id: nesdc
+    name: 중앙선거여론조사심의위원회
+    type: statistics
+    domains: [www.nesdc.go.kr]
+    how_to_find: "여론조사 기사의 표본·오차·질문지 원문."
+
+  - id: kci
+    name: 한국학술지인용색인(KCI)
+    type: paper
+    domains: [www.kci.go.kr]
+    how_to_find: "국내 논문 원문·초록."
+
+  - id: parties
+    name: 주요 정당 공식 누리집(논평·브리핑 원문)
+    type: official_statement
+    domains: [theminjoo.kr, www.theminjoo.kr, www.peoplepowerparty.kr, peoplepowerparty.kr, rebuildingkoreaparty.kr, www.rebuildingkoreaparty.kr, www.reformparty.kr, www.justice21.org, www.basicincomeparty.kr, www.jinboparty.com]
+    how_to_find: "정당 대변인 논평 원문. 'A당은 ~라고 밝혔다'를 원문과 대조한다."
+
+  - id: foreign_official
+    name: 외국 정부·국제기구 공식 자료(국제 이슈용)
+    type: foreign_official
+    domains: [www.whitehouse.gov, www.state.gov, www.mofa.go.jp, www.kantei.go.jp, www.fmprc.gov.cn, www.un.org, press.un.org, www.iaea.org, www.imf.org, www.worldbank.org, www.oecd.org, www.wto.org]
+    how_to_find: "당사국 정부 발표·국제기구 문서 원문."
+
+  - id: other_research
+    name: 국책·민간 연구기관 보고서
+    type: paper
+    domains: [www.kdi.re.kr, www.kiep.go.kr, www.kli.re.kr, www.kipf.re.kr, www.krihs.re.kr, www.kinu.or.kr, www.kiet.re.kr, www.nars.go.kr]
+    how_to_find: "KDI·노동연구원·통일연구원·국회입법조사처(nars.go.kr) 등 보고서."

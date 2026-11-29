@@ -1,0 +1,366 @@
+{
+  "outlets": {
+    "chosun": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 290,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "joongang": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 239,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "donga": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 194,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "hani": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 139,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User, Claude-Code"
+    },
+    "khan": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 49,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "hankookilbo": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 397,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "kmib": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 96,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "seoul": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 410,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "segye": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 95,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "munhwa": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 448,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "mk": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 103,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "hankyung": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 190,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "sedaily": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 204,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "sbs": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 110,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "jtbc": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 73,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "ytn": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 920,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "tvchosun": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 50,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "ichannela": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 119,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "mbn": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 30,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "yna": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 405,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "newsis": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 175,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "news1": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 44,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "ohmynews": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 32,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "pressian": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 25,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "nocutnews": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 21,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "dailian": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 634,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "newstapa": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 3,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "bbc": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 20,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200"
+    },
+    "nyt": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 12,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User"
+    },
+    "japantimes": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 23,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "metadata_only",
+      "text_access_reason": "robots는 허용하나 샘플 기사 HTTP 403(봇 차단 추정, 우회하지 않음)"
+    },
+    "guardian": {
+      "last_collect_at": "2026-11-29T21:40:27+09:00",
+      "last_collect_new": 8,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "consecutive_collect_failures": 0,
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "ok",
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User"
+    },
+    "kbs": {
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "inactive"
+    },
+    "mbc": {
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "inactive"
+    },
+    "reuters": {
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "inactive"
+    },
+    "ap": {
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "inactive"
+    },
+    "nhk": {
+      "doctor_at": "2026-11-29T21:28:23+09:00",
+      "doctor_status": "inactive"
+    }
+  },
+  "primary_sources": {}
+}

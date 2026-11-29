@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oversee.schemas/queue.schema.json",
+  "title": "OverseeQueue",
+  "description": "사용자 분석 요청 큐 data/queue.json. 사용자는 requests 배열 끝에 {\"url\": \"...\"}만 추가하면 된다. 나머지 필드는 에이전트가 채운다.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["requests"],
+  "properties": {
+    "requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url"],
+        "properties": {
+          "url": { "type": "string", "pattern": "^https?://", "maxLength": 800 },
+          "note": { "type": "string", "maxLength": 300 },
+          "requested_at": { "type": "string", "maxLength": 40 },
+          "status": { "enum": ["queued", "processing", "done", "rejected", "failed"] },
+          "event_id": { "type": "string", "maxLength": 80 },
+          "processed_at": { "type": "string", "maxLength": 40 },
+          "message": { "type": "string", "maxLength": 400 },
+          "source": { "enum": ["queue_edit", "issue"] },
+          "issue_number": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

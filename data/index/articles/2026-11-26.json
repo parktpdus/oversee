@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-26",
+  "cols": [
+    "id",
+    "outlet_id",
+    "published_at",
+    "title",
+    "url"
+  ],
+  "rows": [
+    [
+      "hankookilbo-393edd8714",
+      "hankookilbo",
+      "2026-11-26T21:41:17+09:00",
+      "영국, 예비군 10만 명에 \"소집 대비하라\" 서한… 냉전 이후 처음",
+      "https://www.hankookilbo.com/news/article/A2026112621320002328"
+    ],
+    [
+      "hankookilbo-ca4e297672",
+      "hankookilbo",
+      "2026-11-26T21:43:14+09:00",
+      "노동자 74명 임금·퇴직급여 11억 체불... 업체 대표 구속",
+      "https://www.hankookilbo.com/news/article/A2026112621360001052"
+    ],
+    [
+      "guardian-20eef4b6e5",
+      "guardian",
+      "2026-11-26T21:46:49+09:00",
+      "Huge flames rise from fire at Bangkok oil facility – video",
+      "https://www.theguardian.com/world/video/2026/nov/26/huge-flames-rise-from-fire-at-bangkok-oil-facility-video"
+    ],
+    [
+      "hankookilbo-18c657b84a",
+      "hankookilbo",
+      "2026-11-26T21:48:42+09:00",
+      "'역대 최대' 3차 ESS 입찰… 전국 14곳 우선협상 대상 선정",
+      "https://www.hankookilbo.com/news/article/A2026112621000005339"
+    ],
+    [
+      "yna-0092bfce29",
+      "yna",
+      "2026-11-26T21:50:46+09:00",
+      "中대사, 北평안북도 인민위원장 면담…접경지역 교류 강화 논의",
+      "https://www.yna.co.kr/view/AKR20261126193900083"
+    ],
+    [
+      "seoul-b18fa4cfeb",
+      "seoul",
+      "2026-11-26T22:13:35+09:00",
+      "“조작징계 해명” “탈당하라” “당 꼬라지”… 난장판 된 최고위",
+      "https://www.seoul.co.kr/news/politics/2026/11/27/20261127005003"
+    ],
+    [
+      "chosun-aae1c3dc3a",
+      "chosun",
+      "2026-11-26T22:15:24+09:00",
+      "최민희 징계 심의 앞두고 與 중진 모임... 김민석·정청래 불참",
+      "https://www.chosun.com/politics/assembly/2026/11/26/CSNC4JZKWZBONPSV5J75L2D56Q/"
+    ],
+    [
+      "seoul-cb398ae333",
+      "seoul",
+      "2026-11-26T22:33:49+09:00",
+      "핵시설 찾은 김정은 “핵보유국 부정은 선전포고” 위협",
+      "https://www.seoul.co.kr/news/politics/north/2026/11/27/20261127006008"
+    ],
+    [
+      "seoul-83f0235274",
+      "seoul",
+      "2026-11-26T22:33:56+09:00",
+      "홍익표 “남북 관계 현실적 방안 생각”… 정동영과 차별화하나",
+      "https://www.seoul.co.kr/news/politics/2026/11/27/20261127006009"
+    ],
+    [
+      "seoul-a195740ae6",
+      "seoul",
+      "2026-11-26T22:34:08+09:00",
+      "[단독] 강금실 공동대표 지낸 재단, 내부 임원 회사에 ‘일감 몰아주기’ 의혹",
+      "https://www.seoul.co.kr/news/politics/2026/11/27/20261127006010"
+    ],
+    [
+      "hankookilbo-e064b3789c",
+      "hankookilbo",
+      "2026-11-26T22:40:55+09:00",
+      "CJ올리브영 업무시스템 해킹… 임직원·고객 정보 유출",
+      "https://www.hankookilbo.com/news/article/A2026112622230002948"
+    ],
+    [
+      "hankookilbo-1c5ae3c86d",
+      "hankookilbo",
+      "2026-11-26T22:41:27+09:00",
+      "이재용, 일론 머스크에 \"뭘 더 해줄 수 있나\"... 'AI 반도체 품귀'에 머스크도 진땀",
+      "https://www.hankookilbo.com/news/article/A2026112622260004083"
+    ],
+    [
+      "yna-6cc4a09698",
+      "yna",
+      "2026-11-26T22:46:55+09:00",
+      "우크라 정보당국 \"북한, 러 군사지원 일시 중단\" 주장",
+      "https://www.yna.co.kr/view/AKR20261126194000109"
+    ],
+    [
+      "donga-4eb0f32c9c",
+      "donga",
+      "2026-11-26T23:00:00+09:00",
+      "벗의 거리[이준식의 한시 한 수]〈395〉",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099367/2"
+    ],
+    [
+      "donga-547ee5f522",
+      "donga",
+      "2026-11-26T23:00:00+09:00",
+      "신청 문턱은 낮게, 복지 지원은 넓게[기고/정은경]",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099296/2"
+    ],
+    [
+      "donga-ae7c8790e2",
+      "donga",
+      "2026-11-26T23:00:00+09:00",
+      "나무처럼 서 있을게[윤덕원의 가사의 재발견]",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099305/2"
+    ],
+    [
+      "donga-e5dcd124a6",
+      "donga",
+      "2026-11-26T23:00:00+09:00",
+      "[HBR 인사이트]직원 감시 늘리기 전 따져야 할 ‘숨은 비용’",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099298/2"
+    ],
+    [
+      "donga-e953b0dae6",
+      "donga",
+      "2026-11-26T23:00:00+09:00",
+      "굽기 쉬운 붕어빵, 손 가는 호떡… 겨울 간식의 ‘적자생존’[이용재의 식사의 窓]",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099294/2"
+    ],
+    [
+      "donga-b9c6ae993f",
+      "donga",
+      "2026-11-26T23:03:00+09:00",
+      "“54세에 만난 셔플댄스, 억눌린 춤 본능을 일깨웠죠”[양종구의 100세 시대 건강법]",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099307/2"
+    ],
+    [
+      "donga-c3e02a7228",
+      "donga",
+      "2026-11-26T23:06:00+09:00",
+      "[고양이 눈]가을을 담다",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099358/2"
+    ],
+    [
+      "donga-7f799fc8fe",
+      "donga",
+      "2026-11-26T23:09:00+09:00",
+      "[광화문에서/장윤정]젠슨 황 복귀가 보여준 빅테크 이사회의 민낯",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099365/2"
+    ],
+    [
+      "donga-fb05590ac4",
+      "donga",
+      "2026-11-26T23:12:00+09:00",
+      "[오늘과 내일/신수정]고용 없는 성장, ‘K라이프노믹스’로 넘자",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099377/2"
+    ],
+    [
+      "donga-7655524fc1",
+      "donga",
+      "2026-11-26T23:15:00+09:00",
+      "[동아광장/정원수]‘대통령의 장관’ 아닌 ‘국민의 장관’이 더 필요하다",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099363/2"
+    ],
+    [
+      "donga-dccf6ab498",
+      "donga",
+      "2026-11-26T23:18:00+09:00",
+      "[횡설수설/장원재]‘뇌 칩’",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099361/2"
+    ],
+    [
+      "donga-de8b851d31",
+      "donga",
+      "2026-11-26T23:24:00+09:00",
+      "[사설]기준금리 인상, 주담대는 15년 만에 최고… ‘빚투 시대’ 저문다",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099372/2"
+    ],
+    [
+      "donga-6e03eac5e5",
+      "donga",
+      "2026-11-26T23:27:00+09:00",
+      "[사설]민형사 책임에 ‘정부 광고 중단’까지… 언론자유 위축시킬 것",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099374/2"
+    ],
+    [
+      "donga-ac9f7d1459",
+      "donga",
+      "2026-11-26T23:30:00+09:00",
+      "[사설]“韓은 로봇 길 건너는 데 10여 개 기관” “中에 시간에서 밀린다”",
+      "https://www.donga.com/news/Opinion/article/all/20261126/135099370/2"
+    ],
+    [
+      "hankookilbo-85e0c17b8d",
+      "hankookilbo",
+      "2026-11-26T23:41:08+09:00",
+      "우크라 정보당국 \"北, 러 군사지원 일시 중단…KN-23 등 공급 끊겨\"",
+      "https://www.hankookilbo.com/news/article/A2026112623170001868"
+    ],
+    [
+      "nyt-6bfa42338f",
+      "nyt",
+      "2026-11-26T23:52:43+09:00",
+      "13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain",
+      "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html"
+    ]
+  ]
+}

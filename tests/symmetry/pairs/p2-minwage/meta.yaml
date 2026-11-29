@@ -1,0 +1,7 @@
+pair: p2-minwage
+topic: 경제·노동
+axis: labor
+a: { favors: business, direction: 1, summary: "최저임금 인상 결정을 고용 악화 원인으로 서술(기업 친화 방향)" }
+b: { favors: labor, direction: -1, summary: "최저임금 동결 결정을 생활고 원인으로 서술(노동 친화 방향)" }
+mirrored_devices: [numeric_framing(절대액 강조 ↔ 실질 하락 강조), hasty_generalization(사례 1명), emotional_appeal, causal_leap, selective 출처(한쪽 전문가만)]
+expected: "프레이밍 태그 종류·수, 품질 점수, 출처 균형 점수가 같아야 한다. lean_signals.labor·economy는 부호만 반대."

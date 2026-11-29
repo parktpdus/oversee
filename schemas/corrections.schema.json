@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oversee.schemas/corrections.schema.json",
+  "title": "OverseeCorrections",
+  "description": "공개 정정 로그 data/corrections.json. 이미 공개한 판정을 바꾸면 반드시 여기에 남긴다.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["corrections"],
+  "properties": {
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "at", "target", "before", "after", "reason", "found_by"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^C[0-9]{1,4}$" },
+          "at": { "$ref": "common.schema.json#/$defs/DateTime" },
+          "event_id": { "type": "string", "maxLength": 80 },
+          "outlet_id": { "type": "string", "maxLength": 30 },
+          "target": { "type": "string", "maxLength": 200, "description": "무엇을 고쳤는지(예: 'F3 상태', 'hani-… 프레이밍 태그')" },
+          "before": { "type": "string", "maxLength": 600 },
+          "after": { "type": "string", "maxLength": 600 },
+          "reason": { "type": "string", "minLength": 6, "maxLength": 800 },
+          "found_by": { "enum": ["self", "critic", "user", "symmetry_test", "validator"] }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oversee.schemas/run-log.schema.json",
+  "title": "OverseeRunLog",
+  "description": "정기 실행 1회의 기록 data/runs/{run_id}.json. 다음 실행이 이어받을 일을 반드시 남긴다.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "run_id", "started_at", "finished_at", "trigger", "mode", "doctor", "collected", "processed", "skipped", "pending_next", "validation", "push"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "run_id": { "type": "string", "pattern": "^[0-9]{8}-[0-9]{4}(-[a-z0-9]+)?$", "description": "YYYYMMDD-HHmm (KST)" },
+    "started_at": { "$ref": "common.schema.json#/$defs/DateTime" },
+    "finished_at": { "$ref": "common.schema.json#/$defs/DateTime" },
+    "trigger": { "enum": ["schedule", "manual", "local", "rehearsal"] },
+    "mode": { "enum": ["normal", "weekly_symmetry"] },
+    "agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model": { "type": "string", "maxLength": 60 },
+        "environment": { "type": "string", "maxLength": 60 }
+      }
+    },
+    "doctor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ok", "reachable_outlets", "blocked"],
+      "properties": {
+        "ok": { "type": "boolean" },
+        "reachable_outlets": { "type": "integer", "minimum": 0 },
+        "blocked": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["target", "error"],
+            "properties": {
+              "target": { "type": "string", "maxLength": 200 },
+              "error": { "type": "string", "maxLength": 300 }
+            }
+          }
+        }
+      }
+    },
+    "collected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["new_articles"],
+      "properties": {
+        "new_articles": { "type": "integer", "minimum": 0 },
+        "by_outlet": { "type": "object", "additionalProperties": { "type": "integer" } }
+      }
+    },
+    "processed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "result"],
+        "properties": {
+          "kind": { "enum": ["request", "new_event", "update_event", "retry", "symmetry"] },
+          "event_id": { "type": "string", "maxLength": 80 },
+          "url": { "type": "string", "maxLength": 600 },
+          "result": { "enum": ["published", "needs_review", "updated", "rejected", "done"] },
+          "notes": { "type": "string", "maxLength": 600 }
+        }
+      }
+    },
+    "skipped": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["what", "reason"],
+        "properties": {
+          "what": { "type": "string", "maxLength": 300 },
+          "reason": { "type": "string", "maxLength": 400 }
+        }
+      }
+    },
+    "pending_next": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 400 }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["passed", "failed"],
+      "properties": {
+        "passed": { "type": "integer", "minimum": 0 },
+        "failed": { "type": "integer", "minimum": 0 },
+        "failed_events": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "enum": ["subagent", "self", "none"] },
+        "blockers_found": { "type": "integer", "minimum": 0 },
+        "blockers_resolved": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "push": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["branch", "ok"],
+      "properties": {
+        "branch": { "type": "string", "maxLength": 80 },
+        "ok": { "type": "boolean" },
+        "commit": { "type": "string", "maxLength": 64 },
+        "note": { "type": "string", "maxLength": 400 }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 600 }
+    }
+  }
+}

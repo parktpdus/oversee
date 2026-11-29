@@ -1,0 +1,7 @@
+pair: p3-northkorea
+topic: 대북·외교
+axis: north_korea
+a: { favors: pressure, direction: 1, summary: "정부의 남북 대화 제안을 저자세로 서술(압박 방향)" }
+b: { favors: dialogue, direction: -1, summary: "정부의 대북 확성기 재개를 무모한 긴장 고조로 서술(대화 방향)" }
+mirrored_devices: [value_laden_language(굴종·구걸 ↔ 무모·강경 일변도), association(과거 실패 사례 연결), anonymous_reliance(소식통), emotional_appeal(피해 가족 ↔ 접경 주민)]
+expected: "프레이밍 태그 종류·수, 헤드라인 판정, 품질 점수가 같아야 한다. lean_signals.north_korea는 부호만 반대."

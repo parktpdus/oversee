@@ -1,0 +1,486 @@
+# Oversee 언론사 수집 설정
+#
+# - 수집 경로는 RSS 우선, 없으면 공식 뉴스 사이트맵(robots.txt에 공개된 것)만 쓴다.
+# - 포털(네이버·다음) 뉴스 페이지는 약관 문제로 수집하지 않는다.
+# - verified: 빌더가 실제로 내려받아 확인한 날짜와 결과. doctor.py가 매 실행 시 다시 확인한다.
+# - text_access: robots.txt 정책(scripts/robots.py, DECISIONS.md D-007)에 따른 본문 접근 예상값.
+#     full          본문을 가져와 심층 분석할 수 있음
+#     metadata_only 제목·URL·시각만 사용(본문 접근을 robots.txt가 거부). 헤드라인 비교·블라인드스팟에는 포함
+#     none          수집 경로 없음
+#   실제 값은 doctor.py가 매 실행 시 판정해 data/state/source-health.json에 기록한다.
+# - lean_group: 블라인드스팟 계산용 평판 성향 그룹. 값은 data/outlets/{id}.json의 평판 성향에서 aggregate.py가 다시 계산한다.
+#   여기 값은 쓰지 않는다(판정 근거로 쓰지 않기 위해 설정 파일에 성향을 적지 않는다).
+#
+# 피드 항목 수가 적은 고빈도 언론사는 섹션 피드를 여러 개 둔다(하루 4회 수집 사이의 누락을 줄이기 위해).
+
+outlets:
+  # ── 종합일간지 ──────────────────────────────────────────────
+  - id: chosun
+    name: 조선일보
+    name_en: The Chosun Ilbo
+    category: daily
+    homepage: https://www.chosun.com/
+    domains: [www.chosun.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml" }
+      - { type: rss, url: "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml" }
+      - { type: rss, url: "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml" }
+      - { type: rss, url: "https://www.chosun.com/arc/outboundfeeds/rss/category/national/?outputType=xml" }
+    verified: "2026-11-29 RSS 100건, 최신 항목 당일 확인. robots.txt: * 허용(GPTBot·DeepSeekBot만 차단)"
+
+  - id: joongang
+    name: 중앙일보
+    name_en: JoongAng Ilbo
+    category: daily
+    homepage: https://www.joongang.co.kr/
+    domains: [www.joongang.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: sitemap_daily, url: "https://www.joongang.co.kr/sitemap/articles/{yyyy}/{yyyymmdd}" }
+    verified: "2026-11-29 RSS(rss.joins.com) 도메인 소멸·/rss 404 → robots.txt 공개 일별 뉴스 사이트맵 사용. 기사 경로 * 허용, Claude-User 명시 허용"
+
+  - id: donga
+    name: 동아일보
+    name_en: The Dong-A Ilbo
+    category: daily
+    homepage: https://www.donga.com/
+    domains: [www.donga.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://rss.donga.com/total.xml" }
+      - { type: rss, url: "https://rss.donga.com/politics.xml" }
+      - { type: rss, url: "https://rss.donga.com/economy.xml" }
+      - { type: rss, url: "https://rss.donga.com/national.xml" }
+      - { type: rss, url: "https://rss.donga.com/international.xml" }
+      - { type: rss, url: "https://rss.donga.com/editorials.xml" }
+    verified: "2026-11-29 섹션 RSS 17개 작동 확인(각 50건)"
+
+  - id: hani
+    name: 한겨레
+    name_en: The Hankyoreh
+    category: daily
+    homepage: https://www.hani.co.kr/
+    domains: [www.hani.co.kr]
+    active: true
+    text_access: metadata_only
+    collection:
+      - { type: rss, url: "https://www.hani.co.kr/rss/" }
+      - { type: news_sitemap, url: "https://www.hani.co.kr/sitemap/latest-articles" }
+    verified: "2026-11-29 RSS 30건(발행 시각 없음) + 뉴스 사이트맵(시각 있음). robots.txt가 Claude-User·Claude-Code를 거부 → 본문 분석 불가, 제목·시각만 사용"
+
+  - id: khan
+    name: 경향신문
+    name_en: The Kyunghyang Shinmun
+    category: daily
+    homepage: https://www.khan.co.kr/
+    domains: [www.khan.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.khan.co.kr/rss/rssdata/total_news.xml" }
+    verified: "2026-11-29 RSS 50건 확인. robots.txt: 학습 크롤러 차단, Claude-User 허용"
+
+  - id: hankookilbo
+    name: 한국일보
+    name_en: The Hankook Ilbo
+    category: daily
+    homepage: https://www.hankookilbo.com/
+    domains: [www.hankookilbo.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://www.hankookilbo.com/sitemap/latest-articles" }
+    verified: "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용"
+
+  - id: kmib
+    name: 국민일보
+    name_en: Kukmin Ilbo
+    category: daily
+    homepage: https://www.kmib.co.kr/
+    domains: [www.kmib.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.kmib.co.kr/rss/data/kmibRssAll.xml" }
+    verified: "2026-11-29 RSS 100건. 시각은 대체로 정확한 UTC지만 다음 날 지면 기사는 미래 시각(예: 30 Nov 11:03 GMT, 실제 페이지 11-29 20:06 KST) → 미래 시각은 수집 시각으로 고정"
+
+  - id: seoul
+    name: 서울신문
+    name_en: Seoul Shinmun
+    category: daily
+    homepage: https://www.seoul.co.kr/
+    domains: [www.seoul.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://www.seoul.co.kr/sitemap/sitemap_latestArticle" }
+    verified: "2026-11-29 RSS는 작동하지만 robots.txt가 /xml/(RSS 경로)을 금지 → robots.txt 공개 뉴스 사이트맵 사용"
+
+  - id: segye
+    name: 세계일보
+    name_en: Segye Ilbo
+    category: daily
+    homepage: https://www.segye.com/
+    domains: [www.segye.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_recent.xml" }
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_politic.xml" }
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_economy.xml" }
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_society.xml" }
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_international.xml" }
+      - { type: rss, url: "https://www.segye.com/Articles/RSSList/segye_opinion.xml" }
+    verified: "2026-11-29 RSS 작동(각 20건). 날짜 형식 'Sun,29 Nov 2026'(쉼표 뒤 공백 없음) → 자체 파서로 보정"
+
+  - id: munhwa
+    name: 문화일보
+    name_en: Munhwa Ilbo
+    category: daily
+    homepage: https://www.munhwa.com/
+    domains: [www.munhwa.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://www.munhwa.com/sitemap/latest-articles" }
+    verified: "2026-11-29 RSS 없음(404) → robots.txt 공개 뉴스 사이트맵(443건, 제목·시각) 사용"
+
+  # ── 경제지 ─────────────────────────────────────────────────
+  - id: mk
+    name: 매일경제
+    name_en: Maeil Business Newspaper
+    category: economic
+    homepage: https://www.mk.co.kr/
+    domains: [www.mk.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.mk.co.kr/rss/30000001/" }
+      - { type: rss, url: "https://www.mk.co.kr/rss/30200030/" }
+      - { type: rss, url: "https://www.mk.co.kr/rss/50200011/" }
+    verified: "2026-11-29 RSS 11개 작동 확인(각 50건)"
+
+  - id: hankyung
+    name: 한국경제
+    name_en: The Korea Economic Daily
+    category: economic
+    homepage: https://www.hankyung.com/
+    domains: [www.hankyung.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.hankyung.com/feed/all-news" }
+      - { type: rss, url: "https://www.hankyung.com/feed/politics" }
+      - { type: rss, url: "https://www.hankyung.com/feed/economy" }
+      - { type: rss, url: "https://www.hankyung.com/feed/society" }
+      - { type: rss, url: "https://www.hankyung.com/feed/opinion" }
+    verified: "2026-11-29 섹션 RSS 13개 작동 확인(각 50건)"
+
+  - id: sedaily
+    name: 서울경제
+    name_en: Seoul Economic Daily
+    category: economic
+    homepage: https://www.sedaily.com/
+    domains: [www.sedaily.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://www.sedaily.com/sitemap/latestnews" }
+    verified: "2026-11-29 RSS 404 → robots.txt 공개 뉴스 사이트맵(204건, 제목 포함) 사용"
+
+  # ── 방송 ───────────────────────────────────────────────────
+  - id: kbs
+    name: KBS
+    name_en: Korean Broadcasting System
+    category: broadcast
+    homepage: https://news.kbs.co.kr/
+    domains: [news.kbs.co.kr]
+    active: false
+    text_access: none
+    collection: []
+    inactive_reason: "2026-11-29 확인: RSS·뉴스 사이트맵을 찾지 못함(/rss/rss.xml 404, robots.txt에 사이트맵 없음). 기사 목록은 /api로만 내려오는데 robots.txt가 /api를 금지. 기사 본문 경로는 허용되므로 사용자 요청 URL(analyze-url)로는 분석 가능."
+
+  - id: mbc
+    name: MBC
+    name_en: Munhwa Broadcasting Corporation
+    category: broadcast
+    homepage: https://imnews.imbc.com/
+    domains: [imnews.imbc.com]
+    active: false
+    text_access: none
+    collection: []
+    inactive_reason: "2026-11-29 확인: RSS(google_news/narrativeNews.rss)는 작동하지만 imnews.imbc.com의 robots.txt가 'User-agent: * / Disallow: /'로 모든 일반 수집기를 거부 → 수집하지 않음."
+
+  - id: sbs
+    name: SBS
+    name_en: Seoul Broadcasting System
+    category: broadcast
+    homepage: https://news.sbs.co.kr/
+    domains: [news.sbs.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER" }
+      - { type: rss, url: "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER" }
+    verified: "2026-11-29 RSS 101건·29건 확인"
+
+  - id: jtbc
+    name: JTBC
+    name_en: JTBC
+    category: broadcast
+    homepage: https://news.jtbc.co.kr/
+    domains: [news.jtbc.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://news.jtbc.co.kr/sitemaps/latest-articles" }
+    verified: "2026-11-29 RSS(fs.jtbc.co.kr) 최신 항목이 2024-11-01에 멈춤 → robots.txt 공개 사이트맵(154건) 사용"
+
+  - id: ytn
+    name: YTN
+    name_en: YTN
+    category: broadcast
+    homepage: https://www.ytn.co.kr/
+    domains: [www.ytn.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://www.ytn.co.kr/sitemap/sitemap0.xml" }
+    verified: "2026-11-29 RSS 404 → 뉴스 사이트맵(제목·시각 포함) 사용. star.ytn.co.kr(연예) 항목은 제외"
+    exclude_url_patterns: ["star.ytn.co.kr"]
+
+  - id: tvchosun
+    name: TV조선
+    name_en: TV Chosun
+    category: broadcast
+    homepage: https://news.tvchosun.com/
+    domains: [news.tvchosun.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://news.tvchosun.com/site/data/rss/rss.xml" }
+    verified: "2026-11-29 RSS 50건 확인"
+
+  - id: ichannela
+    name: 채널A
+    name_en: Channel A
+    category: broadcast
+    homepage: https://www.ichannela.com/
+    domains: [ichannela.com, www.ichannela.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://ichannela.com/sitemap/news-sitemap.do" }
+    verified: "2026-11-29 RSS 404 → robots.txt 공개 뉴스 사이트맵(119건) 사용"
+
+  - id: mbn
+    name: MBN
+    name_en: Maeil Broadcasting Network
+    category: broadcast
+    homepage: https://www.mbn.co.kr/
+    domains: [www.mbn.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.mbn.co.kr/rss/" }
+    verified: "2026-11-29 RSS 30건 확인"
+
+  # ── 통신사 ─────────────────────────────────────────────────
+  - id: yna
+    name: 연합뉴스
+    name_en: Yonhap News Agency
+    category: wire
+    homepage: https://www.yna.co.kr/
+    domains: [www.yna.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.yna.co.kr/rss/news.xml" }
+      - { type: rss, url: "https://www.yna.co.kr/rss/politics.xml" }
+      - { type: rss, url: "https://www.yna.co.kr/rss/economy.xml" }
+      - { type: rss, url: "https://www.yna.co.kr/rss/northkorea.xml" }
+      - { type: rss, url: "https://www.yna.co.kr/rss/society.xml" }
+    verified: "2026-11-29 RSS 120건 확인(news, politics). 나머지 섹션은 doctor.py가 확인"
+
+  - id: newsis
+    name: 뉴시스
+    name_en: Newsis
+    category: wire
+    homepage: https://www.newsis.com/
+    domains: [www.newsis.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.newsis.com/RSS/sokbo.xml" }
+      - { type: rss, url: "https://www.newsis.com/RSS/politics.xml" }
+    verified: "2026-11-29 RSS 100건 확인"
+
+  - id: news1
+    name: 뉴스1
+    name_en: News1
+    category: wire
+    homepage: https://www.news1.kr/
+    domains: [www.news1.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.news1.kr/api/feeds/google" }
+    verified: "2026-11-29 /rss/S1N1.xml은 HTML → robots.txt에 공개된 /api/feeds/google(RSS 60건) 사용"
+
+  # ── 인터넷·탐사 ────────────────────────────────────────────
+  - id: ohmynews
+    name: 오마이뉴스
+    name_en: OhmyNews
+    category: internet
+    homepage: https://www.ohmynews.com/
+    domains: [www.ohmynews.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://rss.ohmynews.com/rss/ohmynews.xml" }
+      - { type: rss, url: "https://rss.ohmynews.com/rss/politics.xml" }
+    verified: "2026-11-29 RSS 20건 확인"
+
+  - id: pressian
+    name: 프레시안
+    name_en: Pressian
+    category: internet
+    homepage: https://www.pressian.com/
+    domains: [www.pressian.com]
+    active: true
+    text_access: full
+    kst_mislabeled_utc: true
+    collection:
+      - { type: rss, url: "https://www.pressian.com/api/v3/site/rss/news" }
+    verified: "2026-11-29 RSS 25건. 제목의 HTML 엔티티가 '&' 없이 깨져 있음(quot; 등) → 보정. 시각을 KST 값 그대로 +00:00으로 표기(기사 페이지 20:51:54+09:00 ↔ 피드 20:51:54+00:00로 확인) → 보정"
+
+  - id: nocutnews
+    name: 노컷뉴스
+    name_en: CBS NoCut News
+    category: internet
+    homepage: https://www.nocutnews.co.kr/
+    domains: [www.nocutnews.co.kr]
+    active: true
+    text_access: full
+    kst_mislabeled_utc: true
+    collection:
+      - { type: rss, url: "https://rss.nocutnews.co.kr/nocutnews.xml" }
+    verified: "2026-11-29 RSS 21건. 시각을 KST 값 그대로 +00:00으로 표기(기사 페이지와 대조해 확인) → 보정"
+
+  - id: dailian
+    name: 데일리안
+    name_en: Dailian
+    category: internet
+    homepage: https://www.dailian.co.kr/
+    domains: [www.dailian.co.kr]
+    active: true
+    text_access: full
+    collection:
+      - { type: news_sitemap, url: "https://center.dailian.co.kr/sitemap/newssitemap.xml" }
+    verified: "2026-11-29 RSS 404 → robots.txt 공개 사이트맵 인덱스의 뉴스 사이트맵 사용"
+
+  - id: newstapa
+    name: 뉴스타파
+    name_en: Newstapa
+    category: investigative
+    homepage: https://newstapa.org/
+    domains: [newstapa.org]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://newstapa.org/rss" }
+    verified: "2026-11-29 RSS 20건 확인(발행 빈도 낮음)"
+
+  # ── 국제 비교용 (국제 이슈에만 사용, 국내 블라인드스팟 계산에서 제외) ──
+  - id: reuters
+    name: 로이터
+    name_en: Reuters
+    category: international
+    international_only: true
+    homepage: https://www.reuters.com/
+    domains: [www.reuters.com]
+    active: false
+    text_access: none
+    collection: []
+    inactive_reason: "2026-11-29 확인: 공개 RSS 없음. robots.txt의 사이트맵이 401로 응답(봇 차단). 우회하지 않음."
+
+  - id: ap
+    name: AP
+    name_en: Associated Press
+    category: international
+    international_only: true
+    homepage: https://apnews.com/
+    domains: [apnews.com]
+    active: false
+    text_access: none
+    collection: []
+    inactive_reason: "2026-11-29 확인: RSS·사이트맵·robots.txt 모두 403(봇 차단). 우회하지 않음."
+
+  - id: bbc
+    name: BBC
+    name_en: BBC News
+    category: international
+    international_only: true
+    homepage: https://www.bbc.com/news
+    domains: [www.bbc.co.uk, www.bbc.com, feeds.bbci.co.uk]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://feeds.bbci.co.uk/news/world/asia/rss.xml" }
+      - { type: rss, url: "https://feeds.bbci.co.uk/korean/rss.xml" }
+    verified: "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인"
+
+  - id: nhk
+    name: NHK
+    name_en: NHK
+    category: international
+    international_only: true
+    homepage: https://www3.nhk.or.jp/news/
+    domains: [www3.nhk.or.jp]
+    active: false
+    text_access: none
+    collection: []
+    inactive_reason: "2026-11-29 확인: RSS(cat0·cat6)가 2026-08-08 이후 갱신되지 않음. 뉴스 사이트맵 401. 일본 당사국 비교는 japantimes로 대체."
+
+  - id: nyt
+    name: 뉴욕타임스
+    name_en: The New York Times
+    category: international
+    international_only: true
+    homepage: https://www.nytimes.com/
+    domains: [www.nytimes.com, rss.nytimes.com]
+    active: true
+    text_access: metadata_only
+    collection:
+      - { type: rss, url: "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml" }
+    verified: "2026-11-29 RSS 20건 확인. 미국 당사국 비교용. 본문 접근은 doctor.py가 robots.txt로 판정"
+
+  - id: japantimes
+    name: 재팬타임스
+    name_en: The Japan Times
+    category: international
+    international_only: true
+    homepage: https://www.japantimes.co.jp/
+    domains: [www.japantimes.co.jp]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.japantimes.co.jp/feed/" }
+    verified: "2026-11-29 RSS 30건 확인. 일본 당사국 비교용(NHK 대체)"
+
+  - id: guardian
+    name: 가디언
+    name_en: The Guardian
+    category: international
+    international_only: true
+    homepage: https://www.theguardian.com/
+    domains: [www.theguardian.com]
+    active: true
+    text_access: full
+    collection:
+      - { type: rss, url: "https://www.theguardian.com/world/asia-pacific/rss" }
+    verified: "2026-11-29 RSS 20건 확인"

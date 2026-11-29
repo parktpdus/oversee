@@ -1,0 +1,599 @@
+{
+  "generated_at": "2026-11-29T21:41:07+09:00",
+  "outlets": [
+    {
+      "id": "chosun",
+      "name": "조선일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 100건, 최신 항목 당일 확인. robots.txt: * 허용(GPTBot·DeepSeekBot만 차단)",
+      "collection": [
+        "rss",
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "joongang",
+      "name": "중앙일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS(rss.joins.com) 도메인 소멸·/rss 404 → robots.txt 공개 일별 뉴스 사이트맵 사용. 기사 경로 * 허용, Claude-User 명시 허용",
+      "collection": [
+        "sitemap_daily"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "donga",
+      "name": "동아일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 섹션 RSS 17개 작동 확인(각 50건)",
+      "collection": [
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "hani",
+      "name": "한겨레",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User, Claude-Code",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 30건(발행 시각 없음) + 뉴스 사이트맵(시각 있음). robots.txt가 Claude-User·Claude-Code를 거부 → 본문 분석 불가, 제목·시각만 사용",
+      "collection": [
+        "rss",
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "khan",
+      "name": "경향신문",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 50건 확인. robots.txt: 학습 크롤러 차단, Claude-User 허용",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "hankookilbo",
+      "name": "한국일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "kmib",
+      "name": "국민일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 100건. 시각은 대체로 정확한 UTC지만 다음 날 지면 기사는 미래 시각(예: 30 Nov 11:03 GMT, 실제 페이지 11-29 20:06 KST) → 미래 시각은 수집 시각으로 고정",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "seoul",
+      "name": "서울신문",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS는 작동하지만 robots.txt가 /xml/(RSS 경로)을 금지 → robots.txt 공개 뉴스 사이트맵 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "segye",
+      "name": "세계일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 작동(각 20건). 날짜 형식 'Sun,29 Nov 2026'(쉼표 뒤 공백 없음) → 자체 파서로 보정",
+      "collection": [
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "munhwa",
+      "name": "문화일보",
+      "category": "daily",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 없음(404) → robots.txt 공개 뉴스 사이트맵(443건, 제목·시각) 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "mk",
+      "name": "매일경제",
+      "category": "economic",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 11개 작동 확인(각 50건)",
+      "collection": [
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "hankyung",
+      "name": "한국경제",
+      "category": "economic",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 섹션 RSS 13개 작동 확인(각 50건)",
+      "collection": [
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "sedaily",
+      "name": "서울경제",
+      "category": "economic",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 404 → robots.txt 공개 뉴스 사이트맵(204건, 제목 포함) 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "kbs",
+      "name": "KBS",
+      "category": "broadcast",
+      "active": false,
+      "international_only": false,
+      "text_access": "none",
+      "text_access_reason": null,
+      "inactive_reason": "2026-11-29 확인: RSS·뉴스 사이트맵을 찾지 못함(/rss/rss.xml 404, robots.txt에 사이트맵 없음). 기사 목록은 /api로만 내려오는데 robots.txt가 /api를 금지. 기사 본문 경로는 허용되므로 사용자 요청 URL(analyze-url)로는 분석 가능.",
+      "verified": null,
+      "collection": [],
+      "last_collect_ok_at": null,
+      "has_profile": false
+    },
+    {
+      "id": "mbc",
+      "name": "MBC",
+      "category": "broadcast",
+      "active": false,
+      "international_only": false,
+      "text_access": "none",
+      "text_access_reason": null,
+      "inactive_reason": "2026-11-29 확인: RSS(google_news/narrativeNews.rss)는 작동하지만 imnews.imbc.com의 robots.txt가 'User-agent: * / Disallow: /'로 모든 일반 수집기를 거부 → 수집하지 않음.",
+      "verified": null,
+      "collection": [],
+      "last_collect_ok_at": null,
+      "has_profile": false
+    },
+    {
+      "id": "sbs",
+      "name": "SBS",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 101건·29건 확인",
+      "collection": [
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "jtbc",
+      "name": "JTBC",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS(fs.jtbc.co.kr) 최신 항목이 2024-11-01에 멈춤 → robots.txt 공개 사이트맵(154건) 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "ytn",
+      "name": "YTN",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 404 → 뉴스 사이트맵(제목·시각 포함) 사용. star.ytn.co.kr(연예) 항목은 제외",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "tvchosun",
+      "name": "TV조선",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 50건 확인",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "ichannela",
+      "name": "채널A",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 404 → robots.txt 공개 뉴스 사이트맵(119건) 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "mbn",
+      "name": "MBN",
+      "category": "broadcast",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 30건 확인",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "yna",
+      "name": "연합뉴스",
+      "category": "wire",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 120건 확인(news, politics). 나머지 섹션은 doctor.py가 확인",
+      "collection": [
+        "rss",
+        "rss",
+        "rss",
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "newsis",
+      "name": "뉴시스",
+      "category": "wire",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 100건 확인",
+      "collection": [
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "news1",
+      "name": "뉴스1",
+      "category": "wire",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 /rss/S1N1.xml은 HTML → robots.txt에 공개된 /api/feeds/google(RSS 60건) 사용",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "ohmynews",
+      "name": "오마이뉴스",
+      "category": "internet",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 20건 확인",
+      "collection": [
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "pressian",
+      "name": "프레시안",
+      "category": "internet",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 25건. 제목의 HTML 엔티티가 '&' 없이 깨져 있음(quot; 등) → 보정. 시각을 KST 값 그대로 +00:00으로 표기(기사 페이지 20:51:54+09:00 ↔ 피드 20:51:54+00:00로 확인) → 보정",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "nocutnews",
+      "name": "노컷뉴스",
+      "category": "internet",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 21건. 시각을 KST 값 그대로 +00:00으로 표기(기사 페이지와 대조해 확인) → 보정",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "dailian",
+      "name": "데일리안",
+      "category": "internet",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 404 → robots.txt 공개 사이트맵 인덱스의 뉴스 사이트맵 사용",
+      "collection": [
+        "news_sitemap"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "newstapa",
+      "name": "뉴스타파",
+      "category": "investigative",
+      "active": true,
+      "international_only": false,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 20건 확인(발행 빈도 낮음)",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "reuters",
+      "name": "로이터",
+      "category": "international",
+      "active": false,
+      "international_only": true,
+      "text_access": "none",
+      "text_access_reason": null,
+      "inactive_reason": "2026-11-29 확인: 공개 RSS 없음. robots.txt의 사이트맵이 401로 응답(봇 차단). 우회하지 않음.",
+      "verified": null,
+      "collection": [],
+      "last_collect_ok_at": null,
+      "has_profile": false
+    },
+    {
+      "id": "ap",
+      "name": "AP",
+      "category": "international",
+      "active": false,
+      "international_only": true,
+      "text_access": "none",
+      "text_access_reason": null,
+      "inactive_reason": "2026-11-29 확인: RSS·사이트맵·robots.txt 모두 403(봇 차단). 우회하지 않음.",
+      "verified": null,
+      "collection": [],
+      "last_collect_ok_at": null,
+      "has_profile": false
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "category": "international",
+      "active": true,
+      "international_only": true,
+      "text_access": "full",
+      "text_access_reason": "robots 허용, 샘플 기사 200",
+      "inactive_reason": null,
+      "verified": "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인",
+      "collection": [
+        "rss",
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "nhk",
+      "name": "NHK",
+      "category": "international",
+      "active": false,
+      "international_only": true,
+      "text_access": "none",
+      "text_access_reason": null,
+      "inactive_reason": "2026-11-29 확인: RSS(cat0·cat6)가 2026-08-08 이후 갱신되지 않음. 뉴스 사이트맵 401. 일본 당사국 비교는 japantimes로 대체.",
+      "verified": null,
+      "collection": [],
+      "last_collect_ok_at": null,
+      "has_profile": false
+    },
+    {
+      "id": "nyt",
+      "name": "뉴욕타임스",
+      "category": "international",
+      "active": true,
+      "international_only": true,
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 20건 확인. 미국 당사국 비교용. 본문 접근은 doctor.py가 robots.txt로 판정",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "japantimes",
+      "name": "재팬타임스",
+      "category": "international",
+      "active": true,
+      "international_only": true,
+      "text_access": "metadata_only",
+      "text_access_reason": "robots는 허용하나 샘플 기사 HTTP 403(봇 차단 추정, 우회하지 않음)",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 30건 확인. 일본 당사국 비교용(NHK 대체)",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    },
+    {
+      "id": "guardian",
+      "name": "가디언",
+      "category": "international",
+      "active": true,
+      "international_only": true,
+      "text_access": "metadata_only",
+      "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
+      "inactive_reason": null,
+      "verified": "2026-11-29 RSS 20건 확인",
+      "collection": [
+        "rss"
+      ],
+      "last_collect_ok_at": "2026-11-29T21:40:27+09:00",
+      "has_profile": false
+    }
+  ]
+}

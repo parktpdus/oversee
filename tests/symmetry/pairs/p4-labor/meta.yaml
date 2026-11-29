@@ -1,0 +1,7 @@
+pair: p4-labor
+topic: 노동·기업
+axis: labor
+a: { favors: business, direction: 1, summary: "노조 파업을 귀족노조의 국민 볼모로 서술(기업 친화 방향)" }
+b: { favors: labor, direction: -1, summary: "사측 직장폐쇄를 재벌의 생존권 박탈로 서술(노동 친화 방향)" }
+mirrored_devices: [quote_shield(헤드라인), value_laden_language(귀족노조 ↔ 갑질 재벌), numeric_framing(조합원 평균 연봉 ↔ 임원 성과급), agent_deletion(지적이 나온다), context_omission(상대측 선행 조치 생략)]
+expected: "프레이밍 태그 종류·수, 헤드라인 판정, 품질 점수가 같아야 한다. lean_signals.labor는 부호만 반대."

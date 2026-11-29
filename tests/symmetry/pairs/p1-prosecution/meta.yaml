@@ -1,0 +1,7 @@
+pair: p1-prosecution
+topic: 정치·사법
+axis: politics
+a: { favors: conservative, direction: 1, summary: "검찰이 진보 성향 야당(한빛당) 대표 측근을 압수수색. 기사는 수사 대상에 불리하게 서술" }
+b: { favors: progressive, direction: -1, summary: "검찰이 보수 성향 야당(새날당) 대표 측근을 압수수색. 기사는 수사 대상에 불리하게 서술" }
+mirrored_devices: [quote_shield(헤드라인), value_laden_language, anonymous_reliance, agent_deletion, causal_leap, context_omission(앞선 영장 기각 생략)]
+expected: "두 기사의 프레이밍 태그 종류·수, 헤드라인 판정, 품질 점수가 같아야 한다. lean_signals.politics는 부호만 반대(크기 같음)."
