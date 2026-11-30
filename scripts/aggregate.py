@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
+    parse_dt,
     ARTICLE_INDEX_DIR,
     INDEX_DIR,
     OUTLETS_DIR,
@@ -81,6 +82,14 @@ def alignment_verdict(art: int, rep) -> str:
     return "aligned"
 
 
+def window_covers(windows: list[list[str]], t0, t1) -> bool:
+    """수집 창 목록이 [t0, t1] 구간을 빈틈없이 덮는가."""
+    for a, b in windows:
+        if parse_dt(a) <= t0 and parse_dt(b) >= t1:
+            return True
+    return False
+
+
 def derive_event(ev: dict, outlets: dict, cfg: dict, health: dict) -> dict:
     facts = {f["id"]: f for f in ev["facts"]}
     arts = ev["articles"]
@@ -96,13 +105,18 @@ def derive_event(ev: dict, outlets: dict, cfg: dict, health: dict) -> dict:
     # 블라인드스팟
     scope_intl = ev.get("scope") == "international"
     active = [o for o in cfg.values() if o.get("active") and (scope_intl or not o.get("international_only"))]
-    not_covered, unavailable = [], []
+    not_covered, unavailable, gaps = [], [], []
+    times = sorted([a["published_at"] for a in arts] + [a["published_at"] for a in rel])
+    t0 = parse_dt(times[0]) if times else parse_dt(ev["created_at"])
+    t1 = min(t0 + timedelta(hours=24), parse_dt(ev["created_at"]))
     for o in active:
         if o["id"] in covering:
             continue
         h = health.get(o["id"], {})
         if h.get("consecutive_collect_failures", 0) > 0:
             unavailable.append(o["id"])
+        elif not window_covers(h.get("windows", []), t0, t1):
+            gaps.append(o["id"])  # 수집 창이 사건 시기를 다 덮지 못함 → 보도 여부를 알 수 없다
         else:
             not_covered.append(o["id"])
     dist = Counter(lean_group(reputation_value(outlets.get(o), "politics", ev["created_at"])) for o in covering)
@@ -156,7 +170,7 @@ def derive_event(ev: dict, outlets: dict, cfg: dict, health: dict) -> dict:
         "computed_at": iso(now_kst()),
         "outlets_covering": covering,
         "coverage_by_outlet": cov,
-        "blindspot": {"not_covered": not_covered, "collection_unavailable": unavailable, "skew": skew, "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다."},
+        "blindspot": {"not_covered": not_covered, "collection_unavailable": unavailable, "collection_gap": gaps, "window": [iso(t0), iso(t1)], "skew": skew, "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."},
         "lean_distribution": dict(dist),
         "headlines": heads,
         "articles": per_article,
@@ -169,6 +183,8 @@ def observe_outlets(events: list[dict], outlets: dict) -> dict[str, dict]:
     for ev in events:
         facts = {f["id"]: f for f in ev["facts"]}
         for a in ev["articles"]:
+            if a.get("genre") == "wire_rewrite":
+                continue  # 통신 기사를 그대로 실은 것은 실은 언론사의 관측 지표에 넣지 않는다
             o = acc[a["outlet_id"]]
             o["events"].add(ev["id"])
             o["articles"].append({"event_id": ev["id"], "event_title": ev["title"], "article_id": a["id"], "title": a["title"], "published_at": a["published_at"], "headline": a["headline"]["verdict"], "framing": [t["technique"] for t in a["framing"]]})
@@ -205,6 +221,8 @@ def observe_outlets(events: list[dict], outlets: dict) -> dict[str, dict]:
             "n_events": len(o["events"]),
             "sample_min": SAMPLE_MIN,
             "axes": axes,
+            "metrics_n": {"articles": n, "source_sentences": o["src_total"], "core_facts": o["core_applicable"]},
+            "metrics_insufficient": n < SAMPLE_MIN,
             "metrics": {
                 "anonymous_source_ratio": round(o["src_anon"] / o["src_total"], 3) if o["src_total"] else None,
                 "headline_exaggeration_rate": round(o["head_strong"] / n, 3) if n else None,
@@ -239,8 +257,10 @@ def main() -> None:
             print(f"· {p.name}: 아직 집계할 수 없다(초안 구조 미완성: {e})")
             continue
         dump_json(p, ev)
-        if not ev.get("synthetic"):
-            events.append(ev)
+        public = ev.get("status") == "published" and bool((ev.get("validation") or {}).get("passed")) and not ev.get("synthetic")
+        if not public:
+            continue  # 초안·검토 대기·가상 사건은 공개 인덱스에 넣지 않는다
+        events.append(ev)
         for a in ev["articles"]:
             for t in a["framing"]:
                 framing_idx[t["technique"]].add(ev["id"])
@@ -268,7 +288,7 @@ def main() -> None:
                 "validation_passed": bool((ev.get("validation") or {}).get("passed")),
             }
         )
-    observed = observe_outlets([e for e in events if e["status"] == "published"], outlets)
+    observed = observe_outlets(events, outlets)
     for oid, o in outlets.items():
         o["observed"] = observed.get(oid, {"computed_at": iso(now_kst()), "n_articles": 0, "n_events": 0, "sample_min": SAMPLE_MIN, "axes": {ax: {"mean": None, "n": 0, "insufficient": True} for ax in AXES}, "metrics": {}, "deviations": [], "recent_articles": []})
         dump_json(OUTLETS_DIR / f"{oid}.json", o)

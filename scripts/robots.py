@@ -32,10 +32,18 @@ class Group:
     rules: list[tuple[bool, str]] = field(default_factory=list)  # (allow, pattern)
 
 
+def _agent_token(value: str) -> str:
+    """'Claude-User/1.0 (+https://…)' → 'claude-user' (제품 토큰만, 대소문자 무시)."""
+    return value.strip().split("/")[0].split()[0].lower() if value.strip() else ""
+
+
 def parse_robots(text: str) -> list[Group]:
+    """RFC 9309. 그룹은 user-agent 줄들로 시작하고, 규칙(allow/disallow) 다음에 오는 user-agent 줄이 새 그룹을 연다.
+    crawl-delay·sitemap 같은 다른 줄은 그룹을 끊지 않는다."""
+    text = text.lstrip("\ufeff")
     groups: list[Group] = []
     current: Group | None = None
-    last_was_agent = False
+    seen_rule = True
     for raw in text.splitlines():
         line = raw.split("#", 1)[0].strip()
         if not line or ":" not in line:
@@ -43,26 +51,38 @@ def parse_robots(text: str) -> list[Group]:
         key, value = line.split(":", 1)
         key = key.strip().lower()
         value = value.strip()
-        if key == "user-agent":
-            if current is None or not last_was_agent:
+        if key in ("user-agent", "useragent", "user agent"):
+            if current is None or seen_rule:
                 current = Group()
                 groups.append(current)
-            current.agents.append(value.lower())
-            last_was_agent = True
+                seen_rule = False
+            tok = _agent_token(value)
+            if tok:
+                current.agents.append(tok)
         elif key in ("allow", "disallow"):
-            last_was_agent = False
             if current is None:
                 continue
+            seen_rule = True
             if key == "disallow" and value == "":
                 continue  # 빈 Disallow = 전부 허용
             current.rules.append((key == "allow", value))
-        else:
-            # sitemap, crawl-delay 등은 그룹을 끊지 않는다
-            last_was_agent = False if key not in ("sitemap",) else last_was_agent
     return groups
 
 
+_UNRESERVED = re.compile(r"%(?:2[DdEe]|5[Ff]|7[Ee]|[46][1-9A-Fa-f]|[57][0-9Aa]|3[0-9])")
+
+
+def _pct_normalize(s: str) -> str:
+    """비교 전 정규화: 비ASCII는 UTF-8 퍼센트 인코딩, 기존 %xx는 대문자, 예약되지 않은 문자의 %xx는 풀어 쓴다."""
+    from urllib.parse import quote
+
+    s = quote(s, safe="/?=&;:@!$'()*+,%#[]~-._*$")
+    s = re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), s)
+    return _UNRESERVED.sub(lambda m: bytes.fromhex(m.group(0)[1:]).decode("ascii"), s)
+
+
 def _pattern_to_regex(pattern: str) -> re.Pattern:
+    pattern = _pct_normalize(pattern)
     anchored = pattern.endswith("$")
     if anchored:
         pattern = pattern[:-1]
@@ -71,18 +91,25 @@ def _pattern_to_regex(pattern: str) -> re.Pattern:
 
 
 def _select_groups(groups: list[Group], token: str) -> list[Group]:
+    """제품 토큰과 정확히 같은 그룹. 없으면 '*' 그룹.
+    정책(DECISIONS D-007): Claude-User 그룹이 없고 예전 이름인 Claude-Web 그룹이 있으면 그것을 따른다
+    (Claude-Web은 사용자 요청형 접근의 옛 이름이다)."""
     t = token.lower()
-    exact = [g for g in groups if any(a == t for a in g.agents)]
+    exact = [g for g in groups if t in g.agents]
     if exact:
         return exact
-    star = [g for g in groups if "*" in g.agents]
-    return star
+    if t == "claude-user":
+        legacy = [g for g in groups if "claude-web" in g.agents]
+        if legacy:
+            return legacy
+    return [g for g in groups if "*" in g.agents]
 
 
 def is_allowed(groups: list[Group], token: str, path: str) -> bool:
     """RFC 9309: 가장 긴(구체적인) 규칙이 이긴다. 길이가 같으면 allow가 이긴다. 규칙이 없으면 허용."""
     if path == "/robots.txt":
         return True
+    path = _pct_normalize(path)
     selected = _select_groups(groups, token)
     best_len = -1
     best_allow = True
@@ -113,7 +140,7 @@ class RobotsCache:
         try:
             client = self._client or httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True)
             r = client.get(url, timeout=self._timeout)
-            if r.status_code >= 500:
+            if r.status_code >= 500 or r.status_code == 429:
                 res = (None, f"robots.txt {r.status_code} → 보수적으로 금지")
             elif r.status_code >= 400:
                 res = ([], f"robots.txt {r.status_code} → 규칙 없음(허용)")
@@ -138,6 +165,24 @@ class RobotsCache:
         if blocked:
             return False, "robots.txt가 다음 토큰을 거부: " + ", ".join(blocked)
         return True, "허용"
+
+
+def robots_get(client, robots: "RobotsCache", url: str, tokens: tuple[str, ...] = POLICY_TOKENS, max_hops: int = 5):
+    """리다이렉트를 한 단계씩 따라가며 매 단계 robots.txt를 검사하는 GET.
+    반환: (응답 또는 None, 사유, 최종 URL). 중간 URL이 막혀 있으면 따라가지 않는다."""
+    from urllib.parse import urljoin
+
+    cur = url
+    for _ in range(max_hops + 1):
+        ok, why = robots.check(cur, tokens)
+        if not ok:
+            return None, f"{why} ({cur})", cur
+        r = client.get(cur, follow_redirects=False)
+        if r.status_code in (301, 302, 303, 307, 308) and r.headers.get("location"):
+            cur = urljoin(cur, r.headers["location"])
+            continue
+        return r, "ok", cur
+    return None, "리다이렉트가 너무 많다", cur
 
 
 if __name__ == "__main__":

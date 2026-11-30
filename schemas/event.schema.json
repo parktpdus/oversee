@@ -27,73 +27,150 @@
     "changelog"
   ],
   "properties": {
-    "schema_version": { "const": 1 },
-    "id": { "$ref": "common.schema.json#/$defs/EventId" },
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/EventId"
+    },
     "status": {
-      "enum": ["draft", "needs_review", "published", "archived"],
+      "enum": [
+        "draft",
+        "needs_review",
+        "published",
+        "archived"
+      ],
       "description": "published만 공개 목록에 나간다. needs_review는 다음 실행에서 재시도."
     },
-    "status_reason": { "type": "string", "maxLength": 600 },
-    "synthetic": { "type": "boolean", "description": "대칭성 테스트용 가상 사건이면 true(공개 사건 목록에서 제외)" },
-    "title": { "type": "string", "minLength": 5, "maxLength": 80, "description": "중립적 서술형 제목. 어느 언론사 제목도 그대로 쓰지 않는다." },
-    "topic": { "$ref": "common.schema.json#/$defs/Topic" },
+    "status_reason": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "synthetic": {
+      "type": "boolean",
+      "description": "대칭성 테스트용 가상 사건이면 true(공개 사건 목록에서 제외)"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 80,
+      "description": "중립적 서술형 제목. 어느 언론사 제목도 그대로 쓰지 않는다."
+    },
+    "topic": {
+      "$ref": "common.schema.json#/$defs/Topic"
+    },
     "tags": {
       "type": "array",
-      "items": { "type": "string", "minLength": 1, "maxLength": 30 },
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 30
+      },
       "maxItems": 12,
       "uniqueItems": true
     },
-    "scope": { "enum": ["domestic", "international"] },
+    "scope": {
+      "enum": [
+        "domestic",
+        "international"
+      ]
+    },
     "countries": {
       "type": "array",
-      "items": { "type": "string", "pattern": "^[A-Z]{2}$" },
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
       "description": "international 사건의 당사국 ISO 코드"
     },
-    "created_at": { "$ref": "common.schema.json#/$defs/DateTime" },
-    "updated_at": { "$ref": "common.schema.json#/$defs/DateTime" },
+    "created_at": {
+      "$ref": "common.schema.json#/$defs/DateTime"
+    },
+    "updated_at": {
+      "$ref": "common.schema.json#/$defs/DateTime"
+    },
     "event_period": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["start"],
+      "required": [
+        "start"
+      ],
       "properties": {
-        "start": { "$ref": "common.schema.json#/$defs/Date" },
-        "end": { "$ref": "common.schema.json#/$defs/Date" }
+        "start": {
+          "$ref": "common.schema.json#/$defs/Date"
+        },
+        "end": {
+          "$ref": "common.schema.json#/$defs/Date"
+        }
       }
     },
     "summary": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["ten_sec", "two_min", "deep"],
+      "required": [
+        "ten_sec",
+        "two_min",
+        "deep"
+      ],
       "description": "깊이 전환용 요약. 근거 분석 영역이므로 AI 견해·의도 추정을 넣지 않는다.",
       "properties": {
-        "ten_sec": { "type": "string", "minLength": 10, "maxLength": 140 },
-        "two_min": { "type": "string", "minLength": 80, "maxLength": 1200 },
-        "deep": { "type": "string", "minLength": 200, "maxLength": 4000 }
+        "ten_sec": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 140
+        },
+        "two_min": {
+          "type": "string",
+          "minLength": 80,
+          "maxLength": 1200
+        },
+        "deep": {
+          "type": "string",
+          "minLength": 200,
+          "maxLength": 4000
+        }
       }
     },
     "controversy": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["score", "reason"],
+      "required": [
+        "score",
+        "reason"
+      ],
       "description": "논쟁도: 사실관계·해석이 얼마나 갈리는가(0=합의, 1=정면 충돌)",
       "properties": {
-        "score": { "type": "number", "minimum": 0, "maximum": 1 },
-        "reason": { "type": "string", "minLength": 10, "maxLength": 300 }
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 300
+        }
       }
     },
     "facts": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "#/$defs/Fact" }
+      "items": {
+        "$ref": "#/$defs/Fact"
+      }
     },
     "articles": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "article.schema.json#/$defs/ArticleAnalysis" }
+      "items": {
+        "$ref": "article.schema.json#/$defs/ArticleAnalysis"
+      }
     },
     "related_articles": {
       "type": "array",
-      "items": { "$ref": "article.schema.json#/$defs/RelatedArticle" }
+      "items": {
+        "$ref": "article.schema.json#/$defs/RelatedArticle"
+      }
     },
     "coverage_scope_note": {
       "type": "string",
@@ -102,31 +179,53 @@
     },
     "primary_sources": {
       "type": "array",
-      "items": { "$ref": "#/$defs/PrimarySource" }
+      "items": {
+        "$ref": "#/$defs/PrimarySource"
+      }
     },
     "perspectives": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "#/$defs/Perspective" }
+      "items": {
+        "$ref": "#/$defs/Perspective"
+      }
     },
     "timeline": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "#/$defs/TimelineEntry" }
+      "items": {
+        "$ref": "#/$defs/TimelineEntry"
+      }
     },
-    "ai_view": { "$ref": "#/$defs/AIView" },
-    "review": { "$ref": "#/$defs/Review" },
+    "ai_view": {
+      "$ref": "#/$defs/AIView"
+    },
+    "review": {
+      "$ref": "#/$defs/Review"
+    },
     "changelog": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["at", "summary"],
+        "required": [
+          "at",
+          "summary"
+        ],
         "properties": {
-          "at": { "$ref": "common.schema.json#/$defs/DateTime" },
-          "run_id": { "type": "string", "maxLength": 40 },
-          "summary": { "type": "string", "minLength": 4, "maxLength": 400 }
+          "at": {
+            "$ref": "common.schema.json#/$defs/DateTime"
+          },
+          "run_id": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 400
+          }
         }
       }
     },
@@ -137,16 +236,44 @@
     "validation": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["passed", "at", "validator_version", "content_sha256", "errors", "warnings"],
+      "required": [
+        "passed",
+        "at",
+        "validator_version",
+        "content_sha256",
+        "errors",
+        "warnings"
+      ],
       "description": "validate.py가 쓰는 검증 스탬프. content_sha256은 derived·validation을 뺀 내용의 해시.",
       "properties": {
-        "passed": { "type": "boolean" },
-        "at": { "$ref": "common.schema.json#/$defs/DateTime" },
-        "validator_version": { "type": "string" },
-        "content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
-        "errors": { "type": "array", "items": { "type": "string" } },
-        "warnings": { "type": "array", "items": { "type": "string" } },
-        "stats": { "type": "object" }
+        "passed": {
+          "type": "boolean"
+        },
+        "at": {
+          "$ref": "common.schema.json#/$defs/DateTime"
+        },
+        "validator_version": {
+          "type": "string"
+        },
+        "content_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stats": {
+          "type": "object"
+        }
       }
     }
   },
@@ -154,64 +281,139 @@
     "Fact": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "text", "kind", "status", "basis", "evidence", "materiality"],
+      "required": [
+        "id",
+        "text",
+        "kind",
+        "status",
+        "basis",
+        "evidence",
+        "materiality"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^F[0-9]{1,3}$" },
+        "id": {
+          "type": "string",
+          "pattern": "^F[0-9]{1,3}$"
+        },
         "text": {
           "type": "string",
           "minLength": 6,
           "maxLength": 240,
           "description": "원자 단위 사실 주장. 발언은 'A는 ~라고 말했다'로 써서 발언 사실과 발언 내용의 진위를 구분한다."
         },
-        "kind": { "enum": ["event", "statement", "number", "legal", "background"] },
+        "kind": {
+          "enum": [
+            "event",
+            "statement",
+            "number",
+            "legal",
+            "background"
+          ]
+        },
         "status": {
-          "enum": ["confirmed", "disputed", "unverified"],
+          "enum": [
+            "confirmed",
+            "disputed",
+            "unverified"
+          ],
           "description": "confirmed=1차 자료 있음 또는 독립 출처 2곳 이상, disputed=출처끼리 충돌, unverified=출처 하나뿐"
         },
-        "basis": { "type": "string", "minLength": 6, "maxLength": 400, "description": "왜 이 상태인지(어떤 출처가 독립적인지 포함)" },
-        "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" },
-        "independent_sources": { "type": "integer", "minimum": 0, "maximum": 50 },
+        "basis": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 400,
+          "description": "왜 이 상태인지(어떤 출처가 독립적인지 포함)"
+        },
+        "evidence": {
+          "$ref": "common.schema.json#/$defs/EvidenceList"
+        },
+        "independent_sources": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 50
+        },
         "conflicts": {
           "type": "array",
           "description": "disputed일 때 필수: 무엇이 무엇과 충돌하는지",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["description", "evidence"],
+            "required": [
+              "description",
+              "evidence"
+            ],
             "properties": {
-              "description": { "type": "string", "minLength": 6, "maxLength": 400 },
-              "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" }
+              "description": {
+                "type": "string",
+                "minLength": 6,
+                "maxLength": 400
+              },
+              "evidence": {
+                "$ref": "common.schema.json#/$defs/EvidenceList"
+              }
             }
           }
         },
         "number_trace": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["value", "traced", "note"],
+          "required": [
+            "value",
+            "traced",
+            "note"
+          ],
           "description": "kind=number일 때 필수: 숫자를 원 출처까지 추적한 결과",
           "properties": {
-            "value": { "type": "string", "maxLength": 80 },
-            "traced": { "type": "boolean", "description": "원 출처(1차 자료)를 찾았으면 true" },
-            "origin": { "$ref": "common.schema.json#/$defs/EvidenceRef" },
-            "note": { "type": "string", "minLength": 4, "maxLength": 300 }
+            "value": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "traced": {
+              "type": "boolean",
+              "description": "원 출처(1차 자료)를 찾았으면 true"
+            },
+            "origin": {
+              "$ref": "common.schema.json#/$defs/EvidenceRef"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 4,
+              "maxLength": 300
+            }
           }
         },
         "materiality": {
-          "enum": ["core", "supporting", "context"],
+          "enum": [
+            "core",
+            "supporting",
+            "context"
+          ],
           "description": "core=사건 이해에 필수, supporting=중요한 보조 사실, context=배경. 누락 중요도 판단에 쓴다."
         },
         "first_known_at": {
           "$ref": "common.schema.json#/$defs/DateTime",
           "description": "이 사실이 처음 공개된 시각(알면). 이보다 앞서 나온 기사의 누락은 not_yet으로 처리한다."
+        },
+        "first_known_evidence": {
+          "$ref": "common.schema.json#/$defs/EvidenceList",
+          "description": "first_known_at의 근거(그 시각에 처음 공개됐다는 1차 자료·기사)"
         }
       }
     },
     "PrimarySource": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "type", "title", "status"],
+      "required": [
+        "id",
+        "type",
+        "title",
+        "status"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^P[0-9]{1,3}$" },
+        "id": {
+          "type": "string",
+          "pattern": "^P[0-9]{1,3}$"
+        },
         "type": {
           "enum": [
             "press_release",
@@ -229,27 +431,64 @@
             "other"
           ]
         },
-        "title": { "type": "string", "minLength": 2, "maxLength": 300 },
-        "publisher": { "type": "string", "maxLength": 120 },
-        "url": { "type": "string", "pattern": "^https?://", "maxLength": 800 },
-        "published_at": { "$ref": "common.schema.json#/$defs/DateOrDateTime" },
-        "accessed_at": { "$ref": "common.schema.json#/$defs/DateTime" },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 300
+        },
+        "publisher": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://",
+          "maxLength": 800
+        },
+        "published_at": {
+          "$ref": "common.schema.json#/$defs/DateOrDateTime"
+        },
+        "accessed_at": {
+          "$ref": "common.schema.json#/$defs/DateTime"
+        },
         "status": {
-          "enum": ["retrieved", "not_found", "inaccessible"],
+          "enum": [
+            "retrieved",
+            "not_found",
+            "inaccessible"
+          ],
           "description": "retrieved=원문을 직접 확인함, not_found=찾지 못함, inaccessible=존재는 알지만 접근 불가(네트워크 차단·비공개 등)"
         },
-        "search_note": { "type": "string", "maxLength": 500, "description": "not_found/inaccessible일 때 필수: 어디를 어떻게 찾았는지" },
+        "search_note": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "not_found/inaccessible일 때 필수: 어디를 어떻게 찾았는지"
+        },
         "excerpts": {
           "type": "array",
           "maxItems": 5,
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["id", "text"],
+            "required": [
+              "id",
+              "text"
+            ],
             "properties": {
-              "id": { "type": "string", "pattern": "^e[0-9]{1,2}$" },
-              "text": { "type": "string", "minLength": 4, "maxLength": 300 },
-              "locator": { "type": "string", "maxLength": 80, "description": "쪽수·조항·발언 순서 등" }
+              "id": {
+                "type": "string",
+                "pattern": "^e[0-9]{1,2}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 300
+              },
+              "locator": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "쪽수·조항·발언 순서 등"
+              }
             }
           }
         },
@@ -258,15 +497,36 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["article_ref", "source_ref", "finding", "note"],
+            "required": [
+              "article_ref",
+              "source_ref",
+              "finding",
+              "note"
+            ],
             "properties": {
-              "article_ref": { "$ref": "common.schema.json#/$defs/EvidenceRef" },
-              "source_ref": { "$ref": "common.schema.json#/$defs/EvidenceRef" },
+              "article_ref": {
+                "$ref": "common.schema.json#/$defs/EvidenceRef"
+              },
+              "source_ref": {
+                "$ref": "common.schema.json#/$defs/EvidenceRef"
+              },
               "finding": {
-                "enum": ["consistent", "abridged", "exaggerated", "context_removed", "numbers_differ", "misattributed", "unsupported"],
+                "enum": [
+                  "consistent",
+                  "abridged",
+                  "exaggerated",
+                  "context_removed",
+                  "numbers_differ",
+                  "misattributed",
+                  "unsupported"
+                ],
                 "description": "consistent=일치, abridged=축약(의미 보존 여부는 note에), exaggerated=과장, context_removed=맥락 삭제, numbers_differ=수치 상이, misattributed=발언 주체 상이, unsupported=원문에 근거 없음"
               },
-              "note": { "type": "string", "minLength": 6, "maxLength": 500 }
+              "note": {
+                "type": "string",
+                "minLength": 6,
+                "maxLength": 500
+              }
             }
           }
         }
@@ -275,13 +535,31 @@
     "Perspective": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "label", "holders", "steelman", "key_premises", "evidence"],
+      "required": [
+        "id",
+        "label",
+        "holders",
+        "steelman",
+        "key_premises",
+        "evidence"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^V[0-9]{1,2}$" },
-        "label": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "id": {
+          "type": "string",
+          "pattern": "^V[0-9]{1,2}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
         "holders": {
           "type": "array",
-          "items": { "type": "string", "minLength": 2, "maxLength": 80 },
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          },
           "minItems": 1
         },
         "steelman": {
@@ -292,14 +570,23 @@
         },
         "key_premises": {
           "type": "array",
-          "items": { "type": "string", "minLength": 4, "maxLength": 300 },
+          "items": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 300
+          },
           "minItems": 1,
           "maxItems": 6
         },
-        "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" },
+        "evidence": {
+          "$ref": "common.schema.json#/$defs/EvidenceList"
+        },
         "open_questions": {
           "type": "array",
-          "items": { "type": "string", "maxLength": 300 },
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          },
           "description": "이 입장이 아직 답해야 할 질문(공정하게, 모든 입장에 같은 수준으로)"
         }
       }
@@ -307,17 +594,37 @@
     "TimelineEntry": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["at", "track", "text"],
+      "required": [
+        "at",
+        "track",
+        "text"
+      ],
       "properties": {
-        "at": { "$ref": "common.schema.json#/$defs/DateOrDateTime" },
+        "at": {
+          "$ref": "common.schema.json#/$defs/DateOrDateTime"
+        },
         "track": {
-          "enum": ["event", "coverage", "correction"],
+          "enum": [
+            "event",
+            "coverage",
+            "correction"
+          ],
           "description": "event=사건 전개, coverage=보도 전개, correction=정정·수정 보도"
         },
-        "text": { "type": "string", "minLength": 4, "maxLength": 400 },
-        "outlet_id": { "$ref": "common.schema.json#/$defs/OutletId" },
-        "article_id": { "$ref": "common.schema.json#/$defs/ArticleId" },
-        "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" }
+        "text": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 400
+        },
+        "outlet_id": {
+          "$ref": "common.schema.json#/$defs/OutletId"
+        },
+        "article_id": {
+          "$ref": "common.schema.json#/$defs/ArticleId"
+        },
+        "evidence": {
+          "$ref": "common.schema.json#/$defs/EvidenceList"
+        }
       }
     },
     "AIView": {
@@ -337,8 +644,13 @@
       ],
       "description": "AI의 의견. 근거 분석을 모두 마친 뒤 작성한다. 의도 추정은 이 블록에서만, 추정이라고 밝히고 쓴다.",
       "properties": {
-        "written_at": { "$ref": "common.schema.json#/$defs/DateTime" },
-        "model": { "type": "string", "maxLength": 60 },
+        "written_at": {
+          "$ref": "common.schema.json#/$defs/DateTime"
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 60
+        },
         "summary": {
           "type": "string",
           "minLength": 120,
@@ -351,56 +663,107 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["point", "evidence"],
+            "required": [
+              "point",
+              "evidence"
+            ],
             "properties": {
-              "point": { "type": "string", "minLength": 10, "maxLength": 500 },
-              "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" }
+              "point": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 500
+              },
+              "evidence": {
+                "$ref": "common.schema.json#/$defs/EvidenceList"
+              }
             }
           }
         },
         "confidence": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["value", "explanation"],
+          "required": [
+            "value",
+            "explanation"
+          ],
           "properties": {
-            "value": { "type": "number", "minimum": 0, "maximum": 1 },
-            "explanation": { "type": "string", "minLength": 20, "maxLength": 500 }
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "explanation": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 500
+            }
           }
         },
         "what_would_change_my_mind": {
           "type": "array",
           "minItems": 1,
-          "items": { "type": "string", "minLength": 10, "maxLength": 300 }
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 300
+          }
         },
-        "strongest_counterargument": { "type": "string", "minLength": 40, "maxLength": 1000 },
+        "strongest_counterargument": {
+          "type": "string",
+          "minLength": 40,
+          "maxLength": 1000
+        },
         "my_possible_biases": {
           "type": "array",
           "minItems": 1,
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["bias", "how_it_applies_here"],
+            "required": [
+              "bias",
+              "how_it_applies_here"
+            ],
             "properties": {
-              "bias": { "type": "string", "minLength": 4, "maxLength": 120 },
-              "how_it_applies_here": { "type": "string", "minLength": 20, "maxLength": 400 }
+              "bias": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 120
+              },
+              "how_it_applies_here": {
+                "type": "string",
+                "minLength": 20,
+                "maxLength": 400
+              }
             }
           }
         },
         "media_take": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["overall", "most_faithful", "most_distorted"],
+          "required": [
+            "overall",
+            "most_faithful",
+            "most_distorted"
+          ],
           "properties": {
-            "overall": { "type": "string", "minLength": 40, "maxLength": 1200 },
+            "overall": {
+              "type": "string",
+              "minLength": 40,
+              "maxLength": 1200
+            },
             "most_faithful": {
               "type": "array",
               "minItems": 1,
-              "items": { "$ref": "#/$defs/ArticleJudgement" }
+              "items": {
+                "$ref": "#/$defs/ArticleJudgement"
+              }
             },
             "most_distorted": {
               "type": "array",
               "minItems": 1,
-              "items": { "$ref": "#/$defs/ArticleJudgement" }
+              "items": {
+                "$ref": "#/$defs/ArticleJudgement"
+              }
             }
           }
         },
@@ -410,18 +773,36 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["text", "basis", "alternative"],
+            "required": [
+              "text",
+              "basis",
+              "alternative"
+            ],
             "properties": {
-              "text": { "type": "string", "minLength": 10, "maxLength": 400 },
-              "basis": { "$ref": "common.schema.json#/$defs/EvidenceList" },
-              "alternative": { "type": "string", "minLength": 10, "maxLength": 300 }
+              "text": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 400
+              },
+              "basis": {
+                "$ref": "common.schema.json#/$defs/EvidenceList"
+              },
+              "alternative": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 300
+              }
             }
           }
         },
         "unasked_questions": {
           "type": "array",
           "minItems": 1,
-          "items": { "type": "string", "minLength": 10, "maxLength": 300 }
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 300
+          }
         },
         "reading_path": {
           "type": "array",
@@ -430,11 +811,25 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["order", "article_id", "why"],
+            "required": [
+              "order",
+              "article_id",
+              "why"
+            ],
             "properties": {
-              "order": { "type": "integer", "minimum": 1, "maximum": 3 },
-              "article_id": { "$ref": "common.schema.json#/$defs/ArticleId" },
-              "why": { "type": "string", "minLength": 10, "maxLength": 300 }
+              "order": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "article_id": {
+                "$ref": "common.schema.json#/$defs/ArticleId"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 300
+              }
             }
           }
         }
@@ -443,37 +838,88 @@
     "ArticleJudgement": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["article_id", "why", "evidence"],
+      "required": [
+        "article_id",
+        "why",
+        "evidence"
+      ],
       "properties": {
-        "article_id": { "$ref": "common.schema.json#/$defs/ArticleId" },
-        "why": { "type": "string", "minLength": 10, "maxLength": 400 },
-        "evidence": { "$ref": "common.schema.json#/$defs/EvidenceList" }
+        "article_id": {
+          "$ref": "common.schema.json#/$defs/ArticleId"
+        },
+        "why": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400
+        },
+        "evidence": {
+          "$ref": "common.schema.json#/$defs/EvidenceList"
+        }
       }
     },
     "Review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["mode", "reviewed_at", "summary", "findings"],
+      "required": [
+        "mode",
+        "reviewed_at",
+        "summary",
+        "findings"
+      ],
       "description": "비평가 검토 기록(PLAYBOOK 6.4). 해결되지 않은 blocker가 있으면 게시되지 않는다.",
       "properties": {
         "mode": {
-          "enum": ["subagent", "self"],
+          "enum": [
+            "subagent",
+            "self"
+          ],
           "description": "subagent=새 맥락의 비평가 서브에이전트가 검토, self=서브에이전트를 쓸 수 없어 체크리스트로 자기 검토"
         },
-        "reviewed_at": { "$ref": "common.schema.json#/$defs/DateTime" },
-        "summary": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "reviewed_at": {
+          "$ref": "common.schema.json#/$defs/DateTime"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1200
+        },
         "findings": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["severity", "target", "issue", "resolution", "resolved"],
+            "required": [
+              "severity",
+              "target",
+              "issue",
+              "resolution",
+              "resolved"
+            ],
             "properties": {
-              "severity": { "enum": ["blocker", "major", "minor"] },
-              "target": { "type": "string", "minLength": 1, "maxLength": 120 },
-              "issue": { "type": "string", "minLength": 6, "maxLength": 600 },
-              "resolution": { "type": "string", "maxLength": 600 },
-              "resolved": { "type": "boolean" }
+              "severity": {
+                "enum": [
+                  "blocker",
+                  "major",
+                  "minor"
+                ]
+              },
+              "target": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "issue": {
+                "type": "string",
+                "minLength": 6,
+                "maxLength": 600
+              },
+              "resolution": {
+                "type": "string",
+                "maxLength": 600
+              },
+              "resolved": {
+                "type": "boolean"
+              }
             }
           }
         }

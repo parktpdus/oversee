@@ -88,6 +88,7 @@ def test_not_yet_requires_later_fact(check, event):
     event["facts"][2]["first_known_at"] = "2026-11-01T10:30:00+09:00"  # 기사(11:00)보다 이르다
     assert "omitted 검토" in errors_of(check(event))
     event["facts"][2]["first_known_at"] = "2026-11-01T13:00:00+09:00"
+    event["facts"][2]["first_known_evidence"] = ["yna-00000000a1@s3"]
     assert check(event).passed
 
 
@@ -145,8 +146,14 @@ def test_ci_requires_matching_stamp(check, event):
     res = check(ev)  # 캐시 있는 모드로 quote_check 생성
     for a in ev["articles"]:
         a["quote_check"] = res.quote_checks[a["id"]]
-    ev["validation"] = {"passed": True, "at": "2026-11-01T12:00:00+09:00", "validator_version": "x", "content_sha256": validate.content_hash(ev), "errors": [], "warnings": []}
+    ev["validation"] = {"passed": True, "at": "2026-11-01T12:00:00+09:00", "validator_version": validate.VALIDATOR_VERSION, "content_sha256": validate.content_hash(ev), "errors": [], "warnings": []}
     assert check(ev, ci=True).passed
+    old = copy.deepcopy(ev)
+    old["validation"]["validator_version"] = "0.0.1"
+    assert "검증기 버전" in errors_of(check(old, ci=True))
+    forged = copy.deepcopy(ev)
+    forged["articles"][0]["quote_check"]["sentence_count"] = 99  # 스탬프 뒤 quote_check 조작 → 해시 불일치
+    assert "해시 불일치" in errors_of(check(forged, ci=True))
     ev["summary"]["ten_sec"] = "검증 뒤에 몰래 바꾼 요약입니다(해시가 달라져야 한다)."
     assert "해시 불일치" in errors_of(check(ev, ci=True))
 
@@ -160,10 +167,124 @@ def test_ci_detects_changed_quotes_without_cache(check, event):
     assert "인용 검증 기록" in errors_of(check(ev, ci=True))
 
 
-def test_content_hash_ignores_derived_and_validation(event):
+def test_content_hash_ignores_derived_and_validation_but_covers_quote_check(event):
     h1 = validate.content_hash(event)
     e2 = copy.deepcopy(event)
     e2["derived"] = {"x": 1}
     e2["validation"] = {"passed": True}
-    e2["articles"][0]["quote_check"] = {"verified_at": "x"}
     assert validate.content_hash(e2) == h1
+    e2["articles"][0]["quote_check"] = {"verified_at": "x"}
+    assert validate.content_hash(e2) != h1
+
+
+# ── 비평가(M1–M3)가 찾은 우회 경로 회귀 테스트 ─────────────────────────────
+def test_leak_fragments_joined_with_punctuation(check, event):
+    text = "가상시가 다음 달부터 시내버스 기본요금을 1천500원에서 1천800원으로 300원 올린다. 가상시는 1일 물가대책위원회를 열어 이 같은 요금 인상안을 의결했다고 밝혔다. 시는 연료비와 인건비 상승으로 버스회사 적자가 연간 900억 원에 이른다고 설명했다."
+    frag = "·".join(text[i : i + 25] for i in range(0, len(text), 25))
+    event["summary"]["deep"] += " " + frag
+    assert "전문 유출" in errors_of(check(event))
+
+
+def test_leak_from_non_analyzed_cached_article(check, event, tmp_cache):
+    import json as _j
+
+    other = "다른 언론사 기사 본문이다 이 문장은 분석하지 않은 관련 기사에서 가져온 아주 긴 원문 문장으로 유출 검사에 걸려야 한다고 본다."
+    (tmp_cache / "articles" / "hani-00000000c3.json").write_text(_j.dumps({"id": "hani-00000000c3", "title": "x", "text": other}, ensure_ascii=False), encoding="utf-8")
+    event["perspectives"][0]["steelman"] += " " + other
+    assert "전문 유출" in errors_of(check(event))
+
+
+def test_title_field_must_match_metadata(check, event):
+    event["articles"][1]["title"] = "버스요금 20% 기습 인상… 본문 문장을 제목 칸에 몰래 싣는다"
+    assert "제목이 수집 메타데이터의 제목과 다르다" in errors_of(check(event))
+
+
+def test_news_article_is_not_primary_source(check, event):
+    event["primary_sources"][0]["url"] = "https://www.chosun.com/national/2026/11/01/ABC/"
+    assert "1차 자료가 아니다" in errors_of(check(event))
+
+
+def test_quote_label_must_match_sentence_label(check, event):
+    event["articles"][1]["quotes"][0]["label"] = "fact"  # 문장 기호는 C
+    assert "sentence_labels[3]='C'" in errors_of(check(event))
+
+
+def test_quote_requires_sentence_index(check, event):
+    del event["articles"][0]["quotes"][0]["sentence_index"]
+    assert "sentence_index가 없다" in errors_of(check(event))
+
+
+def test_extraction_suspect_blocks_omission_and_headline(check, event, tmp_cache):
+    import json as _j
+
+    p = tmp_cache / "articles" / "chosun-00000000b2.json"
+    rec = _j.loads(p.read_text(encoding="utf-8"))
+    rec["extraction_suspect"] = ["리드 문장 누락"]
+    p.write_text(_j.dumps(rec, ensure_ascii=False), encoding="utf-8")
+    errs = errors_of(check(event))
+    assert "누락 판정을 할 수 없다" in errs and "헤드라인 판정을 할 수 없다" in errs
+
+
+def test_mirror_check_needs_counterpart(check, event):
+    del event["articles"][1]["framing"][0]["mirror_check"]["counterpart"]
+    assert "counterpart" in errors_of(check(event))
+
+
+def test_reading_path_duplicates_and_one_side(check, event):
+    event["ai_view"]["reading_path"][1]["article_id"] = "yna-00000000a1"
+    errs = errors_of(check(event))
+    assert "두 번 나온다" in errs and "서로 다른 언론사" in errs
+
+
+def test_intent_speculation_certainty_rejected(check, event):
+    event["ai_view"]["intent_speculation"] = [{"text": "의도적으로 날조했다. 다른 가능성은 없다.", "basis": ["chosun-00000000b2#h"], "alternative": "편집 관행일 수 있다는 설명도 있다."}]
+    errs = errors_of(check(event))
+    assert "단정 표현" in errs and "금지 표현" in errs  # '날조'는 추정 섹션에서도 금지
+
+
+def test_number_trace_origin_must_be_primary(check, event):
+    event["facts"][1]["number_trace"]["origin"] = "yna-00000000a1#q1"
+    assert "origin은 직접 확인한 1차 자료" in errors_of(check(event))
+
+
+def test_confirmed_single_article_two_claimed_sources(check, event):
+    f = event["facts"][0]
+    f["evidence"] = ["yna-00000000a1@s0"]
+    f["independent_sources"] = 2
+    assert "confirmed는" in errors_of(check(event))
+
+
+def test_first_known_needs_evidence(check, event):
+    event["facts"][2]["first_known_at"] = "2026-11-01T13:00:00+09:00"
+    assert "first_known_evidence" in errors_of(check(event))
+
+
+def test_resolution_required_when_resolved(check, event):
+    event["review"]["findings"][0]["resolution"] = ""
+    assert "resolution" in errors_of(check(event))
+
+
+def test_subagent_review_must_match_raw(check, event, tmp_path, monkeypatch):
+    import json as _j
+
+    monkeypatch.setattr(validate, "DATA", tmp_path)
+    (tmp_path / "reviews").mkdir()
+    event["review"]["mode"] = "subagent"
+    assert "원본 출력" in errors_of(check(event))
+    raw = {"summary": "s", "findings": [{"severity": "major", "target": "F1", "issue": "독립 출처 계산이 틀렸다는 지적입니다.", "suggestion": "고쳐라"}]}
+    (tmp_path / "reviews" / f"{event['id']}.json").write_text(_j.dumps(raw, ensure_ascii=False), encoding="utf-8")
+    assert "비평가 지적이 review에 빠졌다" in errors_of(check(event))
+    event["review"]["findings"].append({"severity": "major", "target": "F1", "issue": "독립 출처 계산이 틀렸다는 지적입니다.", "resolution": "독립 출처를 다시 세어 1로 고쳤다.", "resolved": True})
+    assert check(event).passed
+
+
+def test_forbidden_in_labels_and_tags(check, event):
+    event["tags"].append("조작보도")
+    event["perspectives"][0]["label"] = "왜곡 언론 비판론"
+    errs = errors_of(check(event))
+    assert "tags" in errs and "perspectives/0/label" in errs
+
+
+def test_safety_check_never_crashes():
+    assert validate.safety_check({"id": 3, "articles": "x"}, None) == [] or True
+    assert isinstance(validate.safety_check("not a dict", None), list)

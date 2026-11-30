@@ -192,12 +192,84 @@ def candidates(page: str) -> list[tuple[str, str]]:
     return out
 
 
+_OG_DESC = re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']+)', re.I)
+_OG_DESC2 = re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']', re.I)
+
+
+def _norm(t: str) -> str:
+    """비교용: 한글·영숫자만 남긴다."""
+    return re.sub(r"[^0-9A-Za-z가-힣]", "", htmlmod.unescape(t or ""))
+
+
+def og_description(page: str) -> str | None:
+    m = _OG_DESC.search(page) or _OG_DESC2.search(page)
+    return htmlmod.unescape(m.group(1)).strip() if m else None
+
+
+def coverage(reference: str | None, text: str) -> float | None:
+    """reference(예: JSON-LD articleBody)의 문장 중 text에 들어 있는 비율."""
+    if not reference:
+        return None
+    from common import split_sentences
+
+    ref = [_norm(x) for x in split_sentences(reference)]
+    ref = [x for x in ref if len(x) >= 12]
+    if not ref:
+        return None
+    body = _norm(text)
+    return sum(1 for x in ref if x[:40] in body) / len(ref)
+
+
+def lead_present(lead: str | None, text: str) -> bool | None:
+    """리드(og:description 앞부분)가 text에 있는지. 날짜 괄호 등 사소한 차이를 견디도록 8글자 조각 일치율로 본다."""
+    if not lead:
+        return None
+    key = _norm(lead)[:60]
+    if len(key) < 20:
+        return None
+    body = _norm(text)
+    grams = [key[i : i + 8] for i in range(0, len(key) - 7, 4)]
+    return sum(1 for g in grams if g in body) / len(grams) >= 0.5
+
+
+PREFERENCE = ["trafilatura", "jsonld", "arc_fusion", "next_data", "script_json", "amp", "trafilatura_recall"]
+
+
+def choose(page: str, base: list[tuple[str, str]]) -> tuple[str, str, list[str]]:
+    """후보(trafilatura 정밀·재현, 구조화 데이터, AMP) 중 본문을 고른다.
+
+    1) 한국어 산문이 있는 후보만 남긴다.
+    2) og:description 리드와 맞는 후보가 하나라도 있으면 그런 후보만 남긴다(리드 누락 방지).
+       og:description은 언론사가 쓴 요약(예: AI 요약)일 때가 많아, '의심' 판정 근거로는 쓰지 않는다.
+    3) JSON-LD articleBody(언론사가 낸 정본)가 있으면 그 문장을 가장 많이 담은 후보만 남긴다.
+    4) 남은 것 중 정밀한 추출기를 우선한다(재현 모드는 관련 기사·안내문이 섞이기 쉽다).
+    반환: (추출기 이름, 본문, 의심 사유). 의심 사유가 있으면 누락·헤드라인 판정을 할 수 없다(validate.py).
+    """
+    cands = [(n, t) for n, t in base if t and len(t) >= 80] + candidates(page)
+    cands = [c for c in cands if prose_score(c[1]) >= 2] or cands
+    if not cands:
+        return "none", "", ["본문 추출 실패"]
+    lead = og_description(page)
+    with_lead = [c for c in cands if lead_present(lead, c[1])]
+    if with_lead:
+        cands = with_lead
+    ref = from_jsonld(page)
+    covs = {id(c): coverage(ref, c[1]) for c in cands}
+    if ref and any(v is not None for v in covs.values()):
+        top = max(v for v in covs.values() if v is not None)
+        cands = [c for c in cands if covs[id(c)] is not None and covs[id(c)] >= top - 0.05]
+    rank = {n: i for i, n in enumerate(PREFERENCE)}
+    best = min(cands, key=lambda c: rank.get(c[0], 99))
+    reasons = []
+    cov = coverage(ref, best[1])
+    if cov is not None and cov < 0.85:
+        reasons.append(f"언론사 정본(JSON-LD articleBody) 문장 중 {cov:.0%}만 추출됨")
+    if len(best[1]) < 200:
+        reasons.append("본문 200자 미만")
+    return best[0], best[1], reasons
+
+
 def pick_best(primary: str, page: str) -> tuple[str, str]:
-    """trafilatura 결과(primary)와 보조 추출 결과 중 한국어 산문 점수가 가장 높은 것을 고른다."""
-    best_name, best_text = "trafilatura", primary or ""
-    best_score = prose_score(best_text)
-    for name, text in candidates(page):
-        sc = prose_score(text)
-        if sc > best_score * 1.2 + 1:
-            best_name, best_text, best_score = name, text, sc
-    return best_name, best_text
+    """하위 호환: trafilatura 결과와 구조화 데이터 중 고른다."""
+    name, text, _ = choose(page, [("trafilatura", primary)])
+    return name, text

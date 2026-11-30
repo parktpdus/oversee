@@ -19,7 +19,21 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import CACHE_SOURCES, USER_AGENT, clean_article_text, dump_json, iso, load_json, now_kst  # noqa: E402
-from robots import POLICY_TOKENS, RobotsCache  # noqa: E402
+from robots import POLICY_TOKENS, RobotsCache, robots_get  # noqa: E402
+
+
+def is_news_domain(url: str) -> bool:
+    """config/outlets.yaml에 등록된 언론사 도메인이면 True(1차 자료로 쓸 수 없다)."""
+    from common import domain_of, load_outlet_config
+
+    host = domain_of(url)
+    for o in load_outlet_config():
+        for d in o.get("domains", []):
+            d = d.lower()
+            base = d[4:] if d.startswith("www.") else d
+            if host == d or host == base or host.endswith("." + base):
+                return True
+    return False
 
 
 def key_for(url: str) -> str:
@@ -47,17 +61,19 @@ def extract_pdf(content: bytes) -> str:
 def cmd_get(args) -> int:
     import httpx
 
-    client = httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True, timeout=40)
-    robots = RobotsCache(client=client)
+    client = httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=False, timeout=40)
+    robots = RobotsCache(client=httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True, timeout=15))
     url = args.url
-    ok, why = robots.check(url, POLICY_TOKENS)
-    if not ok:
-        print(f"BLOCKED {why} → primary_sources[].status='inaccessible', search_note에 이유를 적는다")
+    if is_news_domain(url):
+        print("REJECTED 언론사 기사는 1차 자료가 아니다(보도자료·판결문·회의록·공시·통계 등 원 출처를 찾는다)")
         return 2
     try:
-        r = client.get(url)
+        r, why, final = robots_get(client, robots, url, POLICY_TOKENS)
     except Exception as e:  # noqa: BLE001
         print(f"NETWORK_ERROR {type(e).__name__}: {e} → 네트워크 허용 목록(config/allowed-domains.txt)에 도메인이 있는지 확인")
+        return 2
+    if r is None:
+        print(f"BLOCKED {why} → primary_sources[].status='inaccessible', search_note에 이유를 적는다")
         return 2
     if r.status_code != 200:
         print(f"HTTP {r.status_code}")
@@ -75,7 +91,7 @@ def cmd_get(args) -> int:
         text = trafilatura.extract(r.text, include_comments=False, include_tables=True, favor_recall=True) or ""
         kind = "html"
     text = clean_article_text(text)
-    rec = {"url": url, "final_url": str(r.url), "kind": kind, "text": text, "fetched_at": iso(now_kst()), "sha256": hashlib.sha256(r.content).hexdigest()}
+    rec = {"url": url, "final_url": final, "kind": kind, "text": text, "fetched_at": iso(now_kst()), "sha256": hashlib.sha256(r.content).hexdigest()}
     dump_json(path_for(url), rec)
     lines = text.split("\n")
     print(f"OK {kind} {len(text)}자 {len(lines)}줄 → {path_for(url).name}")

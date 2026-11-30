@@ -5,7 +5,7 @@ description: Oversee 정기 실행 1회(수집 → 사건 확정 → 분석 → 
 
 # news-cycle — 정기 실행 1회
 
-**먼저 `CLAUDE.md`와 `PLAYBOOK.md`를 끝까지 읽는다.** 이 스킬은 PLAYBOOK 7절의 실행 순서를 체크리스트로 옮긴 것이다. 판단 기준은 PLAYBOOK에 있다.
+**먼저 `CLAUDE.md`, `PLAYBOOK.md`, `data/calibration-notes.md`를 끝까지 읽는다.** 이 스킬은 PLAYBOOK 7절의 실행 순서를 체크리스트로 옮긴 것이다. 판단 기준은 PLAYBOOK에 있다.
 
 ## 0. 준비
 
@@ -54,17 +54,17 @@ python scripts/cluster.py --top 25
 1. `python scripts/new_event.py --id YYYYMMDD-slug --title "중립 제목" --topic TOPIC --from-cluster cNNN`
    (기존 사건 업데이트면 그 파일을 연다)
 2. `python scripts/fetch.py get <기사 ID들>`. 본문 접근이 막힌 기사는 `related_articles`(`text_access_blocked`)로 보낸다.
-3. **블라인드 판독**(`fetch.py show ID --blind`)으로 기사별 분석을 한다. 문장 분류, 헤드라인, 프레이밍(+미러 체크), 출처, lean_signals 순이다.
+3. **블라인드 판독**으로 기사별 분석을 한다. `fetch.py blind <기사 ID들>`로 별칭을 받고 `fetch.py show 별칭 --blind`로 읽는다. 문장 분류, 헤드라인, 프레이밍(+미러 체크), 출처, lean_signals를 적은 뒤 `fetch.py unblind`. `⚠ 본문 추출 의심` 기사에는 누락·헤드라인 판정을 하지 않는다.
 4. 사실 목록과 상태, 보도 매트릭스를 만든다. 모든 기사×모든 사실이다.
 5. 1차 자료를 대조한다(`source.py get/grep`). 못 찾으면 `not_found` + `search_note`로 둔다.
 6. 관점별 스틸맨과 타임라인을 쓴다.
 7. 같은 잣대 점검을 한다(PLAYBOOK 6.3).
-8. `python scripts/validate.py --event ID`로 형식을 검증하고, 통과할 때까지 고친다.
-9. **비평가 검토**(PLAYBOOK 6.4)를 받는다. Agent 도구로 `critic` 서브에이전트를 부르고, 프롬프트에는 이렇게만 넘긴다.
-   > "Oversee 사건 `data/events/ID.json`을 .claude/agents/critic.md 지침대로 검토하라. 원문 캐시는 .cache/articles/, .cache/sources/에 있다."
+8. **AI 견해**를 쓴다(PLAYBOOK 5). 근거 분석을 모두 마친 뒤다.
+9. `python scripts/validate.py --event ID`로 형식을 검증하고, 통과할 때까지 고친다.
+10. **비평가 검토**(PLAYBOOK 6.4)를 받는다. Agent 도구로 `critic` 서브에이전트를 부르고, 프롬프트에는 이렇게만 넘긴다.
+    > "Oversee 사건 `data/events/ID.json`을 .claude/agents/critic.md 지침대로 검토하고 결과를 data/reviews/ID.json에 저장하라. 원문 캐시는 .cache/articles/, .cache/sources/에 있다."
 
-   분석 메모·의도·변명은 넘기지 않는다. 발견 사항을 처리한 뒤 `review`에 기록한다. 서브에이전트를 쓸 수 없으면 critic.md 체크리스트로 자기 검토를 하고 `mode: self`로 기록한다.
-10. **AI 견해**를 쓴다(PLAYBOOK 5).
+    분석 메모·의도·변명은 넘기지 않는다. 비평가의 지적을 **빠짐없이** `review`에 옮기고 처리 내용을 적는다(원본 data/reviews/ID.json은 고치지 않는다). 서브에이전트를 쓸 수 없으면 critic.md 체크리스트로 자기 검토를 하고 `mode: self`로 기록한다.
 11. `status: published`로 바꾸고 다시 `python scripts/validate.py --event ID`를 돌린다. 이미 공개된 판정을 바꿨다면 `data/corrections.json`에 남긴다.
 
 ## 6. 집계
@@ -111,7 +111,7 @@ python scripts/symmetry_check.py prepare          # 무작위 순서의 가상 �
 python scripts/symmetry_check.py compare --date YYYY-MM-DD
 ```
 
-비대칭이 나오면 PLAYBOOK 10절에 보정 메모를 추가한다. 이 작업은 8단계 전에 한다.
+비대칭이 나오면 `data/calibration-notes.md`에 보정 메모를 추가한다. 이 작업은 8단계 전에 한다.
 
 ## 하지 말 것
 

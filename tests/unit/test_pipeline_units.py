@@ -34,6 +34,23 @@ def test_forbidden_quote_exemption():
     assert errs == []
     errs, _ = common.find_forbidden("이 기사는 사실을 조작했다.")
     assert errs == ["조작"]
+    assert common.find_forbidden("시민단체는 시가 '조작'했다고 주장했다.")[0] == []
+    assert common.find_forbidden("국민의힘은 '조작 제명'이라고 주장했다.")[0] == []
+
+
+def test_forbidden_bypass_variants_caught():
+    # 비평가가 찾은 우회(따옴표로 감싼 AI 자신의 단정, 띄어쓰기·보이지 않는 문자·전각, 영어·동의어)
+    for t in ["'이 신문은 의도적으로 수치를 조작해 여론몰이를 했다'", "이 '날조'는 심하다", "거 짓 말", "조\u200b작", "ｆａｂｒｉｃａｔｅｄ", "propaganda였다", "기만적 보도", "사실을 은폐했다", "짜깁기 편집"]:
+        assert common.find_forbidden(t)[0], t
+    for t in ["강조 작업이다", "노동조합 작업장", "believe it", "earlier report"]:
+        assert common.find_forbidden(t)[0] == [], t
+
+
+def test_split_sentences_keeps_quotes_together():
+    t = '“교육재정 사수하고 차별 해소 예산 쟁취하자! 투쟁!” 참가자들이 외쳤다. 그는 "위험한 폭탄 돌리기다. 당장 멈춰야 한다"고 말했다.'
+    assert common.split_sentences(t) == ["“교육재정 사수하고 차별 해소 예산 쟁취하자! 투쟁!”", "참가자들이 외쳤다.", '그는 "위험한 폭탄 돌리기다. 당장 멈춰야 한다"고 말했다.']
+    # 닫히지 않은 따옴표(원문 오류)는 무시하고 자른다
+    assert len(common.split_sentences('그는 "오류다. 다음 문장이다. 또 있다.')) == 3
 
 
 def test_canonical_url_strips_tracking():
@@ -150,8 +167,13 @@ def test_period_contains():
 def test_derive_event_blindspot_and_matrix(event):
     outlets = {"chosun": {"reputation": {"axes": {"politics": {"value": 2}}, "government_relation": []}}, "yna": {"reputation": {"axes": {"politics": {"value": 0}}, "government_relation": []}}}
     cfg = {"yna": {"id": "yna", "active": True}, "chosun": {"id": "chosun", "active": True}, "hani": {"id": "hani", "active": True}, "khan": {"id": "khan", "active": True}, "bbc": {"id": "bbc", "active": True, "international_only": True}}
-    d = aggregate.derive_event(event, outlets, cfg, {"khan": {"consecutive_collect_failures": 0}})
+    health = {"khan": {"consecutive_collect_failures": 0, "windows": [["2026-10-30T00:00:00+09:00", "2026-11-03T00:00:00+09:00"]]}}
+    d = aggregate.derive_event(event, outlets, cfg, health)
     assert d["blindspot"]["not_covered"] == ["khan"]  # bbc(국제)는 국내 사건에서 제외
+    assert d["blindspot"]["collection_gap"] == ["hani"] or "hani" in [r["outlet_id"] for r in event["related_articles"]]
+    # 수집 창이 사건 시기를 덮지 못하면 '보도 안 함'이 아니라 '수집 공백'
+    d2 = aggregate.derive_event(event, outlets, cfg, {"khan": {"windows": [["2026-11-01T11:30:00+09:00", "2026-11-03T00:00:00+09:00"]]}})
+    assert d2["blindspot"]["not_covered"] == [] and d2["blindspot"]["collection_gap"] == ["khan"]
     assert d["coverage_by_outlet"]["F3"]["chosun"]["status"] == "omitted"
     assert d["headlines"][0]["outlet_id"] == "yna"  # 성향 순 정렬(0 → 2 → 미상)
     assert d["articles"]["chosun-00000000b2"]["source_balance"]["anonymous_ratio"] == round(2 / 3, 3)

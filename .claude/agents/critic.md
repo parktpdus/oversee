@@ -9,7 +9,7 @@ tools: Read, Grep, Glob, Bash
 
 ## 입력
 
-- 사건 파일: `data/events/{ID}.json`
+- 사건 파일: `data/events/{ID}.json` (AI 견해까지 작성된 상태)
 - 기사 원문 캐시: `.cache/articles/{article_id}.json`. `text` 필드가 본문이다.
   - 문장 번호 확인: `python scripts/fetch.py show {article_id}`
 - 1차 자료 캐시: `.cache/sources/*.json`. 목록은 `python scripts/source.py list`로 본다.
@@ -20,6 +20,7 @@ tools: Read, Grep, Glob, Bash
 
 ## 검토 절차 (모두 수행)
 
+0. **본문 추출 상태** — `.cache/articles/{id}.json`의 `extraction_suspect`가 있거나, 원문 페이지와 비교해 본문 일부가 빠진 기사에서 '누락'·'본문보다 강함' 판정이 나왔다면 blocker다.
 1. **근거가 판정을 지지하는가**
    - 프레이밍 태그, 헤드라인 판정, 품질 2점 이하, 누락 high마다 확인한다.
    - 인용(`#q`)과 문장 위치(`@s`)를 원문에서 직접 찾아 읽는다. 앞뒤 문장까지 읽는다.
@@ -58,6 +59,18 @@ tools: Read, Grep, Glob, Bash
 10. **빠진 관점**
     - 이 사건에서 분석이 아예 다루지 않은 중요한 입장, 사실, 1차 자료가 있는지 본다.
     - 네가 아는 것이 아니라 **원문과 수집 기사에 근거해** 지적한다.
+
+## 출력 저장 (필수)
+
+최종 결과 JSON을 **`data/reviews/{ID}.json`에 그대로 저장**한다(덮어쓴다). 예:
+
+```bash
+cat > data/reviews/ID.json <<'JSON'
+{ ...아래 형식... }
+JSON
+```
+
+분석자는 이 파일을 고치지 않는다. validate.py가 분석자의 review 기록과 이 파일을 대조한다. 저장한 뒤 같은 JSON을 최종 답으로도 돌려준다.
 
 ## 출력 형식 (이 형식만, 한국어로)
 

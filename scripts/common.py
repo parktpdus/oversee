@@ -35,7 +35,7 @@ CACHE_META = CACHE / "meta"
 KST = timezone(timedelta(hours=9), name="KST")
 USER_AGENT = "OverseeBot/0.1 (+non-commercial media-literacy research; respects robots.txt)"
 
-VALIDATOR_VERSION = "1.0.0"
+VALIDATOR_VERSION = "2.0.0"
 
 
 # ---------------------------------------------------------------------------
@@ -180,8 +180,21 @@ def clean_article_text(text: str) -> str:
 
 
 _ABBREV = re.compile(r"(?:\b[A-Z]|Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|No|Inc|Co|Corp|Ltd|U\.S|U\.K|e\.g|i\.e)\.$")
-# 종결부호(.?!…) 뒤에 닫는 따옴표·괄호가 0개 이상, 그 뒤 공백이 오면 문장 경계
+# 종결부호(.?!…) 뒤에 닫는 따옴표·괄호가 0개 이상, 그 뒤 공백이 오면 문장 경계 후보
 _BOUNDARY = re.compile(r"([.?!…。]+[\"'”’」』)\]]*)\s+")
+_OPEN_Q = "“「『"
+_CLOSE_Q = "”」』"
+
+
+def _inside_quote(seg: str) -> bool:
+    """seg 끝에서 아직 닫히지 않은 큰따옴표·낫표가 있으면 True. 직선 큰따옴표(\")는 홀짝으로 판단."""
+    depth = 0
+    for ch in seg:
+        if ch in _OPEN_Q:
+            depth += 1
+        elif ch in _CLOSE_Q and depth > 0:
+            depth -= 1
+    return depth > 0 or seg.count('"') % 2 == 1
 
 
 def split_sentences(text: str) -> list[str]:
@@ -189,11 +202,14 @@ def split_sentences(text: str) -> list[str]:
 
     - 줄바꿈은 항상 경계(문단·사진설명·소제목이 각각 문장 하나가 된다)
     - 줄 안에서는 종결부호 + (닫는 따옴표) + 공백에서 자른다
+    - 큰따옴표·낫표 안에서는 자르지 않는다("투쟁! 쟁취!"처럼 인용 속 문장부호). 단 그 줄에서 따옴표가
+      끝내 닫히지 않으면(원문 오류) 따옴표를 무시하고 자른다
     - "괜찮다."라고 처럼 종결부호 뒤에 공백 없이 이어지면 자르지 않는다
     - U.S. / Mr. 같은 영문 약어와 숫자 목록 "1. " 뒤에서는 자르지 않는다
     """
     sentences: list[str] = []
     for line in clean_article_text(text).split("\n"):
+        quotes_balanced = not _inside_quote(line)
         start = 0
         for m in _BOUNDARY.finditer(line):
             end = m.end(1)
@@ -201,6 +217,8 @@ def split_sentences(text: str) -> list[str]:
             if not candidate:
                 continue
             if _ABBREV.search(candidate) or re.fullmatch(r"\d{1,2}\.", candidate.split(" ")[-1] or ""):
+                continue
+            if quotes_balanced and _inside_quote(candidate):
                 continue
             sentences.append(candidate)
             start = m.end()
@@ -213,47 +231,70 @@ def split_sentences(text: str) -> list[str]:
 # ---------------------------------------------------------------------------
 # 금지 표현 (명예훼손 방지, CLAUDE.md 2절)
 # ---------------------------------------------------------------------------
-# 의도를 단정하는 표현: 분석 본문에서 따옴표 밖에 나오면 검증 실패.
+# 의도를 단정하는 표현: 분석 본문에서 '귀속 표지 없는' 곳에 나오면 검증 실패.
 FORBIDDEN_ERROR = [
-    r"거짓말",
-    r"거짓",
-    r"조작",
-    r"선동",
-    r"날조",
-    r"왜곡",
-    r"가짜\s?뉴스",
-    r"허위",
-    r"음모",
-    r"세뇌",
-    r"프로파간다",
-    r"여론\s?몰이",
-    r"물타기",
-    r"언론\s?플레이",
-    r"악의적",
-    r"의도적",
-    r"고의(?:적|로)",
-    r"노린\s?(?:것|보도|기사)",
-    r"노렸",
-    r"기레기",
-    r"속이(?:려|기)",
-    r"호도",
+    r"거짓말", r"거짓", r"조작", r"선동", r"날조", r"왜곡", r"가짜\s?뉴스", r"허위", r"음모", r"세뇌",
+    r"프로파간다", r"여론\s?몰이", r"물타기", r"언론\s?플레이", r"악의적", r"의도적", r"고의(?:적|로|성)",
+    r"노린\s?(?:것|보도|기사)", r"노렸", r"노리고", r"기레기", r"속이(?:려|기|는)", r"속였", r"호도", r"기만",
+    r"은폐", r"짜깁기", r"오도(?:하|했|한|된|해)", r"사기극", r"꼼수", r"의도를\s?(?:갖고|가지고|숨기)",
+    # 영어: 한글이 \w라서 \b 대신 '앞뒤가 영문자가 아님'으로 경계를 잡는다(예: 'propaganda였다')
+    r"(?i:(?<![a-z])fabricat[a-z]*)", r"(?i:(?<![a-z])propaganda(?![a-z]))", r"(?i:(?<![a-z])lie[sd]?(?![a-z]))", r"(?i:(?<![a-z])lying(?![a-z]))",
+    r"(?i:(?<![a-z])manipulat[a-z]*)", r"(?i:(?<![a-z])disinformation(?![a-z]))", r"(?i:(?<![a-z])fake\s+news(?![a-z]))",
+    r"(?i:(?<![a-z])deliberately(?![a-z]))", r"(?i:(?<![a-z])deceiv[a-z]*)",
 ]
+# 의도 추정 섹션(ai_view.intent_speculation)에서는 '의도'에 관한 말만 허용한다(그래도 추정임을 밝혀야 한다).
+INTENT_ALLOWED = {r"의도적", r"고의(?:적|로|성)", r"노린\s?(?:것|보도|기사)", r"노렸", r"노리고", r"의도를\s?(?:갖고|가지고|숨기)", r"(?i:(?<![a-z])deliberately(?![a-z]))"}
 # 평가가 강한 표현: 경고(가능하면 관찰 가능한 표현으로 바꾼다).
 FORBIDDEN_WARN = [r"편파", r"선정적", r"막말", r"궤변", r"억지", r"망언", r"충격적", r"황당"]
 
+_ZERO_WIDTH = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")
 _QUOTED = re.compile(r"\"[^\"]*\"|“[^”]*”|'[^']*'|‘[^’]*’|「[^」]*」|『[^』]*』|《[^》]*》|〈[^〉]*〉")
+# 따옴표 묶음 뒤에 이런 말이 오면 '누군가의 말·명칭을 옮긴 것'으로 본다(귀속 표지).
+_ATTRIBUTION_AFTER = re.compile(
+    r"^\s*(?:\)|\]|이?라고|이?라며|이?라는|이?란|이?라\b|는\s?(?:표현|주장|말|규정|지적|비판|평가|혐의|명목|프레임|구호|단어|용어)|"
+    r"(?:이?라는|이?란)\s?(?:표현|주장|말|규정|지적|비판|평가|혐의|명목|프레임|구호|단어|용어)|혐의|(?:등의|같은)\s?(?:표현|주장|말)|"
+    r"[^.!?\"“”'‘’]{0,8}?(?:라고|라며|고)\s?(?:주장|말|밝히|밝혔|비판|지적|규정|표현|평가|반발|반박|강조|설명|공격|비난|언급|호소|촉구|썼|적었|보도))"
+)
+
+
+def normalize_for_check(text: str) -> str:
+    """금지 표현·유출 검사용 정규화: NFKC(전각·호환 문자 통일) + 보이지 않는 문자 제거."""
+    return _ZERO_WIDTH.sub("", unicodedata.normalize("NFKC", text))
 
 
 def strip_quoted(text: str) -> str:
-    """따옴표로 묶인 부분(누군가의 말·법적 용어 인용)은 금지 표현 검사에서 뺀다."""
-    return _QUOTED.sub(" ", text)
+    """귀속 표지가 붙은 따옴표 묶음(누군가의 말·혐의명)만 검사에서 뺀다. 표지 없는 따옴표는 그대로 검사한다."""
+    out, pos = [], 0
+    for m in _QUOTED.finditer(text):
+        after = text[m.end() : m.end() + 14]
+        out.append(text[pos : m.start()])
+        out.append(" " if _ATTRIBUTION_AFTER.search(after) else m.group(0))
+        pos = m.end()
+    out.append(text[pos:])
+    return "".join(out)
 
 
-def find_forbidden(text: str) -> tuple[list[str], list[str]]:
-    bare = strip_quoted(text)
-    errors = sorted({m.group(0) for p in FORBIDDEN_ERROR for m in re.finditer(p, bare)})
+def _spaced(pattern: str) -> str | None:
+    """3글자 이상 한글 금지어는 글자 사이 공백(예: '거 짓 말')도 잡는다. 2글자 단어는 오탐(강조 작업 → '조 작')이 많아 제외."""
+    if not re.fullmatch(r"[가-힣]{3,}", pattern):
+        return None
+    return r"\s?".join(pattern)
+
+
+def find_forbidden(text: str, allow: set[str] | None = None) -> tuple[list[str], list[str]]:
+    bare = strip_quoted(normalize_for_check(text))
+    errors: set[str] = set()
+    for p in FORBIDDEN_ERROR:
+        if allow and p in allow:
+            continue
+        for m in re.finditer(p, bare):
+            errors.add(m.group(0))
+        sp = _spaced(p)
+        if sp:
+            for m in re.finditer(sp, bare):
+                errors.add(m.group(0))
     warns = sorted({m.group(0) for p in FORBIDDEN_WARN for m in re.finditer(p, bare)})
-    return errors, warns
+    return sorted(errors), warns
 
 
 # ---------------------------------------------------------------------------

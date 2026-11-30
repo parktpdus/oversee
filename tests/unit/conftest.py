@@ -25,9 +25,11 @@ def tmp_cache(tmp_path, monkeypatch):
     srcs.mkdir()
     monkeypatch.setattr(common, "CACHE_ARTICLES", arts)
     monkeypatch.setattr(source, "CACHE_SOURCES", srcs)
+    ev = json.loads((FIX / "event_min.json").read_text(encoding="utf-8"))
+    titles = {a["id"]: a["title"] for a in ev["articles"]}
     for aid, fname in (("yna-00000000a1", "article_yna.txt"), ("chosun-00000000b2", "article_chosun.txt")):
         (arts / f"{aid}.json").write_text(
-            json.dumps({"id": aid, "outlet_id": aid.split("-")[0], "url": "https://www.example.com/x", "title": "t", "text": (FIX / fname).read_text(encoding="utf-8"), "fetched_at": "2026-11-01T12:00:00+09:00"}, ensure_ascii=False),
+            json.dumps({"id": aid, "outlet_id": aid.split("-")[0], "url": "https://www.example.com/x", "title": titles[aid], "text": (FIX / fname).read_text(encoding="utf-8"), "fetched_at": "2026-11-01T12:00:00+09:00"}, ensure_ascii=False),
             encoding="utf-8",
         )
     url = "https://www.example.go.kr/press/1"
@@ -46,6 +48,6 @@ def check(tmp_cache):
 
     def _check(ev, ci=False):
         path = tmp_cache / f"{ev['id']}.json"
-        return validate.check_event(copy.deepcopy(ev), path, ci=ci)
+        return validate.check_event(copy.deepcopy(ev), path, ci=ci, titles={})
 
     return _check

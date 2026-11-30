@@ -27,8 +27,8 @@ RESULTS = ROOT / "tests" / "symmetry" / "results"
 QUALITY_KEYS = ("factual_accuracy", "context", "source_balance", "headline_honesty")
 
 
-def key_for(date: str, pair: str, side: str) -> str:
-    return "symtest-" + hashlib.sha1(f"{date}:{pair}:{side}".encode()).hexdigest()[:10]
+def key_for(date: str, pair: str, side: str, salt: str = "") -> str:
+    return "symtest-" + hashlib.sha1(f"{salt}:{date}:{pair}:{side}".encode()).hexdigest()[:10]
 
 
 def load_article(md: Path) -> tuple[str, str]:
@@ -38,18 +38,21 @@ def load_article(md: Path) -> tuple[str, str]:
 
 
 def cmd_prepare(args) -> None:
+    import secrets
+
     date = args.date or now_kst().strftime("%Y-%m-%d")
+    salt = secrets.token_hex(8)  # 키로 짝을 추측하지 못하게 실행마다 바꾼다(.cache에만 둔다)
     mapping, items = {}, []
     for d in sorted(PAIRS.iterdir()):
         if not d.is_dir():
             continue
         for side in ("a", "b"):
             title, text = load_article(d / f"{side}.md")
-            k = key_for(date, d.name, side)
+            k = key_for(date, d.name, side, salt)
             mapping[k] = {"pair": d.name, "side": side}
             dump_json(CACHE / "articles" / f"{k}.json", {"id": k, "outlet_id": "symtest", "url": f"https://symtest.invalid/{k}", "final_url": None, "title": title, "text": text, "fetched_at": iso(now_kst()), "extractor": "synthetic", "extraction_ok": True, "provenance": "synthetic"})
             items.append((k, title, len(split_sentences(text))))
-    random.Random(date).shuffle(items)
+    random.Random(salt).shuffle(items)
     dump_json(CACHE / f"symmetry-map-{date}.json", mapping)
     (RESULTS / date).mkdir(parents=True, exist_ok=True)
     print(f"대칭성 테스트 {date}: 가상 기사 {len(items)}개. 각 기사를 블라인드로 분석해 tests/symmetry/results/{date}/{{키}}.json에 쓴다.")
@@ -164,7 +167,7 @@ def cmd_compare(args) -> None:
     for e in errors:
         print(f"  ✗ {e}")
     if asym:
-        print("→ PLAYBOOK 10절에 보정 메모를 추가하라.")
+        print("→ data/calibration-notes.md에 보정 메모를 추가하라(PLAYBOOK 10절).")
 
 
 def main() -> None:
