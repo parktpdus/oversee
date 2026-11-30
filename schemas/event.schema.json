@@ -922,6 +922,11 @@
               }
             }
           }
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "비평가 원본 출력(data/reviews/{id}.json)의 sha256. 검증 해시에 포함된다."
         }
       }
     }

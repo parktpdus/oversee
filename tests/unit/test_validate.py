@@ -273,8 +273,10 @@ def test_subagent_review_must_match_raw(check, event, tmp_path, monkeypatch):
     assert "원본 출력" in errors_of(check(event))
     raw = {"summary": "s", "findings": [{"severity": "major", "target": "F1", "issue": "독립 출처 계산이 틀렸다는 지적입니다.", "suggestion": "고쳐라"}]}
     (tmp_path / "reviews" / f"{event['id']}.json").write_text(_j.dumps(raw, ensure_ascii=False), encoding="utf-8")
-    assert "비평가 지적이 review에 빠졌다" in errors_of(check(event))
+    assert "그대로 옮겨지지 않았다" in errors_of(check(event))
     event["review"]["findings"].append({"severity": "major", "target": "F1", "issue": "독립 출처 계산이 틀렸다는 지적입니다.", "resolution": "독립 출처를 다시 세어 1로 고쳤다.", "resolved": True})
+    assert "raw_sha256" in errors_of(check(event))
+    event["review"]["raw_sha256"] = validate.sha256_text((tmp_path / "reviews" / f"{event['id']}.json").read_text(encoding="utf-8"))
     assert check(event).passed
 
 
@@ -288,3 +290,51 @@ def test_forbidden_in_labels_and_tags(check, event):
 def test_safety_check_never_crashes():
     assert validate.safety_check({"id": 3, "articles": "x"}, None) == [] or True
     assert isinstance(validate.safety_check("not a dict", None), list)
+
+
+# ── 비평가 2차 검증에서 남은 우회 경로 회귀 테스트 ─────────────────────────────
+def test_attribution_disguise_rejected(check, event):
+    for t in ["'날조'라는 평가가 맞다", "'왜곡'이라고 본다", "'조작'이라고 볼 수밖에 없다", "“여론몰이”라는 표현이 정확하다", "조 작했다", "흠집내기 보도다", "misleading"]:
+        e = copy.deepcopy(event)
+        e["ai_view"]["media_take"]["overall"] += " " + t
+        assert "금지 표현" in errors_of(check(e)), t
+
+
+def test_status_reason_is_checked(check, event):
+    event["status_reason"] = "이 기사는 수치를 조작해 여론몰이를 했다"
+    assert "status_reason" in errors_of(check(event))
+
+
+def test_primary_source_domain_must_be_listed(check, event):
+    event["primary_sources"][0]["url"] = "https://www.edaily.co.kr/news/read?newsId=1"
+    assert "목록에 없다" in errors_of(check(event))
+
+
+def test_leak_with_inserted_characters(check, event):
+    src = "가상시가 다음 달부터 시내버스 기본요금을 1천500원에서 1천800원으로 300원 올린다. 가상시는 1일 물가대책위원회를 열어 이 같은 요금 인상안을 의결했다고 밝혔다. 시는 연료비와 인건비 상승으로 버스회사 적자가 연간 900억 원에 이른다고 설명했다."
+    noisy = "".join(ch + ("ㆍ" if i % 15 == 14 else "") for i, ch in enumerate(src))  # 15자마다 한 글자 끼우기
+    event["summary"]["deep"] += " " + noisy
+    assert "전문 유출" in errors_of(check(event))
+
+
+def test_extraction_check_allows_reviewed_suspect(check, event, tmp_cache):
+    import json as _j
+
+    p = tmp_cache / "articles" / "chosun-00000000b2.json"
+    rec = _j.loads(p.read_text(encoding="utf-8"))
+    rec["extraction_suspect"] = ["본문 중간 문장 2개가 추출에서 빠졌을 수 있음"]
+    p.write_text(_j.dumps(rec, ensure_ascii=False), encoding="utf-8")
+    assert "누락 판정을 할 수 없다" in errors_of(check(event))
+    event["articles"][1]["extraction_check"] = "원문 페이지와 대조함: 빠졌다는 2문장은 상단 AI 요약 상자이고 본문은 빠짐없다."
+    assert check(event).passed
+
+
+def test_safety_scan_covers_reviews(tmp_path, monkeypatch):
+    import json as _j
+
+    monkeypatch.setattr(validate, "DATA", tmp_path)
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    (tmp_path / "reviews").mkdir()
+    (tmp_path / "reviews" / "x.json").write_text(_j.dumps({"summary": "이 신문은 의도적으로 조작했다", "findings": []}, ensure_ascii=False), encoding="utf-8")
+    out = validate.safety_scan_data()
+    assert any("reviews" in k for k in out)

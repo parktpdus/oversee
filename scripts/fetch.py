@@ -218,7 +218,11 @@ def mask_text(text: str) -> str:
     t = re.sub(r"[가-힣]{2,4}\s?(?:기자|특파원|논설위원|선임기자|객원기자|인턴기자)(?=\s?[=,)]|\s|$)", "[기자]", t)
     t = re.sub(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", "[이메일]", t)
     t = re.sub(r"◎\s?\S+", "◎[언론사]", t)
-    return pat.sub("[언론사]", t)
+    t = re.sub(r"\(?0\d{1,2}\)?[-.\s]?\d{3,4}[-.\s]\d{4}", "[전화번호]", t)
+    t = re.sub(r"[가-힣]{2,4}\s?/\s?(?=\[기자\]|기자)", "", t)
+    t = pat.sub("[언론사]", t)
+    t = re.sub(r"\[언론사\]\s?[가-힣]{2,4}(?=입니다|\s*$|\s?기자)", "[언론사] [기자]", t, flags=re.M)
+    return re.sub(r"(?m)([가-힣]{2,4})입니다\.?\s*$", "[기자]입니다.", t) if "[언론사]" in t else t
 
 
 def resolve_alias(token: str) -> tuple[str, bool]:
@@ -281,6 +285,7 @@ def cmd_show(args) -> int:
 
 
 def cmd_find(args) -> int:
+    args.id, _ = resolve_alias(args.id)
     c = load_cached_article(args.id)
     if not c:
         raise SystemExit(f"캐시에 없음: {args.id}")

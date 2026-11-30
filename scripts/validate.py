@@ -3,10 +3,11 @@
   python scripts/validate.py                    전체 검증(캐시 원문 대조 포함), 결과만 출력
   python scripts/validate.py --event ID         한 사건만
   python scripts/validate.py --write            검증 스탬프·quote_check 기록, 실패 사건은 needs_review로
-  python scripts/validate.py --ci --manifest site/src/generated/manifest.json [--verify-live-days 3]
+  python scripts/validate.py --ci --manifest site/src/generated/manifest.json [--live --ledger PATH]
         CI 모드: 스탬프(해시·검증기 버전) 대조 + 캐시 없이 가능한 모든 검사 → 게시 가능 목록.
-        --verify-live-days N: 최근 N일 안에 스탬프가 찍힌 사건은 기사 원문을 robots.txt 정책대로 다시 받아
-        전체 검증을 한 번 더 한다(손으로 만든 스탬프·quote_check를 믿지 않기 위해).
+        --live: 에이전트가 쓴 quote_check·stats를 믿지 않는다. 장부(--ledger, CI 전용 캐시)에 없는 내용 해시의
+        사건은 기사 원문과 1차 자료를 robots.txt 정책대로 직접 다시 받아 전체 검증을 하고, 통과해야만 장부에 올려 게시한다.
+        다시 받지 못하면(차단·오류) 게시하지 않는다(fail-closed).
   python scripts/validate.py --safety --json    공개 저장소 커밋 전 안전 검사(전문 유출·의도 단정·형식)만. publish.py가 쓴다.
 
 종료 코드: 0 성공(실패 사건은 목록에서 빠질 뿐) · 1 전역 실패 · --strict면 실패 사건이 하나라도 있으면 1.
@@ -68,7 +69,7 @@ EXCLUDE_TEXT_PATHS = [
     re.compile(r"^primary_sources/\d+/(excerpts/\d+/text|url|title|publisher)$"),
     re.compile(r"^(derived|validation)(/|$)"),
     re.compile(r"^articles/\d+/quote_check(/|$)"),
-    re.compile(r"(^|/)(id|status|kind|type|technique|verdict|axis|genre|topic|scope|track|severity|mode|stance|finding|materiality|significance|answer|text_source|reason_not_analyzed|outlet_id|article_id|fact_id|evidence/\d+|basis/\d+|first_known_evidence/\d+|article_ref|source_ref|origin|countries/\d+|at|written_at|reviewed_at|created_at|updated_at|published_at|modified_at|accessed_at|first_known_at|start|end|run_id|sentence_labels|model|status_reason)$"),
+    re.compile(r"(^|/)(id|status|kind|type|technique|verdict|axis|genre|topic|scope|track|severity|mode|stance|finding|materiality|significance|answer|text_source|reason_not_analyzed|outlet_id|article_id|fact_id|evidence/\d+|basis/\d+|first_known_evidence/\d+|article_ref|source_ref|origin|countries/\d+|at|written_at|reviewed_at|created_at|updated_at|published_at|modified_at|accessed_at|first_known_at|start|end|run_id|sentence_labels|model)$"),
 ]
 INTENT_PATH = re.compile(r"^ai_view/intent_speculation/")
 
@@ -172,6 +173,22 @@ def check_leak(event: dict, texts_by_article: dict[str, str]) -> list[str]:
     for aid, n in total.items():
         if n > LEAK_TOTAL_MAX:
             problems.append(f"전문 유출: {aid} 원문과 일치한 조각 총 {n}자(상한 {LEAK_TOTAL_MAX}) — 조각을 이어 붙여도 원문 복사다")
+    # 글자 몇 개를 끼우거나 조사·어미만 바꾼 복사: 8글자 조각 단위 포함률과 공유 조각 수로 본다
+    grams = {aid: {t[i : i + 8] for i in range(0, max(0, len(t) - 7))} for aid, t in norm_texts.items()}
+    shared: dict[str, set] = {aid: set() for aid in grams}
+    for p, s in analysis_texts(event):
+        t = _leaknorm(s)
+        if len(t) < 40:
+            continue
+        sg = {t[i : i + 8] for i in range(0, len(t) - 7)}
+        for aid, g in grams.items():
+            inter = sg & g
+            shared[aid] |= inter
+            if len(sg) and len(inter) / len(sg) >= 0.5 and len(inter) >= 25:
+                problems.append(f"전문 유출 의심 [{p}]: {aid} 원문과 8글자 조각 {len(inter) / len(sg):.0%}가 겹친다(글자 바꿔 넣기·어미 바꾸기도 복사다)")
+    for aid, g in shared.items():
+        if len(g) > 160:
+            problems.append(f"전문 유출: {aid} 원문과 겹치는 8글자 조각이 분석 전체에 {len(g)}개(상한 160)")
     return problems
 
 
@@ -188,6 +205,22 @@ def is_news_url(url: str) -> bool:
     from source import is_news_domain
 
     return is_news_domain(url)
+
+
+def is_primary_domain(url: str) -> bool:
+    """config/primary-sources.yaml의 도메인(와일드카드 포함)에 속하는가. 클라우드 네트워크 허용 목록과 같은 기준."""
+    from common import CONFIG, domain_of, load_yaml
+
+    host = domain_of(url)
+    for src in load_yaml(CONFIG / "primary-sources.yaml")["sources"]:
+        for d in src.get("domains", []):
+            d = d.lower()
+            if d.startswith("*."):
+                if host.endswith(d[1:]) or host == d[2:]:
+                    return True
+            elif host == d or host == "www." + d or "www." + host == d:
+                return True
+    return False
 
 
 # ---------------------------------------------------------------------------
@@ -225,8 +258,9 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         ok_titles = {normalize_ws(x) for x in (t_idx, (c or {}).get("title")) if x}
         if ok_titles and normalize_ws(a["title"]) not in ok_titles:
             errs.append(f"{a['id']}: 제목이 수집 메타데이터의 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
-        elif not ok_titles and len(a["title"]) > 120:
-            warns.append(f"{a['id']}: 인덱스에 없는 기사인데 제목이 길다 — 제목만 넣었는지 확인")
+        elif not ok_titles and not ci:
+            recent = parse_dt(event["created_at"]) >= now_kst() - timedelta(days=40)
+            (errs if recent else warns).append(f"{a['id']}: 제목을 대조할 수집 메타데이터(인덱스·캐시)가 없다 — 수집한 기사만 넣는다")
 
     # 기사 원문(캐시)과 인용·문장 수
     sentence_count: dict[str, int | None] = {}
@@ -287,6 +321,8 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
     for p in event["primary_sources"]:
         if p.get("url") and is_news_url(p["url"]):
             errs.append(f"{p['id']}: 언론사 기사는 1차 자료가 아니다({p['url'][:60]}) — 기사가 근거로 삼은 원문을 찾는다")
+        elif p.get("url") and not is_primary_domain(p["url"]):
+            errs.append(f"{p['id']}: 1차 자료 도메인이 config/primary-sources.yaml 목록에 없다({p['url'][:60]}) — 목록 추가를 실행 기록에 제안하고(사람 검토), 그동안은 쓰지 않는다")
         if p["status"] in ("not_found", "inaccessible") and not p.get("search_note"):
             errs.append(f"{p['id']}: {p['status']}이면 search_note(어디를 어떻게 찾았는지)가 필요하다")
         if p["status"] == "retrieved" and not p.get("url"):
@@ -311,6 +347,8 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
                     r.stats.setdefault("primary_verified", {})[p["id"]] = ex_hash
                 continue
             norm_src = normalize_ws(src["text"])
+            if find_forbidden(p["title"])[0] and normalize_ws(p["title"]) not in norm_src:
+                errs.append(f"{p['id']}: 제목에 강한 표현이 있는데 원문에서 그 제목을 찾을 수 없다 — 원문의 공식 제목을 그대로 쓴다")
             bad = [e for e in p["excerpts"] if normalize_ws(e["text"]) not in norm_src]
             for e in bad:
                 errs.append(f"{p['id']}#{e['id']}: 발췌가 1차 자료 원문과 일치하지 않는다 «{e['text'][:40]}»")
@@ -392,6 +430,9 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         if not aid.startswith(a["outlet_id"] + "-"):
             errs.append(f"{aid}: 기사 ID와 outlet_id가 맞지 않는다")
         sus = suspect.get(aid) or []
+        if sus and a.get("extraction_check"):
+            warns.append(f"{aid}: 본문 추출 의심({sus[0][:40]})을 분석자가 원문과 대조했다고 기록함 — 비평가 확인 대상: {a['extraction_check'][:80]}")
+            sus = []
         h = a["headline"]
         if h["verdict"] in STRONG_HEADLINE:
             if sus:
@@ -504,15 +545,19 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
     if rv["mode"] == "self":
         warns.append("비평가 검토가 자기 검토(self) 모드다 — 사이트에 표시된다")
     if rv["mode"] == "subagent":
-        raw = load_json(DATA / "reviews" / f"{eid}.json")
+        raw_path = DATA / "reviews" / f"{eid}.json"
+        raw = load_json(raw_path)
         if not raw:
             errs.append(f"비평가 원본 출력(data/reviews/{eid}.json)이 없다 — subagent 검토라면 원본을 남겨야 한다")
         else:
-            mine = [(f_["severity"], normalize_ws(f_["issue"])[:25]) for f_ in rv["findings"]]
+            raw_hash = sha256_text(raw_path.read_text(encoding="utf-8"))
+            if rv.get("raw_sha256") != raw_hash:
+                errs.append("review.raw_sha256이 비평가 원본 파일과 다르다(원본을 바꿨거나 해시를 적지 않음)")
+            mine = [(f_["severity"], normalize_ws(f_["issue"])) for f_ in rv["findings"]]
             for rf in raw.get("findings", []):
-                key = (rf.get("severity"), normalize_ws(rf.get("issue", ""))[:25])
+                key = (rf.get("severity"), normalize_ws(rf.get("issue", "")))
                 if key not in mine:
-                    errs.append(f"비평가 지적이 review에 빠졌다: [{rf.get('severity')}] {rf.get('issue', '')[:70]}")
+                    errs.append(f"비평가 지적이 review에 그대로 옮겨지지 않았다: [{rf.get('severity')}] {rf.get('issue', '')[:70]}")
 
     # 표현 규칙
     for p, s in analysis_texts(event):
@@ -571,6 +616,40 @@ def safety_check(event: dict, path: Path) -> list[str]:
     except Exception as e:  # noqa: BLE001
         problems.append(f"안전 검사 실행 실패({type(e).__name__}: {e}) — 확인할 수 없으면 커밋하지 않는다")
     return problems
+
+
+def safety_scan_data() -> dict[str, list[str]]:
+    """data/의 사건 외 파일(비평가 원본·실행 기록·보정 메모·정정 기록·큐 등)도 공개된다. 원문 유출·의도 단정 표현을 본다."""
+    out: dict[str, list[str]] = {}
+    texts = all_cached_texts()
+    norm_texts = {aid: _leaknorm(t) for aid, t in texts.items()}
+    files = [p for p in DATA.rglob("*") if p.is_file() and p.suffix in (".json", ".md") and "events" not in p.parts and "index" not in p.parts]
+    for f in files:
+        probs = []
+        try:
+            if f.suffix == ".json":
+                obj = json.loads(f.read_text(encoding="utf-8"))
+                strings = [s for _, s in walk_strings(obj)]
+            else:
+                strings = f.read_text(encoding="utf-8").splitlines()
+        except Exception as e:  # noqa: BLE001
+            out[str(f.relative_to(ROOT))] = [f"읽기 실패: {type(e).__name__}"]
+            continue
+        for s in strings:
+            if len(s) < 4:
+                continue
+            bad, _ = find_forbidden(s)
+            if bad and "outlets" not in f.parts:
+                probs.append(f"금지 표현 {bad}: «{s[:40]}»")
+            t = _leaknorm(s)
+            for aid, src in norm_texts.items():
+                for i in range(0, max(0, len(t) - LEAK_RUN_MAX)):
+                    if t[i : i + LEAK_RUN_MAX + 1] in src:
+                        probs.append(f"{aid} 원문과 {LEAK_RUN_MAX}자 넘게 일치: «{t[i:i+20]}…»")
+                        break
+        if probs:
+            out[str(f.relative_to(ROOT))] = probs[:5]
+    return out
 
 
 def global_checks() -> tuple[list[str], list[str]]:
@@ -652,6 +731,11 @@ def live_fetch(event: dict) -> list[str]:
             res = {"status": "error", "reason": str(e)}
         if res["status"] not in ("ok", "cached"):
             problems.append(f"{a['id']}: 재수집 실패 {res['status']} {res.get('reason', '')}")
+    for p in event.get("primary_sources", []):
+        if p.get("status") == "retrieved" and p.get("excerpts") and p.get("url"):
+            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "source.py"), "get", p["url"]], cwd=ROOT, capture_output=True, text=True, timeout=180)
+            if r.returncode != 0:
+                problems.append(f"{p['id']}: 1차 자료 재수집 실패 {r.stdout.strip()[:120]}")
     return problems
 
 
@@ -661,7 +745,8 @@ def main() -> None:
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--ci", action="store_true")
     ap.add_argument("--manifest", type=Path)
-    ap.add_argument("--verify-live-days", type=float, default=0)
+    ap.add_argument("--live", action="store_true")
+    ap.add_argument("--ledger", type=Path)
     ap.add_argument("--safety", action="store_true")
     ap.add_argument("--leak-only", action="store_true", help="--safety의 옛 이름")
     ap.add_argument("--json", action="store_true")
@@ -683,25 +768,39 @@ def main() -> None:
                 probs = [f"읽기 실패: {type(e).__name__}"]
             if probs:
                 out[str(p.relative_to(ROOT))] = probs[:10]
+        if not args.event:
+            out.update(safety_scan_data())
         print(json.dumps({"unsafe_files": out, "leak_files": list(out)}, ensure_ascii=False))
         return
 
     g_errs, g_warns = ([], []) if args.event else global_checks()
     titles = index_titles()
+    ledger = load_json(args.ledger, {}) if args.ledger else {}
     results: list[Result] = []
     now = now_kst()
     for p in files:
         ev = load_json(p)
         res = check_event(ev, p, ci=args.ci, titles=titles)
-        if args.ci and args.verify_live_days and ev.get("status") == "published" and res.passed:
-            st = (ev.get("validation") or {}).get("at")
-            if st and parse_dt(st) >= now - timedelta(days=args.verify_live_days):
+        if args.ci and args.live and ev.get("status") == "published" and not ev.get("synthetic") and res.passed:
+            h = content_hash(ev)
+            if h in ledger:
+                res.stats["ci_verified_at"] = ledger[h]
+            else:
                 probs = live_fetch(ev)
-                full = check_event(ev, p, ci=False, titles=titles)
-                live_errs = [e for e in full.errors if "원문 캐시가 없어" not in e]
-                if live_errs:
-                    res.errors.extend(["[CI 재검증] " + e for e in live_errs])
-                res.warnings.extend(["[CI 재검증] " + x for x in probs])
+                if probs:
+                    res.errors.extend(["[CI 재검증 불가 — 게시 보류] " + x for x in probs])
+                else:
+                    ev_live = copy.deepcopy(ev)
+                    for a in ev_live.get("articles", []):
+                        a.pop("quote_check", None)  # 에이전트 기록을 쓰지 않고 다시 받은 원문으로만 본다
+                    if isinstance(ev_live.get("validation"), dict):
+                        ev_live["validation"]["stats"] = {}
+                    full = check_event(ev_live, p, ci=False, titles=titles)
+                    if full.errors:
+                        res.errors.extend(["[CI 재검증] " + e for e in full.errors])
+                    else:
+                        ledger[h] = iso(now_kst())
+                        res.stats["ci_verified_at"] = ledger[h]
         results.append(res)
         if args.write and not args.ci:
             for a in ev.get("articles", []):
@@ -709,7 +808,7 @@ def main() -> None:
                     a["quote_check"] = res.quote_checks[a["id"]]
             if not res.passed and ev.get("status") == "published":
                 ev["status"] = "needs_review"
-                ev["status_reason"] = ("검증 실패: " + " | ".join(res.errors[:3]))[:600]
+                ev["status_reason"] = f"검증 실패 {len(res.errors)}건 — 자세한 내용은 validation.errors"
             stats = dict(res.stats)
             ev["validation"] = {"passed": res.passed, "at": iso(now_kst()), "validator_version": VALIDATOR_VERSION, "content_sha256": "", "errors": res.errors[:50], "warnings": res.warnings[:50], "stats": stats}
             ev["validation"]["content_sha256"] = content_hash(ev)
@@ -733,6 +832,8 @@ def main() -> None:
     }
     if not args.ci:
         dump_json(CACHE / "validate.json", summary)
+    if args.ledger:
+        dump_json(args.ledger, ledger)
     if args.manifest:
         dump_json(args.manifest, {"generated_at": summary["checked_at"], "validator_version": VALIDATOR_VERSION, "publishable": publishable, "excluded": {r.event_id: r.errors[:5] for r in results if not r.passed}})
 

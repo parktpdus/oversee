@@ -3,3 +3,4 @@ dist/
 .astro/
 .shots/
 src/generated/
+.ci-ledger/

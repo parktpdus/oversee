@@ -521,6 +521,12 @@
               "description": "본문 추출 의심 사유(있으면 누락·헤드라인 판정 불가)"
             }
           }
+        },
+        "extraction_check": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 400,
+          "description": "본문 추출 의심(extraction_suspect)이 표시된 기사를 분석자가 원문 페이지와 직접 대조했을 때만: 무엇을 확인했는지. 비평가가 다시 확인한다."
         }
       }
     }

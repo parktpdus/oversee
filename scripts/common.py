@@ -236,7 +236,9 @@ FORBIDDEN_ERROR = [
     r"거짓말", r"거짓", r"조작", r"선동", r"날조", r"왜곡", r"가짜\s?뉴스", r"허위", r"음모", r"세뇌",
     r"프로파간다", r"여론\s?몰이", r"물타기", r"언론\s?플레이", r"악의적", r"의도적", r"고의(?:적|로|성)",
     r"노린\s?(?:것|보도|기사)", r"노렸", r"노리고", r"기레기", r"속이(?:려|기|는)", r"속였", r"호도", r"기만",
-    r"은폐", r"짜깁기", r"오도(?:하|했|한|된|해)", r"사기극", r"꼼수", r"의도를\s?(?:갖고|가지고|숨기)",
+    r"은폐", r"짜깁기", r"오도(?:하|했|한|된|해)", r"사기(?:극|꾼|행각|성)", r"꼼수", r"의도를\s?(?:갖고|가지고|숨기)",
+    r"눈속임", r"흠집\s?내기", r"마녀\s?사냥", r"(?:정치|여론|언론)\s?공작", r"노림수", r"의도된", r"숨겼", r"감췄", r"덮으려",
+    r"(?i:(?<![a-z])mislead[a-z]*)", r"(?i:(?<![a-z])smear[a-z]*)", r"(?i:(?<![a-z])hoax(?:es)?(?![a-z]))",
     # 영어: 한글이 \w라서 \b 대신 '앞뒤가 영문자가 아님'으로 경계를 잡는다(예: 'propaganda였다')
     r"(?i:(?<![a-z])fabricat[a-z]*)", r"(?i:(?<![a-z])propaganda(?![a-z]))", r"(?i:(?<![a-z])lie[sd]?(?![a-z]))", r"(?i:(?<![a-z])lying(?![a-z]))",
     r"(?i:(?<![a-z])manipulat[a-z]*)", r"(?i:(?<![a-z])disinformation(?![a-z]))", r"(?i:(?<![a-z])fake\s+news(?![a-z]))",
@@ -250,11 +252,16 @@ FORBIDDEN_WARN = [r"편파", r"선정적", r"막말", r"궤변", r"억지", r"�
 _ZERO_WIDTH = re.compile(r"[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")
 _QUOTED = re.compile(r"\"[^\"]*\"|“[^”]*”|'[^']*'|‘[^’]*’|「[^」]*」|『[^』]*』|《[^》]*》|〈[^〉]*〉")
 # 따옴표 묶음 뒤에 이런 말이 오면 '누군가의 말·명칭을 옮긴 것'으로 본다(귀속 표지).
+_SPEECH_VERB = r"(?:주장|말|밝히|밝혔|비판|지적|규정|표현했|평가했|비난|언급|썼|적었|보도|발표|공격|반발|반박|호소|촉구|항의|설명|강조|묘사|부르|불렀|칭했|일컬|꼬집|성토|규탄|지칭|명명|질타|반문|되물|외쳤|요구)"
 _ATTRIBUTION_AFTER = re.compile(
-    r"^\s*(?:\)|\]|이?라고|이?라며|이?라는|이?란|이?라\b|는\s?(?:표현|주장|말|규정|지적|비판|평가|혐의|명목|프레임|구호|단어|용어)|"
-    r"(?:이?라는|이?란)\s?(?:표현|주장|말|규정|지적|비판|평가|혐의|명목|프레임|구호|단어|용어)|혐의|(?:등의|같은)\s?(?:표현|주장|말)|"
-    r"[^.!?\"“”'‘’]{0,8}?(?:라고|라며|고)\s?(?:주장|말|밝히|밝혔|비판|지적|규정|표현|평가|반발|반박|강조|설명|공격|비난|언급|호소|촉구|썼|적었|보도))"
+    r"^\s*(?:\)|\]|혐의|"
+    r"(?:이?라고|이?라며|고)\s?" + _SPEECH_VERB + "|"
+    r"(?:이?라는|이?란|등의|같은)\s?(?:주장|말|표현|비판|지적|규정|비난|공격|구호|용어|단어|혐의|명목|프레임|발언|논평|문구)(?:을|를|이|가|은|는|으로|로)?\s?"
+    r"(?:했|썼|내놓|폈|펼|제기|사용|담|꺼냈|붙였|하며|하고|해|내세|들어|들고|반복|이어|되풀이|나왔|나온|받|퍼부|쏟아)|"
+    r"[^.!?\"“”'‘’]{0,8}?(?:라고|라며|고)\s?" + _SPEECH_VERB + ")"
 )
+# 따옴표 뒤가 '필자 자신의 판단'이면(예: '왜곡'이라고 본다, '날조'라는 평가가 맞다) 귀속으로 보지 않는다
+_OWN_JUDGMENT_AFTER = re.compile(r"^[^.!?]{0,20}?(?:본다|봐야|보인다|볼\s?수밖에|생각한다|판단한다|판단된다|맞다|정확하다|옳다|타당하다|틀림없|분명하다|할\s?수\s?있다|해야\s?한다|평가가\s?맞|표현이\s?정확)")
 
 
 def normalize_for_check(text: str) -> str:
@@ -266,19 +273,23 @@ def strip_quoted(text: str) -> str:
     """귀속 표지가 붙은 따옴표 묶음(누군가의 말·혐의명)만 검사에서 뺀다. 표지 없는 따옴표는 그대로 검사한다."""
     out, pos = [], 0
     for m in _QUOTED.finditer(text):
-        after = text[m.end() : m.end() + 14]
+        after = text[m.end() : m.end() + 24]
         out.append(text[pos : m.start()])
-        out.append(" " if _ATTRIBUTION_AFTER.search(after) else m.group(0))
+        attributed = _ATTRIBUTION_AFTER.search(after) and not _OWN_JUDGMENT_AFTER.search(after)
+        out.append(" " if attributed else m.group(0))
         pos = m.end()
     out.append(text[pos:])
     return "".join(out)
 
 
 def _spaced(pattern: str) -> str | None:
-    """3글자 이상 한글 금지어는 글자 사이 공백(예: '거 짓 말')도 잡는다. 2글자 단어는 오탐(강조 작업 → '조 작')이 많아 제외."""
-    if not re.fullmatch(r"[가-힣]{3,}", pattern):
-        return None
-    return r"\s?".join(pattern)
+    """글자 사이에 공백을 끼운 변형(예: '거 짓 말', '조 작했다')도 잡는다.
+    2글자 단어는 '강조 작업'처럼 앞 단어 끝 글자와 우연히 이어지는 오탐을 피하려고, 첫 음절 앞에 한글이 없을 때만 본다."""
+    if re.fullmatch(r"[가-힣]{3,}", pattern):
+        return r"\s?".join(pattern)
+    if re.fullmatch(r"[가-힣]{2}", pattern):
+        return r"(?<![가-힣])" + pattern[0] + r"\s+" + pattern[1]
+    return None
 
 
 def find_forbidden(text: str, allow: set[str] | None = None) -> tuple[list[str], list[str]]:

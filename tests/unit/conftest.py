@@ -48,6 +48,7 @@ def check(tmp_cache):
 
     def _check(ev, ci=False):
         path = tmp_cache / f"{ev['id']}.json"
-        return validate.check_event(copy.deepcopy(ev), path, ci=ci, titles={})
+        titles = {a["id"]: a["title"] for a in json.loads((FIX / "event_min.json").read_text(encoding="utf-8"))["related_articles"]}
+        return validate.check_event(copy.deepcopy(ev), path, ci=ci, titles=titles)
 
     return _check
