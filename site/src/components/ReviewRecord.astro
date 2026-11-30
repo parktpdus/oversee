@@ -1,0 +1,21 @@
+---
+import type { Ev } from "../lib/data";
+import { fmtDate } from "../lib/labels";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const r = ev.review;
+const sev: Record<string, string> = { blocker: "게시 차단급", major: "중대", minor: "경미" };
+---
+<p class="small" style="margin-top:0">
+  {r.mode === "subagent" ? "새 맥락의 비평가 에이전트가 원문과 대조해 반박을 시도했습니다." : <strong>자기 검토: 비평가 에이전트를 쓸 수 없어 분석자가 체크리스트로 검토했습니다.</strong>}
+  <span class="muted"> · {fmtDate(r.reviewed_at)}</span>
+</p>
+<p class="small">{r.summary}</p>
+{r.findings.length > 0 && (
+  <details>
+    <summary class="small">지적 {r.findings.length}건과 처리</summary>
+    <ul class="small" style="padding-left:1.1rem">
+      {r.findings.map((f) => <li><strong>{sev[f.severity]}</strong> [{f.target}] {f.issue}<br /><span class="muted">처리: {f.resolved ? "반영" : "미반영"} — {f.resolution}</span></li>)}
+    </ul>
+  </details>
+)}

@@ -1,0 +1,98 @@
+---
+import Base from "../layouts/Base.astro";
+import { REPO, corrections, latestRuns, outletIndex, symmetryReports } from "../lib/data";
+import { FRAMING, SENTENCE, TEXT_ACCESS, fmtDate } from "../lib/labels";
+const sym = symmetryReports();
+const corr = corrections().corrections.slice().reverse();
+const runs = latestRuns(8);
+const idx = outletIndex();
+const gh = `https://github.com/${REPO}/blob/main`;
+const blocked = idx.filter((o) => o.text_access === "metadata_only");
+const inactive = idx.filter((o) => !o.active);
+---
+<Base title="방법론" current="methodology/" pagefind>
+  <h1 style="margin-top:var(--space-6)">방법론</h1>
+  <div class="prose">
+    <p>Oversee는 같은 사건을 여러 언론사가 어떻게 다르게 보도했는지 해부합니다. 분석은 정해진 시각(하루 네 번)에 실행되는 AI 에이전트가 공개된 절차서 <a href={`${gh}/PLAYBOOK.md`}>PLAYBOOK.md</a>를 따라 합니다. 코드가 하는 일은 수집·검증·집계뿐이고, 판단은 에이전트가 하되 아래 규칙을 기계적으로 검증합니다.</p>
+
+    <h2 id="principles">원칙</h2>
+    <ol>
+      <li><strong>근거가 먼저, 견해는 그다음.</strong> 모든 판정은 기사 원문 문장(인용 또는 문장 위치)이나 1차 자료로 연결됩니다.</li>
+      <li><strong>같은 잣대.</strong> 강한 판정마다 "반대 성향의 언론이 같은 표현을 썼어도 같은 판정을 내렸을까?"를 묻고(미러 체크) 기록합니다. 다르게 판정했을 것 같으면 판정을 고칩니다.</li>
+      <li><strong>AI 견해는 숨기지 않되 분리합니다.</strong> 확신도, 가장 강한 반론, AI 자신의 편향 가능성을 함께 적습니다.</li>
+      <li><strong>언론사 성향은 맥락이지 판정 근거가 아닙니다.</strong> 기사는 언론사 이름을 가린 채 먼저 읽고(블라인드 판독) 내용으로 판정합니다. 평소 성향과의 일치·이탈은 집계 스크립트가 따로 계산합니다.</li>
+    </ol>
+
+    <h2 id="unit">사건 단위 분석</h2>
+    <p>비슷한 제목을 자동으로 묶어 후보를 만들고(문자 n-gram TF-IDF), 에이전트가 기사를 읽고 사건을 확정합니다. 사건마다 다음을 만듭니다.</p>
+    <ul>
+      <li><strong>사실 목록</strong>: 원자 단위 사실과 상태. <em>확인됨</em> = 1차 자료로 직접 확인했거나 <em>독립</em> 출처 2곳 이상(같은 통신 기사·같은 보도자료를 받아쓴 기사들은 1곳으로 셈), <em>논쟁 중</em> = 출처끼리 충돌, <em>미확인</em> = 출처가 하나뿐. 발언은 'A는 ~라고 말했다'로 써서 발언 사실과 발언 내용의 진위를 구분합니다.</li>
+      <li><strong>보도 매트릭스</strong>: 사실 × 언론사. 누락에는 늘 다른 가능한 설명(지면 한계, 보도 시점에 미확인 등)을 함께 적습니다.</li>
+      <li><strong>블라인드스팟</strong>: 수집 범위에서 이 사건 보도를 찾지 못한 언론사, 특정 성향만 다룬 사건. '보도하지 않았다'는 단정이 아닙니다.</li>
+      <li><strong>1차 자료 대조</strong>: 보도자료·판결문·회의록·공시·통계 원문과 기사 서술을 나란히 놓고 축약·과장·맥락 삭제를 표시합니다. 찾지 못하면 '찾지 못함'으로 공개합니다.</li>
+      <li><strong>관점별 스틸맨</strong>, <strong>타임라인</strong>(사건 전개와 보도 전개·정정).</li>
+    </ul>
+
+    <h2 id="article">기사 단위 분석</h2>
+    <ul>
+      {Object.entries(SENTENCE).map(([k, v]) => <li><span class={`mk mk-${k}`}>{v.ko}</span> — {v.desc}</li>)}
+    </ul>
+    <p>헤드라인 정직성(본문보다 강한지), 프레이밍 기법 12가지({Object.values(FRAMING).map((f) => f.ko).join(", ")}), 출처 균형(입장별 인용 분량·익명 비율), 누락, 성향 일치도, 품질 점수(AI 견해로 표시)를 봅니다.</p>
+
+    <h2 id="outlets">언론사 성향 산정</h2>
+    <p><strong>평판 성향</strong>은 학계 연구, 언론 관련 기관 보고서, 사시·편집강령 같은 자기 서술, 소유 구조 공시 등 공개 근거로 정리하고 축마다 확신도를 답니다. 백과사전 같은 2차 정리만 있으면 확신도를 낮추고, 근거가 부족하면 평가를 보류합니다. <strong>관측 성향</strong>은 이 앱이 분석한 기사의 신호를 평균한 값이며, 30건 미만이면 '표본 부족'으로 표시합니다. 둘이 다르면 그 차이를 그대로 보여 줍니다.</p>
+
+    <h2 id="checks">검증과 검토</h2>
+    <p>게시 전 자동 검증(<a href={`${gh}/scripts/validate.py`}>validate.py</a>)이 다음을 강제합니다. 인용이 원문과 정확히 일치하는지, 모든 판정에 근거가 있는지, 강한 판정에 미러 체크가 있는지, 의도를 단정하는 말(거짓말·조작·선동 등)이 따옴표 밖에 없는지, 기사 원문이 인용 밖으로 새어 나가지 않았는지(30자 이상 연속 일치 검사). 검증을 통과하지 못한 사건은 게시되지 않고, 검증 뒤에 내용이 바뀌어도(해시 불일치) 게시되지 않습니다. 이어서 새 맥락의 비평가 에이전트가 원문과 대조해 반박을 시도하고, 해결되지 않은 중대 지적이 있으면 게시하지 않습니다. 검토 기록은 사건마다 공개합니다.</p>
+
+    <h2 id="symmetry">대칭성 테스트</h2>
+    <p>내용 구조는 같고 성향만 바꾼 가상 기사 쌍을 매주 같은 방법론으로 분석해, 판정이 성향에 따라 달라지는지 확인합니다.</p>
+  </div>
+  {sym.length === 0 ? <p class="prose muted">아직 대칭성 테스트 결과가 없습니다.</p> : (
+    <div class="prose">
+      {sym.slice(0, 3).map((s) => (
+        <section style="margin-bottom:var(--space-5)">
+          <h3>{s.date} — 쌍 {s.pairs_total}개 중 비대칭 {s.pairs_asymmetric}개</h3>
+          <ul class="small">{s.pairs.map((p) => <li><strong>{p.pair}</strong>: {p.complete ? (p.flags && p.flags.length ? p.flags.join("; ") : "판정 일치") : "미완료"}</li>)}</ul>
+          <p class="small muted">방향별 가혹도: {Object.entries(s.harshness_by_favored_side).map(([k, v]) => `${k} ${v}`).join(" · ")} — {s.note}</p>
+          {s.errors.length > 0 && <p class="small">오류: {s.errors.join("; ")}</p>}
+        </section>
+      ))}
+    </div>
+  )}
+
+  <div class="prose">
+    <h2 id="collection">수집 범위와 공정성</h2>
+    <p>RSS와 언론사가 robots.txt에 공개한 뉴스 사이트맵만 씁니다. 포털 뉴스 페이지는 수집하지 않습니다. 기사 본문은 robots.txt가 이 수집기(OverseeBot)와 Claude의 사용자 요청형 접근(Claude-User, Claude-Code)을 모두 허용할 때만 가져옵니다. 정체를 바꾸거나 차단을 우회하지 않습니다.</p>
+    {blocked.length > 0 && <p><strong>본문 접근이 거부되어 제목·시각만 쓰는 언론사</strong>: {blocked.map((o) => o.name).join(", ")}. 이 언론사들은 헤드라인 비교와 블라인드스팟에는 포함되지만 심층 분석에서는 빠지므로, 심층 분석 표본이 이 언론사들의 보도를 대표하지 못합니다.</p>}
+    {inactive.length > 0 && <p><strong>수집하지 않는 언론사</strong>: {inactive.map((o) => `${o.name}(${o.inactive_reason?.split("확인: ")[1]?.split(".")[0] || "사유 기록"})`).join(", ")}</p>}
+  </div>
+  <div class="table-wrap prose" style="max-width:none">
+    <table>
+      <thead><tr><th scope="col">언론사</th><th scope="col">수집 경로</th><th scope="col">본문</th><th scope="col">확인 기록</th></tr></thead>
+      <tbody>{idx.map((o) => <tr><th scope="row">{o.name}</th><td class="small">{o.active ? o.collection.join(", ") : "비활성"}</td><td class="small">{TEXT_ACCESS[o.text_access || "none"]}</td><td class="small muted">{o.verified || o.inactive_reason}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2 id="limits">이 앱의 한계</h2>
+    <ul>
+      <li>실행 주기(하루 네 번) 때문에 속보는 늦게 반영됩니다. 사건이 전개되는 중이면 분석 시점 이후의 사실은 빠져 있을 수 있습니다.</li>
+      <li>AI도 틀립니다. 문장 분류·프레이밍 판정에는 해석의 여지가 있고, 비평가 에이전트도 같은 계열의 모델이라 맹점이 겹칠 수 있습니다.</li>
+      <li>블라인드스팟은 RSS·사이트맵 수집 범위에 한정됩니다. 수집 시점 사이에 올라왔다 내려간 기사는 놓칠 수 있습니다.</li>
+      <li>저작권 보호를 위해 기사당 인용은 5개·120자까지만 싣습니다. 나머지 근거는 '몇 번째 문장'으로 가리키니 원문에서 확인해 주세요.</li>
+      <li>평판 성향은 공개 근거의 요약이며 확정적 평가가 아닙니다. 관측 성향은 분석한 사건 선택에 좌우됩니다.</li>
+    </ul>
+
+    <h2 id="corrections">정정 기록</h2>
+    {corr.length === 0 ? <p class="muted">아직 정정한 판정이 없습니다. 오류를 발견하면 <a href={`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("정정 요청: ")}`}>GitHub 이슈</a>로 알려 주세요.</p> : (
+      <ul>{corr.map((c) => <li><time datetime={c.at}>{fmtDate(c.at)}</time> [{c.target}] {c.before} → {c.after} — {c.reason} <span class="muted">({c.found_by})</span></li>)}</ul>
+    )}
+
+    <h2 id="runs">최근 실행 기록</h2>
+    {runs.length === 0 ? <p class="muted">아직 실행 기록이 없습니다.</p> : (
+      <ul class="small">{runs.map((r) => <li><span class="mono">{r.run_id}</span> {r.trigger} · 새 기사 {r.collected.new_articles}건 · 처리 {r.processed.length}건 · 검증 통과 {r.validation.passed}/실패 {r.validation.failed} · 푸시 {r.push.branch}{r.doctor.blocked.length > 0 && ` · 막힌 소스 ${r.doctor.blocked.length}곳`}</li>)}</ul>
+    )}
+    <p class="small"><a href={`${gh}/PLAYBOOK.md`}>PLAYBOOK 전문</a> · <a href={`${gh}/DECISIONS.md`}>설계 결정 기록</a> · <a href={`https://github.com/${REPO}`}>저장소</a></p>
+  </div>
+</Base>

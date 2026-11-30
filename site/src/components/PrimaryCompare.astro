@@ -1,0 +1,35 @@
+---
+import type { Ev } from "../lib/data";
+import Refs from "./Refs.astro";
+import { COMPARISON, PRIMARY_STATUS, PRIMARY_TYPE, fmtDate } from "../lib/labels";
+import { resolveRef } from "../lib/refs";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+---
+{ev.primary_sources.length === 0 && <p class="muted">이 사건에는 대조할 1차 자료를 기록하지 않았습니다.</p>}
+<div style="display:grid; gap:var(--space-5)">
+  {ev.primary_sources.map((p) => (
+    <section id={`src-${p.id}`} style="scroll-margin-top:5rem">
+      <p class="kicker" style="margin:0">{p.id} · {PRIMARY_TYPE[p.type]} · <span class={p.status === "retrieved" ? "badge confirmed" : "badge unverified"}>{PRIMARY_STATUS[p.status]}</span></p>
+      <h3 style="margin:0.2rem 0">{p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a> : p.title}</h3>
+      <p class="small muted" style="margin:0 0 var(--space-2)">{p.publisher}{p.published_at && ` · ${fmtDate(p.published_at, false)}`}{p.accessed_at && ` · 확인 ${fmtDate(p.accessed_at)}`}</p>
+      {p.search_note && <p class="small notice-box">{p.search_note}</p>}
+      {(p.comparisons || []).map((c) => {
+        const src = resolveRef(ev, c.source_ref);
+        const art = resolveRef(ev, c.article_ref);
+        return (
+          <div style="margin-bottom:var(--space-3)">
+            <p class="small" style="margin:0 0 0.3rem"><span class={c.finding === "consistent" ? "badge confirmed" : "badge omit"}>{COMPARISON[c.finding]}</span> {c.note}</p>
+            <div class="side-by-side">
+              <div class="src"><p class="kicker" style="margin:0">원문</p><p style="margin:0">{src.text || src.label}</p></div>
+              <div class="art"><p class="kicker" style="margin:0">기사 서술 · {art.label}</p><p style="margin:0">{art.text || <a href={art.href} target="_blank" rel="noopener noreferrer" data-outlet={art.outlet} data-article={c.article_ref.split(/[#@]/)[0]} data-event={ev.id}>원문에서 확인</a>}</p></div>
+            </div>
+          </div>
+        );
+      })}
+      {(p.excerpts || []).length > 0 && (p.comparisons || []).length === 0 && (
+        <ul class="small">{p.excerpts!.map((e) => <li>“{e.text}” {e.locator && <span class="muted">({e.locator})</span>}</li>)}</ul>
+      )}
+    </section>
+  ))}
+</div>

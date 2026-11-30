@@ -1,0 +1,29 @@
+---
+// 증거 참조를 위첨자 링크로. expand면 펼쳐서 근거 문구까지 보여준다.
+import type { Ev } from "../lib/data";
+import { resolveRef } from "../lib/refs";
+interface Props { ev: Ev; refs?: string[]; expand?: boolean; label?: string }
+const { ev, refs = [], expand = false, label = "근거" } = Astro.props;
+const items = refs.map((r) => resolveRef(ev, r));
+---
+{items.length > 0 && !expand && (
+  <span class="refs" aria-label={`${label} ${items.length}개`}>
+    {items.map((it) => (
+      <a class="ref" href={it.href} title={`${it.label}${it.text ? " — " + it.text : ""}`} {...(it.external ? { target: "_blank", rel: "noopener noreferrer", "data-outlet": it.outlet, "data-article": it.ref.split(/[#@]/)[0], "data-event": ev.id } : {})}>[{it.short}]</a>
+    ))}
+  </span>
+)}
+{items.length > 0 && expand && (
+  <details class="ref-details">
+    <summary class="small">{label} {items.length}개 펼치기</summary>
+    <ul class="small" style="margin:0.4rem 0 0; padding-left:1.2rem">
+      {items.map((it) => (
+        <li>
+          <a href={it.href} {...(it.external ? { target: "_blank", rel: "noopener noreferrer", "data-outlet": it.outlet, "data-article": it.ref.split(/[#@]/)[0], "data-event": ev.id } : {})}>{it.label}</a>
+          {it.text && <span class="muted"> — {it.text}</span>}
+          <span class="mono muted"> {it.ref}</span>
+        </li>
+      ))}
+    </ul>
+  </details>
+)}

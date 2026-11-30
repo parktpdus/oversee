@@ -1,0 +1,18 @@
+---
+import type { Ev } from "../lib/data";
+import Refs from "./Refs.astro";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+---
+<p class="small muted" style="margin-top:0">각 입장을 지지하는 사람이 "맞다, 그게 우리 논리"라고 인정할 수준으로, 가장 강한 형태로 정리했습니다. 남은 질문은 모든 입장에 같은 수준으로 붙입니다.</p>
+<div class="grid-2">
+  {ev.perspectives.map((v) => (
+    <section style="border-top:1px solid var(--ink); padding-top:var(--space-3)">
+      <h3 style="margin-bottom:0.2rem">{v.label}</h3>
+      <p class="small muted" style="margin:0 0 var(--space-2)">{v.holders.join(", ")}</p>
+      <p>{v.steelman} <Refs ev={ev} refs={v.evidence} /></p>
+      <ul class="small" style="padding-left:1.1rem">{v.key_premises.map((k) => <li>{k}</li>)}</ul>
+      {v.open_questions && v.open_questions.length > 0 && <p class="small"><strong>이 입장이 답해야 할 질문</strong> {v.open_questions.join(" / ")}</p>}
+    </section>
+  ))}
+</div>

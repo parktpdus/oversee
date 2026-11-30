@@ -1,0 +1,27 @@
+---
+import type { Ev } from "../lib/data";
+import LeanBar from "./LeanBar.astro";
+import { TOPIC, controversyWord, fmtDate } from "../lib/labels";
+interface Props { ev: Ev; lead?: boolean }
+const { ev, lead = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const d = ev.derived;
+const nAnalyzed = ev.articles.length;
+const nOutlets = d?.outlets_covering.length ?? nAnalyzed;
+---
+<li class={`event-item reveal ${lead ? "lead-event" : ""}`}>
+  <div>
+    <p class="kicker" style="margin:0 0 0.3rem">{TOPIC[ev.topic] || ev.topic}{ev.sample && " · 개발용 샘플(가상)"}</p>
+    <h3><a href={`${base}events/${ev.id}/`}>{ev.title}</a></h3>
+    <p style="margin:0.4rem 0 0">{ev.summary.ten_sec}</p>
+  </div>
+  <div>
+    <LeanBar dist={d?.lean_distribution || {}} />
+    <p class="meta" style="margin:0.5rem 0 0">
+      언론사 {nOutlets}곳 보도 · 심층 분석 {nAnalyzed}건<br />
+      논쟁도 <span class="stat-inline">{ev.controversy.score.toFixed(1)}</span>({controversyWord(ev.controversy.score)})
+      {d && d.blindspot.not_covered.length > 0 && <> · 수집 범위에서 미보도 {d.blindspot.not_covered.length}곳</>}<br />
+      <time datetime={ev.updated_at}>{fmtDate(ev.updated_at)} 갱신</time>
+    </p>
+  </div>
+</li>

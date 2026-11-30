@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+const base = import.meta.env.BASE_URL;
+---
+<Base title="검색" current="search/">
+  <h1 style="margin-top:var(--space-6)">검색</h1>
+  <p class="prose muted">사건·언론사·방법론 전체에서 찾습니다. 분야, 언론사, 프레이밍 기법, 기간으로 거를 수 있습니다.</p>
+  <link href={`${base}pagefind/pagefind-ui.css`} rel="stylesheet" />
+  <div id="search" style="margin-top:var(--space-4)"></div>
+  <noscript><p>검색에는 자바스크립트가 필요합니다. <a href={`${base}events/`}>사건 목록</a>에서 거를 수도 있습니다.</p></noscript>
+  <script is:inline define:vars={{ base }}>
+    const s = document.createElement("script");
+    s.src = base + "pagefind/pagefind-ui.js";
+    s.onload = () => {
+      new PagefindUI({ element: "#search", showSubResults: true, showImages: false, translations: { placeholder: "검색어를 입력하세요", zero_results: "[SEARCH_TERM]에 맞는 결과가 없습니다", filters_label: "거르기", many_results: "[COUNT]개 결과", one_result: "1개 결과", load_more: "더 보기", search_label: "이 사이트 검색" } });
+    };
+    s.onerror = () => { document.getElementById("search").textContent = "검색 색인이 아직 없습니다(배포 빌드에서 생성됩니다)."; };
+    document.head.appendChild(s);
+  </script>
+  <style is:global>
+    .pagefind-ui { --pagefind-ui-font: var(--font-body); --pagefind-ui-primary: var(--ink); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--paper); --pagefind-ui-border: var(--rule-strong); --pagefind-ui-tag: var(--paper-2); --pagefind-ui-border-radius: 3px; }
+  </style>
+</Base>

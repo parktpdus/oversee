@@ -1,0 +1,34 @@
+---
+import type { Ev } from "../lib/data";
+import Refs from "./Refs.astro";
+import { FACT_KIND, FACT_STATUS, MATERIALITY } from "../lib/labels";
+interface Props { ev: Ev; limit?: number }
+const { ev, limit } = Astro.props;
+const order = { confirmed: 0, disputed: 1, unverified: 2 } as Record<string, number>;
+const facts = [...ev.facts].sort((a, b) => (order[a.status] - order[b.status]) || (a.materiality === "core" ? -1 : 0));
+const shown = limit ? facts.filter((f) => f.materiality === "core").slice(0, limit) : facts;
+const counts = ev.facts.reduce((m, f) => ((m[f.status] = (m[f.status] || 0) + 1), m), {} as Record<string, number>);
+---
+<p class="small muted" style="margin-top:0">
+  {Object.entries(FACT_STATUS).map(([k, v]) => counts[k] ? <span style="margin-right:1rem"><span class={`badge ${k}`}>{v.ko}</span> {counts[k]}개 — {v.desc}</span> : null)}
+</p>
+<ol style="list-style:none; padding:0; margin:0; display:grid; gap:var(--space-3)">
+  {shown.map((f) => (
+    <li id={`fact-${f.id}`} style="scroll-margin-top:5rem">
+      <div style="display:flex; gap:0.6rem; align-items:baseline; flex-wrap:wrap">
+        <span class="mono muted">{f.id}</span>
+        <span class={`badge ${f.status}`}>{FACT_STATUS[f.status].ko}</span>
+        <span class="small muted">{FACT_KIND[f.kind]} · {MATERIALITY[f.materiality]}</span>
+      </div>
+      <p style="margin:0.25rem 0 0.2rem; font-weight:600">{f.text}</p>
+      <p class="small muted" style="margin:0 0 0.2rem">{f.basis}{typeof f.independent_sources === "number" && ` · 독립 출처 ${f.independent_sources}곳`}</p>
+      {f.number_trace && (
+        <p class="small" style="margin:0 0 0.2rem">
+          <strong>수치 추적</strong> {f.number_trace.value} — {f.number_trace.traced ? "원 출처 확인" : "원 출처를 찾지 못함"}: {f.number_trace.note}
+        </p>
+      )}
+      {f.conflicts?.map((c) => <p class="small" style="margin:0 0 0.2rem"><strong>충돌</strong> {c.description} <Refs ev={ev} refs={c.evidence} /></p>)}
+      <Refs ev={ev} refs={f.evidence} expand label="근거" />
+    </li>
+  ))}
+</ol>

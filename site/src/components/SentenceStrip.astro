@@ -1,0 +1,15 @@
+---
+// 기사 DNA: 문장마다 한 칸. 무늬로 사실·주장·해석·의견을 구분(색만으로 구분하지 않음).
+interface Props { labels: string; stats?: Record<string, number> }
+const { labels, stats } = Astro.props;
+const body = Math.max(1, [...labels].filter((c) => c !== "-").length);
+const cnt = (c: string) => [...labels].filter((x) => x === c).length;
+const desc = `문장 ${labels.length}개: 사실 ${cnt("F")}, 주장 ${cnt("C")}, 해석 ${cnt("I")}, 의견 ${cnt("O")}, 비본문 ${cnt("-")}`;
+---
+<div role="img" aria-label={desc}>
+  <div class="strip" aria-hidden="true">{[...labels].map((c) => <i class={c === "-" ? "N" : c} />)}</div>
+  <p class="small" style="margin:0" aria-hidden="true">
+    사실 <span class="stat-inline">{Math.round((100 * cnt("F")) / body)}%</span> · 주장 <span class="stat-inline">{Math.round((100 * cnt("C")) / body)}%</span> · 해석 <span class="stat-inline">{Math.round((100 * cnt("I")) / body)}%</span> · 의견 <span class="stat-inline">{Math.round((100 * cnt("O")) / body)}%</span>
+    <span class="muted"> (본문 문장 {body}개)</span>
+  </p>
+</div>

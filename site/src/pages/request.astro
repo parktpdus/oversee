@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+import RequestForm from "../islands/RequestForm.tsx";
+import { REPO, queue } from "../lib/data";
+import { fmtDate } from "../lib/labels";
+const q = queue().requests.slice().reverse();
+const ST: Record<string, string> = { queued: "대기", processing: "처리 중", done: "완료", rejected: "거절", failed: "실패" };
+const base = import.meta.env.BASE_URL;
+---
+<Base title="분석 요청" current="request/">
+  <h1 style="margin-top:var(--space-6)">분석 요청</h1>
+  <p class="prose">이 사이트는 서버가 없는 정적 사이트라 요청을 바로 처리하지 않습니다. 요청은 GitHub 저장소의 대기열(<code>data/queue.json</code>)에 쌓이고, <strong>다음 정기 실행 때 처리됩니다</strong>(하루 네 번, 07·12·18·22시 무렵). 같은 사건의 다른 언론사 보도를 함께 찾아 사건 단위로 분석합니다.</p>
+  <RequestForm client:load repo={REPO} />
+  <section style="margin-top:var(--space-7)" aria-labelledby="q-h">
+    <h2 id="q-h">처리 상태</h2>
+    <p class="small muted">사이트가 마지막으로 빌드된 시점의 대기열입니다.</p>
+    {q.length === 0 ? <p>대기 중인 요청이 없습니다.</p> : (
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">URL</th><th scope="col">상태</th><th scope="col">결과</th><th scope="col">처리 시각</th></tr></thead>
+          <tbody>
+            {q.map((r) => (
+              <tr>
+                <td class="small" style="word-break:break-all">{r.url}</td>
+                <td>{ST[r.status || "queued"]}</td>
+                <td class="small">{r.event_id ? <a href={`${base}events/${r.event_id}/`}>{r.message || "사건 보기"}</a> : r.message || "—"}</td>
+                <td class="small">{r.processed_at ? fmtDate(r.processed_at) : "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</Base>

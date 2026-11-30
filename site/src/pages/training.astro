@@ -1,0 +1,51 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import Base from "../layouts/Base.astro";
+import Training, { type FramingItem, type SentenceItem } from "../islands/Training.tsx";
+import { ROOT, events, outletName } from "../lib/data";
+import { FRAMING, SENTENCE } from "../lib/labels";
+const base = import.meta.env.BASE_URL;
+const sentences: SentenceItem[] = [];
+const framing: FramingItem[] = [];
+for (const ev of events()) {
+  for (const a of ev.articles) {
+    const src = `${outletName(a.outlet_id)} · ${ev.title}`;
+    const href = `${base}events/${ev.id}/#art-${a.id}`;
+    for (const q of a.quotes) sentences.push({ id: `${a.id}#${q.id}`, text: q.text, label: q.label as SentenceItem["label"], reason: q.label_reason, source: src, href });
+    for (const t of a.framing) {
+      const qref = t.evidence.find((r) => r.startsWith(a.id + "#q"));
+      const href2 = href;
+      if (qref) {
+        const q = a.quotes.find((x) => x.id === qref.split("#")[1]);
+        if (q) framing.push({ id: `${a.id}:${t.technique}`, text: q.text, kind: "quote", techniques: [t.technique], explanation: t.explanation, source: src, href: href2 });
+      } else if (t.evidence.includes(`${a.id}#h`)) {
+        framing.push({ id: `${a.id}:${t.technique}:h`, text: a.title, kind: "headline", techniques: [t.technique], explanation: t.explanation, source: src, href: href2 });
+      }
+    }
+  }
+}
+// 대칭성 테스트용 가상 기사 분석 결과도 훈련 문제로 쓴다(저작권 문제 없는 자체 작성 문장)
+const resDir = path.join(ROOT, "tests", "symmetry", "results");
+if (fs.existsSync(resDir)) {
+  for (const date of fs.readdirSync(resDir).sort().slice(-1)) {
+    for (const f of fs.readdirSync(path.join(resDir, date)).filter((x) => x.endsWith(".json"))) {
+      try {
+        const r = JSON.parse(fs.readFileSync(path.join(resDir, date, f), "utf8"));
+        const src = "가상 기사(대칭성 테스트용)";
+        for (const q of r.quotes || []) sentences.push({ id: `${r.id}#${q.id}`, text: q.text, label: q.label, reason: q.label_reason, source: src });
+        for (const t of r.framing || []) {
+          const qref = (t.evidence || []).find((x: string) => x.includes("#q"));
+          const q = qref && (r.quotes || []).find((x: any) => x.id === qref.split("#")[1]);
+          if (q) framing.push({ id: `${r.id}:${t.technique}`, text: q.text, kind: "quote", techniques: [t.technique], explanation: t.explanation, source: src });
+        }
+      } catch {}
+    }
+  }
+}
+---
+<Base title="훈련 모드" current="training/">
+  <h1 style="margin-top:var(--space-6)">훈련 모드</h1>
+  <p class="prose">분석된 기사의 실제 문장으로 연습합니다. 고른 답을 AI 분석과 비교해 보여 줍니다. AI의 판정이 정답이라는 뜻은 아닙니다. 다르게 봤다면 그 이유를 생각해 보세요. 점수는 이 기기에만 저장됩니다.</p>
+  <Training client:load sentences={sentences} framing={framing} framingNames={FRAMING} labelNames={SENTENCE} />
+</Base>

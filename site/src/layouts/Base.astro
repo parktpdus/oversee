@@ -1,0 +1,76 @@
+---
+import "@fontsource/ibm-plex-sans-kr/400.css";
+import "@fontsource/ibm-plex-sans-kr/600.css";
+import "@fontsource/hahmlet/600.css";
+import "@fontsource/hahmlet/700.css";
+import "@fontsource/ibm-plex-mono/400.css";
+import "../styles/global.css";
+import Settings from "../islands/Settings.tsx";
+import DietRecorder from "../islands/DietRecorder.tsx";
+
+interface Props {
+  title: string;
+  description?: string;
+  current?: string;
+  pagefind?: boolean;
+}
+const { title, description = "같은 사건을 여러 언론사가 어떻게 다르게 보도했는지 해부합니다. 사실·주장·해석을 구분하고 빠진 사실과 프레이밍을 근거와 함께 보여줍니다.", current = "", pagefind = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const u = (p: string) => `${base}${p}`.replace(/\/{2,}/g, "/");
+const nav = [
+  ["", "오늘의 사건"],
+  ["events/", "사건 목록"],
+  ["outlets/", "언론사"],
+  ["diet/", "내 뉴스 식단"],
+  ["training/", "훈련"],
+  ["request/", "분석 요청"],
+  ["methodology/", "방법론"],
+  ["search/", "검색"],
+];
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · Oversee</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={u("favicon.svg")} type="image/svg+xml" />
+    <script is:inline>
+      // 깜빡임 없이 저장된 테마·설정 적용(서버로 보내지 않는다)
+      try {
+        const t = localStorage.getItem("oversee.theme");
+        if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+        if (localStorage.getItem("oversee.aiCollapsed") === "1") document.documentElement.dataset.aiCollapsed = "1";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="masthead">
+      <div class="shell">
+        <div class="masthead-row">
+          <a class="wordmark" href={u("")}>Oversee<span>같은 사건, 다른 기사</span></a>
+          <Settings client:idle />
+        </div>
+        <nav class="nav" aria-label="주요 메뉴">
+          {nav.map(([href, label]) => <a href={u(href)} aria-current={current === href ? "page" : undefined}>{label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="shell" data-pagefind-body={pagefind ? "" : undefined}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="shell prose">
+        <p>
+          Oversee는 기사 전문을 저장하지 않습니다. 기사마다 120자 이내 인용 5개까지만 싣고, 나머지 근거는 원문 문장 위치로 가리킵니다. 분석은 정해진 시각에 실행되는 AI 에이전트가 하며, AI도 틀릴 수 있습니다.
+          <a href={u("methodology/")}>방법론과 한계</a> · <a href={u("methodology/#corrections")}>정정 기록</a>
+        </p>
+        <p class="muted">기사를 열면 그 기록이 이 기기의 브라우저(localStorage)에만 저장되어 '내 뉴스 식단'에 쓰입니다. 서버로 보내지 않습니다.</p>
+      </div>
+    </footer>
+    <DietRecorder client:idle />
+  </body>
+</html>

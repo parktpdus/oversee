@@ -1,0 +1,38 @@
+---
+// 사실 × 언론사. 누락 칸을 강조(적색 바탕 + ✕ + 글자). 같은 언론사 기사 중 하나라도 보도하면 '보도함'.
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import { COVERAGE } from "../lib/labels";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const cov = ev.derived?.coverage_by_outlet || {};
+const outlets = [...new Set(ev.articles.map((a) => a.outlet_id))];
+const blocked = [...new Set(ev.related_articles.filter((r) => r.reason_not_analyzed === "text_access_blocked").map((r) => r.outlet_id))].filter((o) => !outlets.includes(o));
+---
+<ul class="legend" aria-label="표 기호">
+  {Object.entries(COVERAGE).map(([k, v]) => <li><span class={`cell ${k}`}>{v.sym}</span>{v.ko}</li>)}
+</ul>
+<div class="table-wrap" style="margin-top:var(--space-3)" tabindex="0" role="region" aria-label="보도 매트릭스(가로로 스크롤)">
+  <table class="matrix">
+    <caption class="visually-hidden">사실별 언론사 보도 여부</caption>
+    <thead>
+      <tr>
+        <th scope="col">사실</th>
+        {outlets.map((o) => <th scope="col">{outletName(o)}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {ev.facts.map((f) => (
+        <tr>
+          <th scope="row"><a href={`#fact-${f.id}`} class="mono" style="text-decoration:none">{f.id}</a> {f.text}</th>
+          {outlets.map((o) => {
+            const c = cov[f.id]?.[o];
+            const st = c?.status || "none";
+            return <td><span class={`cell ${st}`} title={c?.note || ""}>{COVERAGE[st]?.sym || "—"}<span class="visually-hidden">{COVERAGE[st]?.ko || "정보 없음"}</span></span>{c?.status === "omitted" && c.significance === "high" && <span class="visually-hidden">(중요도 높음)</span>}</td>;
+          })}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+{blocked.length > 0 && <p class="small muted" style="margin-top:var(--space-2)">본문을 볼 수 없어 표에서 빠진 언론사: {blocked.map((o) => outletName(o)).join(", ")} (robots.txt가 본문 자동 접근을 거부). 제목은 헤드라인 비교에 있습니다.</p>}

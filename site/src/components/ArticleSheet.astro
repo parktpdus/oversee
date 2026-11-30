@@ -1,0 +1,142 @@
+---
+// 기사 한 건의 교정지: 문장 분류 띠, 인용(교정 부호), 헤드라인 판정, 프레이밍 태그(+미러 체크), 출처 균형, 누락, 성향 일치/이탈, 품질(AI 견해).
+import type { ArticleAnalysis } from "../generated/types";
+import type { Ev } from "../lib/data";
+import { outletName, politicsLean } from "../lib/data";
+import LeanTag from "./LeanTag.astro";
+import Refs from "./Refs.astro";
+import SentenceStrip from "./SentenceStrip.astro";
+import { ALIGN, AXES, COVERAGE, FRAMING, GENRE, HEADLINE, SENTENCE, SOURCE_TYPE, axisWord, fmtDate, pct } from "../lib/labels";
+import { articleAnchor } from "../lib/refs";
+interface Props { ev: Ev; a: ArticleAnalysis }
+const { ev, a } = Astro.props;
+const d = ev.derived?.articles?.[a.id];
+const persp = Object.fromEntries(ev.perspectives.map((p) => [p.id, p.label]));
+const omitted = a.coverage.filter((c) => c.status === "omitted").sort((x, y) => ({ high: 0, medium: 1, low: 2 } as any)[x.significance!] - ({ high: 0, medium: 1, low: 2 } as any)[y.significance!]);
+const different = a.coverage.filter((c) => c.status === "different");
+const factText = (id: string) => ev.facts.find((f) => f.id === id)?.text;
+const sb = d?.source_balance;
+const stanceRows = sb ? Object.entries(sb.by_stance).sort((x, y) => y[1] - x[1]) : [];
+const q = a.quality;
+const qRows = [["factual_accuracy", "사실 정확성"], ["context", "맥락 충실도"], ["source_balance", "출처 균형"], ["headline_honesty", "헤드라인 정직성"]] as const;
+---
+<article class="article-sheet" id={articleAnchor(a.id)} style="scroll-margin-top:5rem" data-pagefind-ignore>
+  <header>
+    <p class="kicker" style="margin:0"><LeanTag outlet={a.outlet_id} /> · {GENRE[a.genre]} · <time datetime={a.published_at}>{fmtDate(a.published_at)}</time>{a.text_source === "user_supplied" && " · 사람이 제공한 본문으로 분석"}</p>
+    <h3><a href={a.url} target="_blank" rel="noopener noreferrer" data-outlet={a.outlet_id} data-article={a.id} data-event={ev.id} data-title={a.title}>{a.title}<span class="visually-hidden"> (원문, 새 창)</span></a></h3>
+    {a.wire_basis && <p class="small muted">통신 기사 전재로 보임: {a.wire_basis}</p>}
+  </header>
+
+  <div class="grid-2">
+    <section aria-label="문장 분류">
+      <h4 class="small" style="margin:0">문장 분류</h4>
+      <SentenceStrip labels={a.sentence_labels} />
+      {a.quotes.length > 0 && (
+        <ul class="quote-list" style="margin-top:var(--space-3)">
+          {a.quotes.map((qt) => (
+            <li id={`q-${a.id}-${qt.id}`} style="scroll-margin-top:5rem">
+              <span class={`mk-chip ${qt.label}`}>{SENTENCE[qt.label].ko}</span>
+              <blockquote><span class={`mk mk-${qt.label}`}>{qt.text}</span></blockquote>
+              {qt.label_reason && <span class="why">{qt.label_reason}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+
+    <section aria-label="헤드라인">
+      <h4 class="small" style="margin:0">헤드라인 정직성</h4>
+      <p style="margin:0.3rem 0"><strong>{HEADLINE[a.headline.verdict].ko}</strong> <span class="muted small">— {HEADLINE[a.headline.verdict].desc}</span></p>
+      <p class="small" style="margin:0">{a.headline.explanation} <Refs ev={ev} refs={a.headline.evidence} /></p>
+      {a.headline.mirror_check && <p class="mirror"><strong>미러 체크</strong> {a.headline.mirror_check.reasoning}{a.headline.mirror_check.counterpart && <> (대응 표현: {a.headline.mirror_check.counterpart})</>}</p>}
+    </section>
+  </div>
+
+  <section aria-label="프레이밍 기법" style="margin-top:var(--space-5)">
+    <h4 class="small" style="margin:0 0 var(--space-2)">프레이밍 기법 {a.framing.length === 0 && <span class="muted">— 해당 없음</span>}</h4>
+    {a.framing.length > 0 && (
+      <ul class="framing-list">
+        {a.framing.map((t) => (
+          <li>
+            <span class="tag">{FRAMING[t.technique].ko}</span><span class="small muted">{FRAMING[t.technique].desc}</span>
+            <p style="margin:0.25rem 0">{t.explanation} <Refs ev={ev} refs={t.evidence} /></p>
+            {t.favors && <p class="small muted" style="margin:0">유리하게 작용하는 쪽: {persp[t.favors] || t.favors}</p>}
+            <p class="mirror"><strong>미러 체크</strong> {t.mirror_check.answer === "same" ? "반대 성향이 같은 표현을 써도 같은 판정" : "판단이 어려움"} — {t.mirror_check.reasoning}{t.mirror_check.counterpart && <> (대응 표현: {t.mirror_check.counterpart})</>}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+  </section>
+
+  <div class="grid-2" style="margin-top:var(--space-5)">
+    <section aria-label="출처 균형">
+      <h4 class="small" style="margin:0 0 var(--space-2)">출처 균형 {sb && <span class="muted">— 출처 문장 {sb.total_sentences}개, 익명 {pct(sb.anonymous_ratio)}</span>}</h4>
+      {stanceRows.map(([k, v]) => (
+        <div class="bar-row">
+          <span>{k === "neutral" ? "사실 전달(중립)" : k === "unclear" ? "입장 불명" : persp[k] || k}</span>
+          <span class="bar" aria-hidden="true"><span style={`width:${(100 * v) / Math.max(1, sb!.total_sentences)}%`} /></span>
+          <span class="stat-inline small">{v}문장</span>
+        </div>
+      ))}
+      {sb && sb.anonymous_sentences > 0 && (
+        <div class="bar-row" style="margin-top:0.3rem">
+          <span>익명 출처</span>
+          <span class="bar anon" aria-hidden="true"><span style={`width:${(100 * sb.anonymous_sentences) / Math.max(1, sb.total_sentences)}%`} /></span>
+          <span class="stat-inline small">{sb.anonymous_sentences}문장</span>
+        </div>
+      )}
+      <details style="margin-top:var(--space-2)">
+        <summary class="small">인용된 사람·기관 {a.sources_cited.length}곳</summary>
+        <ul class="small" style="margin:0.3rem 0 0; padding-left:1.1rem">
+          {a.sources_cited.map((s) => <li>{s.label} <span class="muted">({SOURCE_TYPE[s.type]}, {s.named ? "실명" : "익명"}, {s.sentences}문장, {s.stance === "neutral" ? "중립" : s.stance === "unclear" ? "입장 불명" : persp[s.stance] || s.stance})</span></li>)}
+        </ul>
+      </details>
+    </section>
+
+    <section aria-label="누락과 다르게 보도한 사실">
+      <h4 class="small" style="margin:0 0 var(--space-2)">빠진 사실 {omitted.length === 0 && different.length === 0 && <span class="muted">— 없음</span>}</h4>
+      <ul style="list-style:none; padding:0; margin:0; display:grid; gap:var(--space-2)">
+        {omitted.map((c) => (
+          <li class="small">
+            <span class="badge omit">{COVERAGE.omitted.sym} 누락 · 중요도 {c.significance === "high" ? "높음" : c.significance === "medium" ? "중간" : "낮음"}</span> <a href={`#fact-${c.fact_id}`}>{c.fact_id}</a> {factText(c.fact_id)}
+            <span class="muted" style="display:block">다른 가능한 설명: {c.alternative_explanations?.join(" / ")}</span>
+          </li>
+        ))}
+        {different.map((c) => (
+          <li class="small"><span class="badge disputed">{COVERAGE.different.sym} 다르게 보도</span> <a href={`#fact-${c.fact_id}`}>{c.fact_id}</a> {c.note} <Refs ev={ev} refs={c.evidence} /></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  {a.lean_signals.length > 0 && (
+    <section aria-label="성향 일치도" style="margin-top:var(--space-5)">
+      <h4 class="small" style="margin:0 0 var(--space-2)">성향 일치도 <span class="muted">— 기사 내용으로 먼저 판단하고, 평소 성향과는 따로 비교</span></h4>
+      <ul style="list-style:none; padding:0; margin:0; display:grid; gap:var(--space-2)">
+        {a.lean_signals.map((ls) => {
+          const al = d?.alignment.find((x) => x.axis === ls.axis);
+          return (
+            <li class="small">
+              <strong>{AXES[ls.axis].ko}</strong>: 이 기사는 <strong>{axisWord(ls.axis, ls.value)}</strong>({ls.value > 0 ? "+" : ""}{ls.value}) 쪽으로 작동 · 평판 {axisWord(ls.axis, al?.reputation)}
+              {al && <span class={al.verdict === "deviates" ? "badge omit" : "badge"} style="margin-left:0.4rem">{ALIGN[al.verdict]}</span>}
+              <span class="muted" style="display:block">{ls.basis} <Refs ev={ev} refs={ls.evidence} /></span>
+            </li>
+          );
+        })}
+      </ul>
+      {a.alignment_note && <p class="small muted">{a.alignment_note}</p>}
+    </section>
+  )}
+
+  <section aria-label="기사 품질 평가(AI 견해)" class="ai-memo" style="margin-top:var(--space-6); padding-block:var(--space-4)">
+    <p class="small" style="margin:0 0 var(--space-2)"><strong>기사 품질 평가</strong> — AI의 의견입니다. 근거 분석이 아니라 평가이니 비판적으로 읽어주세요.</p>
+    <table class="quality" style="font-size:var(--step--1)">
+      <tbody>
+        {qRows.map(([k, ko]) => (
+          <tr><th scope="row" style="width:9rem">{ko}</th><td style="width:4.5rem"><span class="stat-inline">{q[k].score}</span>/5</td><td class="reason">{q[k].reason}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    {q.mirror_check && <p class="small" style="margin:var(--space-2) 0 0"><strong>미러 체크</strong> {q.mirror_check.reasoning}</p>}
+  </section>
+</article>

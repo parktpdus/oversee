@@ -1,0 +1,73 @@
+---
+import Base from "../layouts/Base.astro";
+import EventListItem from "../components/EventListItem.astro";
+import LeanBar from "../components/LeanBar.astro";
+import { events, latestRuns, outletName } from "../lib/data";
+import { fmtDate, LEAN_GROUP } from "../lib/labels";
+
+const all = events();
+const base = import.meta.env.BASE_URL;
+const now = Date.now();
+const recent = all.filter((e) => now - new Date(e.updated_at).getTime() < 1000 * 60 * 60 * 72);
+const today = (recent.length ? recent : all).slice(0, 8);
+const blind = all
+  .filter((e) => e.derived && (e.derived.blindspot.skew || e.derived.blindspot.not_covered.length >= 8))
+  .slice(0, 5);
+const updates = all
+  .flatMap((e) => e.changelog.map((c) => ({ ...c, ev: e })))
+  .sort((a, b) => (a.at < b.at ? 1 : -1))
+  .slice(0, 10);
+const runs = latestRuns(1);
+const dateStr = new Intl.DateTimeFormat("ko-KR", { dateStyle: "full", timeZone: "Asia/Seoul" }).format(new Date());
+---
+<Base title="오늘의 사건" current="" pagefind={false}>
+  <section style="padding-block:var(--space-6) var(--space-4); display:grid; gap:var(--space-4)">
+    <p class="kicker" style="margin:0">{dateStr}</p>
+    <h1 style="max-width:20ch; margin:0">같은 사건을 언론은 어떻게 다르게 말하는가</h1>
+    <p class="prose" style="margin:0">사실·주장·해석을 가려내고, 언론사마다 빠뜨린 사실과 프레이밍을 원문 근거와 함께 보여줍니다. AI의 견해는 맨 뒤에 따로, 의견이라고 밝혀 붙입니다.</p>
+  </section>
+
+  <section aria-labelledby="today-h" style="margin-top:var(--space-4)">
+    <h2 id="today-h" style="border-bottom:1px solid var(--ink); padding-bottom:var(--space-2)">오늘의 주요 사건</h2>
+    {today.length === 0 ? (
+      <div class="notice-box prose" style="margin-top:var(--space-4)">
+        <p><strong>아직 게시된 사건이 없습니다.</strong> 하루 네 번(07·12·18·22시 무렵) 정기 실행이 기사를 수집·분석하고, 검증과 비평가 검토를 통과한 사건만 이곳에 올립니다.</p>
+        <p style="margin:0">분석해 보고 싶은 기사가 있으면 <a href={`${base}request/`}>분석 요청</a>을 남겨 주세요.</p>
+      </div>
+    ) : (
+      <ul class="event-list">{today.map((ev, i) => <EventListItem ev={ev} lead={i === 0} />)}</ul>
+    )}
+  </section>
+
+  <div class="grid-2" style="margin-top:var(--space-7)">
+    <section aria-labelledby="blind-h">
+      <h2 id="blind-h">블라인드스팟</h2>
+      <p class="small muted">특정 성향 언론만 다뤘거나, 수집 범위에서 다루지 않은 언론사가 많은 사건입니다. '다루지 않았다'가 아니라 '이 앱이 수집한 범위에서 찾지 못했다'는 뜻입니다.</p>
+      {blind.length === 0 && <p class="small">해당하는 사건이 없습니다.</p>}
+      <ul style="list-style:none; padding:0; margin:0">
+        {blind.map((e) => (
+          <li style="padding-block:var(--space-3); border-bottom:1px solid var(--rule)">
+            <a href={`${base}events/${e.id}/`} style="font-family:var(--font-display); font-weight:600">{e.title}</a>
+            <div style="max-width:20rem; margin-top:0.3rem"><LeanBar dist={e.derived!.lean_distribution} compact /></div>
+            <p class="small muted" style="margin:0.3rem 0 0">
+              {e.derived!.blindspot.skew ? `${LEAN_GROUP[e.derived!.blindspot.skew.side]} 성향 언론이 ${Math.round(e.derived!.blindspot.skew.share * 100)}%` : `수집 범위에서 미보도 ${e.derived!.blindspot.not_covered.length}곳`}
+              {" — "}{e.derived!.blindspot.not_covered.slice(0, 6).map((o) => outletName(o)).join(", ")}{e.derived!.blindspot.not_covered.length > 6 && " 외"}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section aria-labelledby="upd-h">
+      <h2 id="upd-h">최근 업데이트</h2>
+      {runs[0] && <p class="small muted">마지막 정기 실행: {fmtDate(runs[0].finished_at)} · 새 기사 {runs[0].collected.new_articles}건 수집 · 처리 {runs[0].processed.length}건</p>}
+      <ol style="list-style:none; padding:0; margin:0">
+        {updates.map((u) => (
+          <li style="padding-block:var(--space-2); border-bottom:1px dotted var(--rule)" class="small">
+            <time datetime={u.at} class="mono muted">{fmtDate(u.at)}</time> <a href={`${base}events/${u.ev.id}/#changes`}>{u.ev.title}</a> — {u.summary}
+          </li>
+        ))}
+      </ol>
+      {updates.length === 0 && <p class="small">아직 없습니다.</p>}
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,19 @@
+---
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import Refs from "./Refs.astro";
+import { fmtDate } from "../lib/labels";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const items = [...ev.timeline].sort((a, b) => (a.at < b.at ? -1 : 1));
+const TRACK: Record<string, string> = { event: "사건", coverage: "보도", correction: "정정" };
+---
+<ol class="timeline">
+  {items.map((t) => (
+    <li>
+      <time datetime={t.at} class="mono small">{fmtDate(t.at, t.at.length > 10)}</time>
+      <span class={`track ${t.track}`}>{TRACK[t.track]}{t.outlet_id && <span class="muted" style="font-weight:400"> · {outletName(t.outlet_id)}</span>}</span>
+      <span>{t.text} {t.evidence && <Refs ev={ev} refs={t.evidence} />}</span>
+    </li>
+  ))}
+</ol>

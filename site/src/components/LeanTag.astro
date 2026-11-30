@@ -1,0 +1,9 @@
+---
+import { outletName, politicsLean } from "../lib/data";
+import { leanWord } from "../lib/labels";
+interface Props { outlet: string; showName?: boolean }
+const { outlet, showName = true } = Astro.props;
+const v = politicsLean(outlet);
+const base = import.meta.env.BASE_URL;
+---
+<a href={`${base}outlets/${outlet}/`} class="lean-tag" data-v={v === null ? "x" : String(v)} title={`평판 성향(정치): ${leanWord(v)}${v === null ? "" : ` (${v > 0 ? "+" : ""}${v})`}`} style="text-decoration:none">{showName ? outletName(outlet) : ""}<span class="visually-hidden"> 평판 성향 {leanWord(v)}</span></a>

@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import DietDashboard from "../islands/DietDashboard.tsx";
+import { events, outletIndex, politicsLean } from "../lib/data";
+const outlets = Object.fromEntries(outletIndex().map((o) => [o.id, { name: o.name, lean: politicsLean(o.id) }]));
+const evs = events().map((e) => ({
+  id: e.id,
+  title: e.title,
+  heads: [...e.articles.map((a) => ({ outlet: a.outlet_id, title: a.title, url: a.url, article: a.id })), ...e.related_articles.map((a) => ({ outlet: a.outlet_id, title: a.title, url: a.url, article: a.id }))],
+}));
+---
+<Base title="내 뉴스 식단" current="diet/">
+  <h1 style="margin-top:var(--space-6)">내 뉴스 식단</h1>
+  <p class="prose">이 사이트에서 연 기사 기록으로, 내가 주로 어떤 성향의 언론을 읽는지 보여 줍니다. 기록은 <strong>이 기기의 브라우저(localStorage)에만</strong> 저장되고 어디로도 보내지 않습니다.</p>
+  <DietDashboard client:load outlets={outlets} events={evs} base={import.meta.env.BASE_URL} />
+</Base>

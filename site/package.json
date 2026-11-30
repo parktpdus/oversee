@@ -1,0 +1,27 @@
+{
+  "name": "oversee-site",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "gen": "node scripts/gen-types.mjs && node scripts/gen-manifest.mjs",
+    "dev": "npm run gen && astro dev",
+    "build": "npm run gen && astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.6",
+    "@fontsource/hahmlet": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans-kr": "^5.3.0",
+    "astro": "^7.4.13",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "json-schema-to-typescript": "^16.0.0",
+    "pagefind": "^1.6.0",
+    "playwright": "^1.65.1"
+  }
+}

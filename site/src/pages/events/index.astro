@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import EventFilter, { type EventRow } from "../../islands/EventFilter.tsx";
+import { events, outletIndex } from "../../lib/data";
+import { FRAMING, TOPIC } from "../../lib/labels";
+const rows: EventRow[] = events().map((e) => ({
+  id: e.id, title: e.title, ten: e.summary.ten_sec, topic: e.topic, topicKo: TOPIC[e.topic] || e.topic,
+  outlets: e.derived?.outlets_covering || [...new Set(e.articles.map((a) => a.outlet_id))],
+  framing: [...new Set(e.articles.flatMap((a) => a.framing.map((t) => t.technique)))],
+  date: e.created_at, controversy: e.controversy.score, lean: e.derived?.lean_distribution || {},
+}));
+const outletNames = Object.fromEntries(outletIndex().map((o) => [o.id, o.name]));
+const framingNames = Object.fromEntries(Object.entries(FRAMING).map(([k, v]) => [k, v.ko]));
+---
+<Base title="사건 목록" current="events/">
+  <h1 style="margin-top:var(--space-6)">사건 목록</h1>
+  <p class="prose muted">사건, 언론사, 기간, 분야, 프레이밍 기법으로 거릅니다. 본문 전체 검색은 <a href={`${import.meta.env.BASE_URL}search/`}>검색</a>에서 합니다.</p>
+  <EventFilter client:load rows={rows} outletNames={outletNames} framingNames={framingNames} topics={TOPIC} base={import.meta.env.BASE_URL} />
+</Base>

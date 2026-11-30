@@ -1,0 +1,114 @@
+---
+import Base from "../../layouts/Base.astro";
+import AxisCompare from "../../components/AxisCompare.astro";
+import { outletIndex, outlets, type Outlet } from "../../lib/data";
+import { AXES, CONFIDENCE_KO, FRAMING, HEADLINE, TEXT_ACCESS, axisWord, fmtDate, pct } from "../../lib/labels";
+
+export function getStaticPaths() {
+  const prof = outlets();
+  return outletIndex().map((o) => ({ params: { id: o.id }, props: { idx: o, p: prof[o.id] as Outlet | undefined } }));
+}
+const { idx, p } = Astro.props as { idx: ReturnType<typeof outletIndex>[number]; p?: Outlet };
+const base = import.meta.env.BASE_URL;
+const obs = p?.observed;
+const MT: Record<string, string> = { daily: "종합일간지", economic: "경제지", broadcast_public: "공영방송", broadcast_commercial: "민영방송", broadcast_cable: "종합편성·보도채널", wire: "통신사", internet: "인터넷 신문", investigative: "탐사·비영리", international_wire: "국제 통신사", international_broadcast: "국제 방송" };
+const refs = Object.fromEntries((p?.references || []).map((r) => [r.id, r]));
+---
+<Base title={idx.name} current="outlets/" pagefind>
+  <header style="padding-block:var(--space-6) var(--space-3)">
+    <p class="kicker" style="margin:0">{p ? MT[p.media_type] : idx.category}{p?.founded && ` · ${p.founded} 창간`}</p>
+    <h1 style="margin-bottom:0.2rem">{idx.name}</h1>
+    {p?.name_en && <p class="muted" style="margin:0">{p.name_en}</p>}
+    <p class="small" style="margin-top:var(--space-3)">
+      수집: {idx.active ? idx.collection.join(", ") : "비활성"} · 본문: {TEXT_ACCESS[idx.text_access || "none"]}
+      {idx.text_access_reason && <span class="muted"> ({idx.text_access_reason})</span>}
+      {p?.homepage && <> · <a href={p.homepage} rel="noopener noreferrer" target="_blank">누리집</a></>}
+    </p>
+    {idx.inactive_reason && <p class="notice-box small">{idx.inactive_reason}</p>}
+    {idx.verified && <p class="small muted">수집 경로 확인: {idx.verified}</p>}
+  </header>
+
+  {!p && <p class="notice-box">이 언론사의 평판 성향 프로필은 아직 작성되지 않았습니다.</p>}
+  {p && (
+    <>
+      <section class="sheet-section">
+        <div class="margin-label"><span class="num">01</span><h2>평판 vs 관측</h2><p>● 평판(공개 근거) · □ 관측(분석 기사, n&lt;30이면 표본 부족)</p></div>
+        <div>
+          <p class="small muted" style="margin-top:0">{p.reputation.method_note}</p>
+          {(["politics", "economy", "north_korea", "labor"] as const).map((ax) => <AxisCompare axis={ax} rep={p.reputation.axes[ax] as any} obs={obs?.axes?.[ax]} />)}
+          <h3 style="margin-top:var(--space-5)">현 정부와의 관계(시기별)</h3>
+          {p.reputation.government_relation.length === 0 && <p class="small muted">기록 없음</p>}
+          <ul style="list-style:none; padding:0">
+            {p.reputation.government_relation.map((g) => (
+              <li class="small" style="padding-block:var(--space-2); border-bottom:1px solid var(--rule)">
+                <strong>{g.period} {g.government}</strong>: {axisWord("government", g.assessment.value as any)} · 확신도 {CONFIDENCE_KO[g.assessment.confidence]}
+                <br /><span class="muted">{g.assessment.rationale}</span> {g.assessment.evidence?.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}
+              </li>
+            ))}
+          </ul>
+          {obs?.axes?.government && obs.axes.government.n > 0 && <p class="small">관측(현 정부 관계): 평균 {obs.axes.government.mean} (n={obs.axes.government.n}{obs.axes.government.insufficient && ", 표본 부족"})</p>}
+        </div>
+      </section>
+
+      {(p.reputation.issue_differences?.length || 0) > 0 && (
+        <section class="sheet-section">
+          <div class="margin-label"><span class="num">02</span><h2>이슈별 성향</h2></div>
+          <ul class="prose">{p.reputation.issue_differences!.map((x) => <li><strong>{x.issue}</strong> — {x.note} {x.evidence.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</li>)}</ul>
+        </section>
+      )}
+
+      <section class="sheet-section">
+        <div class="margin-label"><span class="num">03</span><h2>소유 구조와 이해관계</h2></div>
+        <div class="prose">
+          <p>{p.ownership.summary} {p.ownership.evidence.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</p>
+          {p.ownership.major_shareholders && p.ownership.major_shareholders.length > 0 && (
+            <div class="table-wrap"><table><thead><tr><th scope="col">주주</th><th scope="col">지분</th><th scope="col">기준</th><th scope="col">비고</th></tr></thead>
+              <tbody>{p.ownership.major_shareholders.map((s) => <tr><td>{s.name}</td><td>{s.share || "—"}</td><td>{s.as_of || "미상"}</td><td class="small">{s.note}</td></tr>)}</tbody></table></div>
+          )}
+          {p.interests && p.interests.length > 0 && <><h3 style="margin-top:var(--space-4)">알려진 이해관계</h3><ul>{p.interests.map((x) => <li>{x.description} {x.evidence.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</li>)}</ul></>}
+          {p.revenue && <><h3>주요 수익원</h3><p>{p.revenue.summary} {p.revenue.evidence?.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</p></>}
+        </div>
+      </section>
+
+      {(p.reputation.history?.length || 0) > 0 && (
+        <section class="sheet-section">
+          <div class="margin-label"><span class="num">04</span><h2>시기별 변화</h2></div>
+          <ol class="timeline">{p.reputation.history!.map((h) => <li><span class="mono small">{h.period}</span><span></span><span>{h.change} {h.evidence.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</span></li>)}</ol>
+        </section>
+      )}
+
+      <section class="sheet-section">
+        <div class="margin-label"><span class="num">05</span><h2>관측 지표</h2><p>이 앱이 분석한 기사 {obs?.n_articles ?? 0}건 · 사건 {obs?.n_events ?? 0}개</p></div>
+        <div class="prose">
+          {(!obs || obs.n_articles === 0) ? <p class="muted">아직 분석한 기사가 없습니다.</p> : (
+            <>
+              <ul>
+                <li>익명 출처 비율: <span class="stat-inline">{pct(obs.metrics.anonymous_source_ratio)}</span></li>
+                <li>헤드라인 과장 빈도(본문보다 강함·다른 인상·따옴표 뒤에 숨기): <span class="stat-inline">{pct(obs.metrics.headline_exaggeration_rate)}</span></li>
+                <li>핵심 사실 누락 빈도: <span class="stat-inline">{pct(obs.metrics.omission_rate)}</span></li>
+                <li>정정 보도: <span class="stat-inline">{obs.metrics.corrections ?? 0}</span>건 · 성향 이탈 기사: <span class="stat-inline">{obs.metrics.deviation_count ?? 0}</span>건</li>
+              </ul>
+              {obs.n_articles < obs.sample_min && <p class="small notice-box">표본이 {obs.sample_min}건 미만이라 지표는 참고용입니다.</p>}
+              {obs.deviations.length > 0 && (
+                <>
+                  <h3>성향 이탈 기사</h3>
+                  <ul class="small">{obs.deviations.map((x) => <li><a href={`${base}events/${x.event_id}/#art-${x.article_id}`}>{x.title}</a> — {AXES[x.axis]?.ko}: 기사 {x.article > 0 ? "+" : ""}{x.article}, 평판 {x.reputation}{x.note && ` (${x.note})`}</li>)}</ul>
+                </>
+              )}
+              <h3>최근 분석 기사</h3>
+              <ul class="small">{obs.recent_articles.map((x) => <li><a href={`${base}events/${x.event_id}/#art-${x.article_id}`}>{x.title}</a> <span class="muted">— {fmtDate(x.published_at, false)} · 제목 {HEADLINE[x.headline]?.ko}{x.framing.length > 0 && ` · ${x.framing.map((f) => FRAMING[f]?.ko).join(", ")}`}</span></li>)}</ul>
+            </>
+          )}
+        </div>
+      </section>
+
+      <section class="sheet-section">
+        <div class="margin-label"><span class="num">06</span><h2>참고 문헌</h2><p>평판 성향의 근거. 2차 정리(백과사전)만 있으면 확신도를 낮춥니다.</p></div>
+        <ol class="small prose" style="padding-left:1.4rem">
+          {(p.references || []).map((r) => <li id={`ref-${r.id}`}><span class="mono">{r.id}</span> {r.author && `${r.author}, `}{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a> : r.title}{r.publisher && `, ${r.publisher}`}{r.year && ` (${r.year})`} <span class="muted">[{r.kind}{r.accessed_at && `, ${r.accessed_at} 확인`}]</span>{r.note && <span class="muted"> — {r.note}</span>}</li>)}
+        </ol>
+        <p class="small muted">갱신 {fmtDate(p.updated_at)}</p>
+      </section>
+    </>
+  )}
+</Base>

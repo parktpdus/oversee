@@ -1,0 +1,26 @@
+---
+// 같은 사건의 제목들을 언론사 평판 성향(정치 축) 순으로. 성향은 맥락이며 판정 근거가 아니다.
+import type { Ev } from "../lib/data";
+import LeanTag from "./LeanTag.astro";
+import { HEADLINE } from "../lib/labels";
+import { articleAnchor } from "../lib/refs";
+interface Props { ev: Ev; limit?: number }
+const { ev, limit } = Astro.props;
+const heads = ev.derived?.headlines || [];
+const shown = limit ? heads.slice(0, limit) : heads;
+---
+<p class="small muted" style="margin-top:0">언론사 평판 성향(진보 → 중도 → 보수, 미상은 뒤) 순으로 늘어놓았습니다. 성향은 맥락이지 판정 근거가 아닙니다. 판정은 기사 내용으로만 합니다.</p>
+<ul class="headline-list">
+  {shown.map((h) => (
+    <li>
+      <span><LeanTag outlet={h.outlet_id} /></span>
+      <span>
+        <a class="h" href={h.analyzed ? `#${articleAnchor(h.article_id)}` : ev.related_articles.find((r) => r.id === h.article_id)?.url} data-outlet={h.analyzed ? undefined : h.outlet_id} data-article={h.analyzed ? undefined : h.article_id} data-event={ev.id} data-title={h.title} {...(h.analyzed ? {} : { target: "_blank", rel: "noopener noreferrer" })}>{h.title}</a>
+        <span class="small muted" style="display:block">
+          {h.analyzed ? <>심층 분석 · 제목 판정: <strong>{HEADLINE[h.verdict!]?.ko}</strong></> : h.reason === "text_access_blocked" ? "제목만 비교(언론사가 본문 자동 접근을 거부)" : "관련 보도(심층 분석 안 함)"}
+        </span>
+      </span>
+    </li>
+  ))}
+</ul>
+{limit && heads.length > limit && <p class="small muted">제목 {heads.length}개 중 {limit}개. '심층'에서 모두 봅니다.</p>}

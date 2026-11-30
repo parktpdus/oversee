@@ -1,0 +1,66 @@
+---
+// AI 견해: 근거 섹션 뒤, 다른 종이·테두리로 분리. 반론과 편향 가능성은 기본으로 펼침. '접어두기' 설정 존중.
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import Refs from "./Refs.astro";
+import { fmtDate } from "../lib/labels";
+import { articleAnchor } from "../lib/refs";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const v = ev.ai_view;
+const art = (id: string) => ev.articles.find((a) => a.id === id);
+const conf = Math.round(v.confidence.value * 100);
+---
+<details class="ai-details" open id="ai-view">
+  <summary style="font-family:var(--font-display); font-weight:600; font-size:var(--step-1); margin-bottom:var(--space-4)">AI 견해 {conf !== undefined && <span class="small muted" style="font-family:var(--font-body); font-weight:400">— 확신도 {conf}%</span>}</summary>
+  <div class="ai-memo">
+    <p class="notice">AI의 의견입니다. 이것도 비판적으로 읽어주세요. 위의 근거 분석을 먼저 보고 스스로 판단한 뒤 읽기를 권합니다.</p>
+    <p style="font-size:var(--step-1); font-family:var(--font-display); line-height:1.6">{v.summary}</p>
+
+    <h3 style="font-size:var(--step-0)">확신도</h3>
+    <div class="gauge" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow={conf} aria-label={`확신도 ${conf}%`}><span style={`width:${conf}%`} /></div>
+    <div class="gauge-scale" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div>
+    <p class="small" style="margin-top:var(--space-2)">{v.confidence.explanation}</p>
+
+    <h3 style="font-size:var(--step-0)">판단 근거</h3>
+    <ol class="small">{v.reasoning.map((r) => <li>{r.point} <Refs ev={ev} refs={r.evidence} /></li>)}</ol>
+
+    <details open>
+      <summary><strong>이 견해에 대한 가장 강한 반론</strong></summary>
+      <p class="small" style="margin-top:var(--space-2)">{v.strongest_counterargument}</p>
+    </details>
+    <details open>
+      <summary><strong>AI 자신의 편향 가능성</strong></summary>
+      <ul class="small">{v.my_possible_biases.map((b) => <li><strong>{b.bias}</strong> — {b.how_it_applies_here}</li>)}</ul>
+    </details>
+    <details open>
+      <summary><strong>이 판단을 뒤집을 수 있는 증거</strong></summary>
+      <ul class="small">{v.what_would_change_my_mind.map((x) => <li>{x}</li>)}</ul>
+    </details>
+
+    <h3 style="font-size:var(--step-0)">언론 보도 전반에 대한 평가</h3>
+    <p class="small">{v.media_take.overall}</p>
+    <div class="grid-2 small">
+      <div><strong>가장 충실한 보도</strong><ul>{v.media_take.most_faithful.map((j) => <li><a href={`#${articleAnchor(j.article_id)}`}>{outletName(art(j.article_id)?.outlet_id || "")}</a> — {j.why} <Refs ev={ev} refs={j.evidence} /></li>)}</ul></div>
+      <div><strong>사실 목록·원문에서 가장 멀어진 보도</strong><ul>{v.media_take.most_distorted.map((j) => <li><a href={`#${articleAnchor(j.article_id)}`}>{outletName(art(j.article_id)?.outlet_id || "")}</a> — {j.why} <Refs ev={ev} refs={j.evidence} /></li>)}</ul></div>
+    </div>
+
+    {v.intent_speculation && v.intent_speculation.length > 0 && (
+      <>
+        <h3 style="font-size:var(--step-0)">의도에 대한 추정 <span class="small muted">(추정입니다)</span></h3>
+        <ul class="small">{v.intent_speculation.map((s) => <li>{s.text} <Refs ev={ev} refs={s.basis} /><br /><span class="muted">다른 설명: {s.alternative}</span></li>)}</ul>
+      </>
+    )}
+
+    <h3 style="font-size:var(--step-0)">아무도 묻지 않은 질문</h3>
+    <ul class="small">{v.unasked_questions.map((x) => <li>{x}</li>)}</ul>
+
+    <h3 style="font-size:var(--step-0)">균형 있게 읽는 순서</h3>
+    <ol class="small">{[...v.reading_path].sort((a, b) => a.order - b.order).map((r) => { const a = art(r.article_id); return <li><a href={a?.url} target="_blank" rel="noopener noreferrer" data-outlet={a?.outlet_id} data-article={r.article_id} data-event={ev.id} data-title={a?.title}>{outletName(a?.outlet_id || "")} 「{a?.title}」</a> — {r.why}</li>; })}</ol>
+    <p class="small muted" style="margin:0">작성 {fmtDate(v.written_at)}{v.model && ` · ${v.model}`}</p>
+  </div>
+</details>
+<script is:inline>
+  // 'AI 견해 접어두기' 설정이 켜져 있으면 접어서 보여준다(먼저 스스로 판단하고 싶은 사람을 위해)
+  try { if (document.documentElement.dataset.aiCollapsed === "1") document.querySelectorAll("details.ai-details").forEach((d) => (d.open = false)); } catch (e) {}
+</script>

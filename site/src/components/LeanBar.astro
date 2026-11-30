@@ -1,0 +1,19 @@
+---
+// 보도한 언론사들의 평판 성향(정치 축) 분포 막대. 색 + 텍스트 라벨 + 무늬(미상).
+interface Props { dist: Record<string, number>; label?: string; compact?: boolean }
+const { dist = {}, label = "보도한 언론사의 평판 성향", compact = false } = Astro.props;
+const order = [["progressive", "진보"], ["center", "중도"], ["conservative", "보수"], ["unknown", "미상"]] as const;
+const total = order.reduce((s, [k]) => s + (dist[k] || 0), 0);
+const summary = order.filter(([k]) => dist[k]).map(([k, ko]) => `${ko} ${dist[k]}곳`).join(", ");
+---
+<div class="lean" role="img" aria-label={`${label}: ${summary || "정보 없음"}`}>
+  <div class="lean-bar" aria-hidden="true">
+    {total > 0 && order.map(([k]) => dist[k] ? <span class={k} style={`width:${(100 * dist[k]) / total}%`} /> : null)}
+  </div>
+  {!compact && (
+    <div class="lean-caption" aria-hidden="true">
+      {order.map(([k, ko]) => dist[k] ? <span class="lean-tag" data-v={k === "progressive" ? "-2" : k === "center" ? "0" : k === "conservative" ? "2" : "x"}>{ko} {dist[k]}</span> : null)}
+      {total === 0 && <span>성향 정보 없음</span>}
+    </div>
+  )}
+</div>

@@ -1,0 +1,27 @@
+---
+// 평판 성향(●) vs 관측 성향(□)을 같은 -2…+2 축에. 표본이 30건 미만이면 '표본 부족'.
+import { AXES, CONFIDENCE_KO, axisWord } from "../lib/labels";
+interface Props { axis: string; rep?: { value: number | null; confidence: string; rationale: string; evidence?: string[] }; obs?: { mean: number | null; n: number; insufficient: boolean } }
+const { axis, rep, obs } = Astro.props;
+const a = AXES[axis];
+const pos = (v: number) => `${((v + 2) / 4) * 100}%`;
+const diff = rep?.value !== null && rep?.value !== undefined && obs?.mean !== null && obs?.mean !== undefined && !obs.insufficient ? obs.mean - rep.value : null;
+---
+<div style="padding-block:var(--space-3); border-bottom:1px solid var(--rule)">
+  <div style="display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; align-items:baseline">
+    <strong>{a.ko}</strong>
+    <span class="small">
+      평판 <strong>{axisWord(axis, rep?.value)}</strong>{rep?.value !== null && rep?.value !== undefined && ` (${rep.value > 0 ? "+" : ""}${rep.value})`} · 확신도 {rep ? CONFIDENCE_KO[rep.confidence] : "—"}
+      {" · "}관측 {obs && obs.mean !== null ? <strong>{obs.mean > 0 ? "+" : ""}{obs.mean}</strong> : "—"} <span class="muted">(n={obs?.n ?? 0}{obs?.insufficient && ", 표본 부족"})</span>
+    </span>
+  </div>
+  <div class="axis" role="img" aria-label={`${a.ko} 축: 평판 ${axisWord(axis, rep?.value)}, 관측 ${obs?.mean ?? "없음"}${obs?.insufficient ? "(표본 부족)" : ""}`}>
+    <div class="axis-line" aria-hidden="true"></div>
+    {[-2, -1, 0, 1, 2].map((t) => <span class="axis-tick" style={`left:${pos(t)}`} aria-hidden="true" />)}
+    {rep?.value !== null && rep?.value !== undefined && <span class="axis-dot rep" style={`left:${pos(rep.value)}`} title="평판 성향" aria-hidden="true" />}
+    {obs?.mean !== null && obs?.mean !== undefined && <span class="axis-dot obs" style={`left:${pos(obs.mean)}; ${obs.insufficient ? "opacity:.45" : ""}`} title="관측 성향" aria-hidden="true" />}
+  </div>
+  <div class="axis-ends" aria-hidden="true"><span>← {a.neg}</span><span>{a.pos} →</span></div>
+  {rep && <p class="small" style="margin:var(--space-2) 0 0">{rep.rationale} {rep.evidence && rep.evidence.length > 0 && <span class="mono muted">{rep.evidence.map((r) => <a href={`#ref-${r}`} class="ref">[{r}]</a>)}</span>}</p>}
+  {diff !== null && Math.abs(diff) >= 1 && <p class="small notice-box warn" style="margin-top:var(--space-2)">평판과 관측이 {Math.abs(diff).toFixed(1)}만큼 다릅니다. 관측은 이 앱이 분석한 기사만으로 계산하므로 사건 선택에 좌우됩니다.</p>}
+</div>
