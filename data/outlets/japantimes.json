@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "japantimes",
+  "name": "재팬타임스",
+  "media_type": "daily",
+  "country": "JP",
+  "homepage": "https://www.japantimes.co.jp/",
+  "ownership": {
+    "summary": "2017년 6월 30일 닛프코에서 News2u Holdings로 매각됐다(영어판 위키백과).",
+    "major_shareholders": [
+      {
+        "name": "News2u Holdings, Inc.",
+        "as_of": "2017~"
+      }
+    ],
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "국내 축(진보·보수, 노동, 경제, 대북)은 국제 언론사에 그대로 적용하기 어려워 매기지 않았다(PLAYBOOK 4.1). 자국 내 성향은 근거가 있을 때만 issue_differences에 적었다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      }
+    },
+    "government_relation": [],
+    "issue_differences": [
+      {
+        "issue": "자국 내 성향",
+        "note": "영어판 위키백과 인포박스는 '중도(Centre)'로 적는다. 2017년 매각 뒤 편집 방향과 필진을 바꿨다가 아베 정부 입장과 가까워졌다는 비판을 받고 2018년 12월 편집자 주에 대해 사과했다는 서술이 있다(그 절에는 중립성 이의 표시가 있다).",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "The Japan Times — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Japan_Times",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Japan Times",
+  "founded": "1897-03-22",
+  "international_only": true,
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

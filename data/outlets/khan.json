@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "khan",
+  "name": "경향신문",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.khan.co.kr/",
+  "ownership": {
+    "summary": "1998년 한화 그룹에서 분리돼 국내 첫 사원주주회사가 됐다. 영어판 위키백과는 사장을 사원들이 선출한다고 서술한다.",
+    "major_shareholders": [
+      {
+        "name": "사원주주",
+        "as_of": "1998~",
+        "note": "지분 수치는 확인한 자료에 없다"
+      }
+    ],
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": -1,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과는 '중도~중도좌파·자유주의'로, 한국어판은 1998년 독립 이후 진보 성향을 띠게 됐다고, RSF는 자유주의 신문으로 분류한다. 정량 측정 자료가 없어 -1로 둔다.",
+        "evidence": [
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "1946~",
+        "change": "천주교 서울대교구가 창간했다(지금은 관계가 없다).",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      {
+        "period": "1966~1998",
+        "change": "영어판 위키백과 인포박스는 이 시기 성향을 보수·반공·친군부로 적는다.",
+        "evidence": [
+          "R1"
+        ]
+      },
+      {
+        "period": "1990~1998",
+        "change": "한화 그룹이 소유했다가 외환위기 뒤 분리됐다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Kyunghyang Shinmun — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kyunghyang_Shinmun",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "경향신문 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/경향신문",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R3"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Kyunghyang Shinmun",
+  "founded": "1946-10-06",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 3,
+    "n_events": 3,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 3,
+      "source_sentences": 41,
+      "core_facts": 11
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.073,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.0,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 4.0,
+        "source_balance": 3.33,
+        "headline_honesty": 4.67
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-kim-jong-un-china-state-visit",
+        "event_title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+        "article_id": "khan-5575aeb334",
+        "title": "‘김일성 이후 44년만’ 김정은, 중국 국빈방문…1일 오후 베이징 도착할 듯",
+        "published_at": "2026-11-30T16:51:00+09:00",
+        "headline": "consistent",
+        "framing": [
+          "agent_deletion"
+        ]
+      },
+      {
+        "event_id": "20261130-han-duck-soo-justice-appointment-verdict",
+        "event_title": "한덕수 전 총리, '헌법재판관 미임명' 직무유기 등 1심 징역 3년",
+        "article_id": "khan-8a7a98b69e",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
+        "published_at": "2026-11-30T15:21:00+09:00",
+        "headline": "consistent",
+        "framing": []
+      },
+      {
+        "event_id": "20261129-president-housing-remarks",
+        "event_title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+        "article_id": "khan-621323e794",
+        "title": "이 대통령 “핵심지 집값 정말 황당할 정도로 떨어져”",
+        "published_at": "2026-11-29T21:26:00+09:00",
+        "headline": "consistent",
+        "framing": []
+      }
+    ]
+  }
+}

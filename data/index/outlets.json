@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:02:35+09:00",
+  "generated_at": "2026-12-04T23:11:55+09:00",
   "outlets": [
     {
       "id": "chosun",
@@ -18,7 +18,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "joongang",
@@ -34,7 +34,7 @@
         "sitemap_daily"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "donga",
@@ -55,7 +55,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "hani",
@@ -72,7 +72,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "khan",
@@ -88,7 +88,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "hankookilbo",
@@ -104,7 +104,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "kmib",
@@ -120,7 +120,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "seoul",
@@ -136,7 +136,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "segye",
@@ -157,7 +157,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "munhwa",
@@ -173,7 +173,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "mk",
@@ -191,7 +191,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "hankyung",
@@ -211,7 +211,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "sedaily",
@@ -227,7 +227,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "kbs",
@@ -241,7 +241,7 @@
       "verified": null,
       "collection": [],
       "last_collect_ok_at": null,
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "mbc",
@@ -255,7 +255,7 @@
       "verified": null,
       "collection": [],
       "last_collect_ok_at": null,
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "sbs",
@@ -272,7 +272,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "jtbc",
@@ -288,7 +288,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "ytn",
@@ -304,7 +304,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "tvchosun",
@@ -320,7 +320,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "ichannela",
@@ -336,7 +336,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "mbn",
@@ -352,7 +352,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "yna",
@@ -372,7 +372,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "newsis",
@@ -389,7 +389,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "news1",
@@ -405,7 +405,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "ohmynews",
@@ -422,7 +422,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "pressian",
@@ -438,7 +438,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "nocutnews",
@@ -454,7 +454,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "dailian",
@@ -470,7 +470,7 @@
         "news_sitemap"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "newstapa",
@@ -486,7 +486,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "reuters",
@@ -500,7 +500,7 @@
       "verified": null,
       "collection": [],
       "last_collect_ok_at": null,
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "ap",
@@ -514,7 +514,7 @@
       "verified": null,
       "collection": [],
       "last_collect_ok_at": null,
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "bbc",
@@ -531,7 +531,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "nhk",
@@ -545,7 +545,7 @@
       "verified": null,
       "collection": [],
       "last_collect_ok_at": null,
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "nyt",
@@ -561,7 +561,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "japantimes",
@@ -577,7 +577,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     },
     {
       "id": "guardian",
@@ -593,7 +593,7 @@
         "rss"
       ],
       "last_collect_ok_at": "2026-11-30T17:41:51+09:00",
-      "has_profile": false
+      "has_profile": true
     }
   ]
 }

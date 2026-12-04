@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "reuters",
+  "name": "로이터",
+  "media_type": "international_wire",
+  "country": "GB",
+  "homepage": "https://www.reuters.com/",
+  "ownership": {
+    "summary": "톰슨 로이터(톰슨 가문) 소유다(영어판 위키백과).",
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "국내 축(진보·보수, 노동, 경제, 대북)은 국제 언론사에 그대로 적용하기 어려워 매기지 않았다(PLAYBOOK 4.1). 자국 내 성향은 근거가 있을 때만 issue_differences에 적었다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "국제 언론사라 국내 축을 적용하지 않는다(PLAYBOOK 4.1).",
+        "evidence": []
+      }
+    },
+    "government_relation": []
+  },
+  "references": [
+    {
+      "title": "Reuters — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reuters",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Reuters",
+  "founded": "1851-10",
+  "international_only": true,
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

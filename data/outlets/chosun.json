@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "chosun",
+  "name": "조선일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.chosun.com/",
+  "ownership": {
+    "summary": "조선미디어그룹의 모기업이다. 위키백과 한국어판 인포박스의 주요 주주는 방상훈 30.03%, 방성훈 16.88%, 방일영문화재단 15%, 방우영 12.08%다(기준 시점 표기 없음).",
+    "major_shareholders": [
+      {
+        "name": "방상훈",
+        "share": "30.03%",
+        "as_of": "미상"
+      },
+      {
+        "name": "방성훈",
+        "share": "16.88%",
+        "as_of": "미상"
+      },
+      {
+        "name": "방일영문화재단",
+        "share": "15%",
+        "as_of": "미상"
+      },
+      {
+        "name": "방우영",
+        "share": "12.08%",
+        "as_of": "미상"
+      }
+    ],
+    "evidence": [
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 1,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과 인포박스는 'Right-wing', 'Conservatism'으로, 한국어판은 '보수 성향 조간 일간지'로, RSF는 보수 신문으로 분류한다(서로 다른 두 종류의 자료가 일치). 정량 측정 자료가 없어 +1로 둔다.",
+        "evidence": [
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": 1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과는 북한에 대해 역사적으로 강경한 입장을 취해 왔고 김대중 정부의 햇볕정책에 반대했다고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "1938~1945",
+        "change": "한국어판 위키백과는 1938년부터 친일 논조가 노골화됐다고 서술한다.",
+        "evidence": [
+          "R2"
+        ]
+      },
+      {
+        "period": "~1987",
+        "change": "영어판 위키백과는 1987년까지 군사정권을 우호적으로 보도했다고 서술한다.",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "The Chosun Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Chosun_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "조선일보 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/조선일보",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R3"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Chosun Ilbo",
+  "founded": "1920-03-05",
+  "interests": [
+    {
+      "description": "TV조선(조선방송)의 최대주주다(위키백과 TV조선 문서 기준 21.94%). 디지틀조선일보·조선뉴스프레스 등 계열사가 있다.",
+      "evidence": [
+        "R2"
+      ]
+    }
+  ],
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 3,
+    "n_events": 3,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 3,
+      "source_sentences": 38,
+      "core_facts": 11
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.105,
+      "headline_exaggeration_rate": 0.333,
+      "omission_rate": 0.091,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 3.67,
+        "source_balance": 3.0,
+        "headline_honesty": 4.33
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-kim-jong-un-china-state-visit",
+        "event_title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+        "article_id": "chosun-dd85688e2b",
+        "title": "中 “김정은·시진핑, 공동 관심사 논의”… G20 앞두고 대미 협상 전략 조율하나",
+        "published_at": "2026-11-30T16:46:01+09:00",
+        "headline": "consistent",
+        "framing": [
+          "agent_deletion"
+        ]
+      },
+      {
+        "event_id": "20261130-han-duck-soo-justice-appointment-verdict",
+        "event_title": "한덕수 전 총리, '헌법재판관 미임명' 직무유기 등 1심 징역 3년",
+        "article_id": "chosun-21376a712b",
+        "title": "‘헌법재판관 미임명’ 한덕수 전 총리 1심서 징역 3년",
+        "published_at": "2026-11-30T15:21:38+09:00",
+        "headline": "consistent",
+        "framing": []
+      },
+      {
+        "event_id": "20261129-president-housing-remarks",
+        "event_title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+        "article_id": "chosun-a4044b5d08",
+        "title": "李 “핵심지 집값 수십억 폭락... 공공이 사들여 임대 검토”",
+        "published_at": "2026-11-29T17:02:24+09:00",
+        "headline": "stronger",
+        "framing": []
+      }
+    ]
+  }
+}

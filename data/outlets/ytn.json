@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "ytn",
+  "name": "YTN",
+  "media_type": "broadcast_cable",
+  "country": "KR",
+  "homepage": "https://www.ytn.co.kr/",
+  "ownership": {
+    "summary": "2024년 민영화로 유진그룹 계열이 됐다. 한국어판 위키백과는 2025년 11월 28일 서울행정법원이 유진그룹의 최대주주 변경 승인을 취소하는 1심 판결을 했다고 적는다(2심 진행 중).",
+    "major_shareholders": [
+      {
+        "name": "유진그룹",
+        "as_of": "2024~"
+      }
+    ],
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "영어판 위키백과 '논란' 절은 정부 지원·친정부 편향 의혹을 적지만 그 절에 중립성 이의 표시가 있다. 고정된 평판 성향을 매기지 않는다.",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "~1998",
+        "change": "연합뉴스(연합통신) 자회사였다가 분리됐다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      {
+        "period": "2024",
+        "change": "민영화돼 유진그룹이 최대주주가 됐다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "YTN — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YTN",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "YTN — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/YTN",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "YTN",
+  "founded": "1993-09-14",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

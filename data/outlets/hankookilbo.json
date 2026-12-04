@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "hankookilbo",
+  "name": "한국일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.hankookilbo.com/",
+  "ownership": {
+    "summary": "2013~2014년 옛 한국일보미디어그룹의 횡령 사건 뒤 동화기업에 매각됐다. 동화기업은 코리아타임스도 소유한다(영어판 위키백과).",
+    "major_shareholders": [
+      {
+        "name": "동화기업",
+        "as_of": "2014~"
+      }
+    ],
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 0,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과는 '중도(Centrism)'로, RSF는 중도 신문으로 분류한다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      "economy": {
+        "value": 1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과는 재정 보수적 논조를 보여 왔고 문재인 정부의 재정 정책을 자주 비판했다고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "issue_differences": [
+      {
+        "issue": "사회 이슈",
+        "note": "영어판 위키백과는 문화적 자유주의 성향으로 성소수자 등 소수자 권리를 지지해 왔다고 서술한다(경제는 재정 보수).",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Hankook Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hankook_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Hankook Ilbo",
+  "founded": "1954-06-09",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "hani",
+  "name": "한겨레",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.hani.co.kr/",
+  "ownership": {
+    "summary": "한겨레신문사가 발행한다. 한국어판 위키백과는 특정 자본에서 독립하려고 독립 자본금으로 경영한다고 서술한다(지분 구성 수치는 확인한 자료에 없다).",
+    "evidence": [
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": -1,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과는 '중도좌파·자유주의(분파: 진보주의)'로, 한국어판은 '진보 성향 조간 일간지', '중도좌파'로, RSF는 자유주의 신문으로 분류한다. 정량 측정 자료가 없어 -1로 둔다.",
+        "evidence": [
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      "economy": {
+        "value": -1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과는 시장을 장악한 대기업·재벌에 비판적이라고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "north_korea": {
+        "value": -1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과는 압박보다 대화를 통한 화해·공존을 추구하는 편집 방향이라고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "labor": {
+        "value": -1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과는 조직 노동에 대체로 우호적이라고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "issue_differences": [
+      {
+        "issue": "정부와의 관계",
+        "note": "한국어판 위키백과는 2017년 문재인 정부 출범 뒤 정부 비판이 약해졌다는 소속 기자들의 내부 비판을 소개한다.",
+        "evidence": [
+          "R2"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "The Hankyoreh — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Hankyoreh",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "한겨레 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/한겨레",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R3"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Hankyoreh",
+  "founded": "1988-05-15",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

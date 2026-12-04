@@ -2697,7 +2697,7 @@
     }
   ],
   "derived": {
-    "computed_at": "2026-12-04T23:02:35+09:00",
+    "computed_at": "2026-12-04T23:11:55+09:00",
     "outlets_covering": [
       "chosun",
       "dailian",
@@ -3579,9 +3579,302 @@
       "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
     },
     "lean_distribution": {
-      "unknown": 25
+      "conservative": 7,
+      "progressive": 4,
+      "center": 4,
+      "unknown": 10
     },
     "headlines": [
+      {
+        "article_id": "ohmynews-20720853ee",
+        "outlet_id": "ohmynews",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T17:24:36+09:00",
+        "analyzed": false,
+        "reason": "duplicate_of_wire",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-7eebe309f7",
+        "outlet_id": "hani",
+        "title": "이 대통령 “핵심지 집값 수십억씩 떨어져”…공공매입 검토 지시",
+        "published_at": "2026-11-29T17:27:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "pressian-767ce43ffe",
+        "outlet_id": "pressian",
+        "title": "李대통령 \"부동산 폭탄 터질 때 피해 줄이는 게 내 사명\"",
+        "published_at": "2026-11-29T18:06:13+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "ohmynews-93b9c1ad31",
+        "outlet_id": "ohmynews",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
+        "published_at": "2026-11-29T19:22:24+09:00",
+        "analyzed": false,
+        "reason": "duplicate_of_wire",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "khan-5e47a6a506",
+        "outlet_id": "khan",
+        "title": "기자 120명과 산행 → 청 구내식당서 오찬 → 깜짝 질의응답…이 대통령의 바빴던 주말",
+        "published_at": "2026-11-29T21:07:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "khan-621323e794",
+        "outlet_id": "khan",
+        "title": "이 대통령 “핵심지 집값 정말 황당할 정도로 떨어져”",
+        "published_at": "2026-11-29T21:26:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "seoul-202ce1e6bc",
+        "outlet_id": "seoul",
+        "title": "李대통령 “핵심 지역 부동산 놀라울 정도로 떨어져…전·월세 장기적으로는 안정”",
+        "published_at": "2026-11-29T17:08:13+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-cc9df0124b",
+        "outlet_id": "hankookilbo",
+        "title": "이 대통령 \"핵심 지역 집값 놀라울 정도로 떨어져... 과도한 하락 대비해야\"",
+        "published_at": "2026-11-29T17:22:21+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-9e5cb4f586",
+        "outlet_id": "seoul",
+        "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
+        "published_at": "2026-11-29T17:43:53+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "mk-f05f418c7c",
+        "outlet_id": "mk",
+        "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+        "published_at": "2026-11-29T18:01:11+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-45f6150003",
+        "outlet_id": "seoul",
+        "title": "李 “핵심지 집값 놀라울 정도로 많이 떨어져”",
+        "published_at": "2026-11-29T18:32:20+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "mk-3ba942d4e2",
+        "outlet_id": "mk",
+        "title": "李 \"부동산 위험한 폭탄 돌리기 … 수십억 떨어져도 쉬쉬\"",
+        "published_at": "2026-11-29T20:12:48+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "kmib-1f6690d599",
+        "outlet_id": "kmib",
+        "title": "“부동산 폭탄 돌리기⋯ 피해 줄이는 게 내 사명”",
+        "published_at": "2026-11-29T21:40:27+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankyung-71f0b397dd",
+        "outlet_id": "hankyung",
+        "title": "李 대통령 \"핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T16:41:18+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-45c44ce8e8",
+        "outlet_id": "joongang",
+        "title": "李 “핵심지 집값 수십억씩 떨어져…폭락 땐 공공이 매입 검토”",
+        "published_at": "2026-11-29T16:51:16+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-bf99836115",
+        "outlet_id": "dailian",
+        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정”",
+        "published_at": "2026-11-29T16:56:22+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-2789d454a4",
+        "outlet_id": "donga",
+        "title": "李 “핵심 지역들, 수십억 원씩 떨어져…폭락땐 공공매입임대 검토”",
+        "published_at": "2026-11-29T17:00:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-a4044b5d08",
+        "outlet_id": "chosun",
+        "title": "李 “핵심지 집값 수십억 폭락... 공공이 사들여 임대 검토”",
+        "published_at": "2026-11-29T17:02:24+09:00",
+        "analyzed": true,
+        "verdict": "stronger",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-2480d28082",
+        "outlet_id": "segye",
+        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+        "published_at": "2026-11-29T17:08:30+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-2f632657a5",
+        "outlet_id": "dailian",
+        "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토”",
+        "published_at": "2026-11-29T17:33:20+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-4bf302ecf1",
+        "outlet_id": "hankyung",
+        "title": "李 \"핵심지 수십억 떨어져도 쉬쉬…부동산 통계 월 단위로 바꿔야\"",
+        "published_at": "2026-11-29T17:50:10+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-b85dfe6926",
+        "outlet_id": "segye",
+        "title": "李 “부동산 고평가… ‘위험한 폭탄 돌리기’란 생각 변함없어”",
+        "published_at": "2026-11-29T18:27:55+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-28aae4ad95",
+        "outlet_id": "munhwa",
+        "title": "李대통령 “핵심 지역 집값 놀랄 정도로 떨어져…폭락 대비해야”",
+        "published_at": "2026-11-29T18:58:36+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-31b18a8bb5",
+        "outlet_id": "joongang",
+        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인…강남 빼면 폭등”",
+        "published_at": "2026-11-29T20:55:10+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-d78f92dfa8",
+        "outlet_id": "donga",
+        "title": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
+        "published_at": "2026-11-29T22:59:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-0d69583445",
+        "outlet_id": "segye",
+        "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+        "published_at": "2026-11-30T06:00:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-658e29cdd9",
+        "outlet_id": "munhwa",
+        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인”",
+        "published_at": "2026-11-30T07:40:09+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-05babb0c8d",
+        "outlet_id": "donga",
+        "title": "“서울 집값 떨어질 것”…하락 전망 1년4개월 만에 우세",
+        "published_at": "2026-11-30T14:59:08+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-e05f20d540",
+        "outlet_id": "munhwa",
+        "title": "윤희숙 “아파트 사들여 가격 안정? 아파트가 정부미냐”",
+        "published_at": "2026-11-30T15:32:59+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
       {
         "article_id": "yna-eca071ca10",
         "outlet_id": "yna",
@@ -3623,16 +3916,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankyung-71f0b397dd",
-        "outlet_id": "hankyung",
-        "title": "李 대통령 \"핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정\"",
-        "published_at": "2026-11-29T16:41:18+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-8a8b66ab18",
         "outlet_id": "newsis",
         "title": "이 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \"",
@@ -3663,30 +3946,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "joongang-45c44ce8e8",
-        "outlet_id": "joongang",
-        "title": "李 “핵심지 집값 수십억씩 떨어져…폭락 땐 공공이 매입 검토”",
-        "published_at": "2026-11-29T16:51:16+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "jtbc-2b02aa9562",
         "outlet_id": "jtbc",
         "title": "이 대통령 \"핵심 지역 집값 수십억씩 떨어져\"…폭락 대비 공공 매입 검토",
         "published_at": "2026-11-29T16:52:12+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "dailian-bf99836115",
-        "outlet_id": "dailian",
-        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정”",
-        "published_at": "2026-11-29T16:56:22+09:00",
         "analyzed": false,
         "reason": "cap_reached",
         "lean_value": null,
@@ -3703,82 +3966,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "donga-2789d454a4",
-        "outlet_id": "donga",
-        "title": "李 “핵심 지역들, 수십억 원씩 떨어져…폭락땐 공공매입임대 검토”",
-        "published_at": "2026-11-29T17:00:00+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-a4044b5d08",
-        "outlet_id": "chosun",
-        "title": "李 “핵심지 집값 수십억 폭락... 공공이 사들여 임대 검토”",
-        "published_at": "2026-11-29T17:02:24+09:00",
-        "analyzed": true,
-        "verdict": "stronger",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ichannela-0d8a0e06c8",
         "outlet_id": "ichannela",
         "title": "이 대통령 “핵심지역 부동산 놀라울 정도로 떨어져”",
         "published_at": "2026-11-29T17:05:03+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-202ce1e6bc",
-        "outlet_id": "seoul",
-        "title": "李대통령 “핵심 지역 부동산 놀라울 정도로 떨어져…전·월세 장기적으로는 안정”",
-        "published_at": "2026-11-29T17:08:13+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-2480d28082",
-        "outlet_id": "segye",
-        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
-        "published_at": "2026-11-29T17:08:30+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-cc9df0124b",
-        "outlet_id": "hankookilbo",
-        "title": "이 대통령 \"핵심 지역 집값 놀라울 정도로 떨어져... 과도한 하락 대비해야\"",
-        "published_at": "2026-11-29T17:22:21+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "ohmynews-20720853ee",
-        "outlet_id": "ohmynews",
-        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-        "published_at": "2026-11-29T17:24:36+09:00",
-        "analyzed": false,
-        "reason": "duplicate_of_wire",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-7eebe309f7",
-        "outlet_id": "hani",
-        "title": "이 대통령 “핵심지 집값 수십억씩 떨어져”…공공매입 검토 지시",
-        "published_at": "2026-11-29T17:27:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -3793,42 +3986,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "dailian-2f632657a5",
-        "outlet_id": "dailian",
-        "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토”",
-        "published_at": "2026-11-29T17:33:20+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-9e5cb4f586",
-        "outlet_id": "seoul",
-        "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
-        "published_at": "2026-11-29T17:43:53+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-f021448d69",
         "outlet_id": "newsis",
         "title": "이 대통령, \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \" [뉴시스Pic]",
         "published_at": "2026-11-29T17:46:16+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-4bf302ecf1",
-        "outlet_id": "hankyung",
-        "title": "李 \"핵심지 수십억 떨어져도 쉬쉬…부동산 통계 월 단위로 바꿔야\"",
-        "published_at": "2026-11-29T17:50:10+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -3849,46 +4012,6 @@
         "published_at": "2026-11-29T17:53:35+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "mk-f05f418c7c",
-        "outlet_id": "mk",
-        "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
-        "published_at": "2026-11-29T18:01:11+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "pressian-767ce43ffe",
-        "outlet_id": "pressian",
-        "title": "李대통령 \"부동산 폭탄 터질 때 피해 줄이는 게 내 사명\"",
-        "published_at": "2026-11-29T18:06:13+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-b85dfe6926",
-        "outlet_id": "segye",
-        "title": "李 “부동산 고평가… ‘위험한 폭탄 돌리기’란 생각 변함없어”",
-        "published_at": "2026-11-29T18:27:55+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-45f6150003",
-        "outlet_id": "seoul",
-        "title": "李 “핵심지 집값 놀라울 정도로 많이 떨어져”",
-        "published_at": "2026-11-29T18:32:20+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -3933,132 +4056,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "munhwa-28aae4ad95",
-        "outlet_id": "munhwa",
-        "title": "李대통령 “핵심 지역 집값 놀랄 정도로 떨어져…폭락 대비해야”",
-        "published_at": "2026-11-29T18:58:36+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "ohmynews-93b9c1ad31",
-        "outlet_id": "ohmynews",
-        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
-        "published_at": "2026-11-29T19:22:24+09:00",
-        "analyzed": false,
-        "reason": "duplicate_of_wire",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "mk-3ba942d4e2",
-        "outlet_id": "mk",
-        "title": "李 \"부동산 위험한 폭탄 돌리기 … 수십억 떨어져도 쉬쉬\"",
-        "published_at": "2026-11-29T20:12:48+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "nocutnews-3c34527c2b",
         "outlet_id": "nocutnews",
         "title": "李대통령 \"핵심지역 놀랍게 떨어져…과도한 하락 대비해야\"",
         "published_at": "2026-11-29T20:21:24+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-31b18a8bb5",
-        "outlet_id": "joongang",
-        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인…강남 빼면 폭등”",
-        "published_at": "2026-11-29T20:55:10+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-5e47a6a506",
-        "outlet_id": "khan",
-        "title": "기자 120명과 산행 → 청 구내식당서 오찬 → 깜짝 질의응답…이 대통령의 바빴던 주말",
-        "published_at": "2026-11-29T21:07:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-621323e794",
-        "outlet_id": "khan",
-        "title": "이 대통령 “핵심지 집값 정말 황당할 정도로 떨어져”",
-        "published_at": "2026-11-29T21:26:00+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "kmib-1f6690d599",
-        "outlet_id": "kmib",
-        "title": "“부동산 폭탄 돌리기⋯ 피해 줄이는 게 내 사명”",
-        "published_at": "2026-11-29T21:40:27+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-d78f92dfa8",
-        "outlet_id": "donga",
-        "title": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
-        "published_at": "2026-11-29T22:59:00+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-0d69583445",
-        "outlet_id": "segye",
-        "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
-        "published_at": "2026-11-30T06:00:00+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "munhwa-658e29cdd9",
-        "outlet_id": "munhwa",
-        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인”",
-        "published_at": "2026-11-30T07:40:09+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-05babb0c8d",
-        "outlet_id": "donga",
-        "title": "“서울 집값 떨어질 것”…하락 전망 1년4개월 만에 우세",
-        "published_at": "2026-11-30T14:59:08+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "munhwa-e05f20d540",
-        "outlet_id": "munhwa",
-        "title": "윤희숙 “아파트 사들여 가격 안정? 아파트가 정부미냐”",
-        "published_at": "2026-11-30T15:32:59+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },

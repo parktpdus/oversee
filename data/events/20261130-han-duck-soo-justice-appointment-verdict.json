@@ -2831,7 +2831,7 @@
     }
   ],
   "derived": {
-    "computed_at": "2026-12-04T23:02:35+09:00",
+    "computed_at": "2026-12-04T23:11:55+09:00",
     "outlets_covering": [
       "chosun",
       "dailian",
@@ -3800,9 +3800,212 @@
       "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
     },
     "lean_distribution": {
-      "unknown": 23
+      "conservative": 6,
+      "progressive": 3,
+      "center": 4,
+      "unknown": 10
     },
     "headlines": [
+      {
+        "article_id": "khan-8a7a98b69e",
+        "outlet_id": "khan",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
+        "published_at": "2026-11-30T15:21:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "ohmynews-a25f47f11f",
+        "outlet_id": "ohmynews",
+        "title": "한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" 직격",
+        "published_at": "2026-11-30T17:04:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-a43693d577",
+        "outlet_id": "hani",
+        "title": "한덕수 ‘헌법재판관 미임명’ 1심 징역 3년 선고",
+        "published_at": "2026-11-30T17:23:58+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "kmib-f49e5f4f81",
+        "outlet_id": "kmib",
+        "title": "‘헌법재판관 미임명’ 한덕수, 1심 징역 3년⋯“尹 임기 중단 막으려했다”",
+        "published_at": "2026-11-30T15:22:57+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-6a82bf9a59",
+        "outlet_id": "seoul",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:24:13+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-184476cc68",
+        "outlet_id": "hankookilbo",
+        "title": "'헌법재판관 미임명·졸속 지명' 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:26:38+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "mk-79b3b1dc6b",
+        "outlet_id": "mk",
+        "title": "'헌법재판관 임명 거부' 한덕수 실형",
+        "published_at": "2026-11-30T17:29:55+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-0d4926a470",
+        "outlet_id": "hankookilbo",
+        "title": "'헌법재판관 미임명' 한덕수 전 총리 1심서 징역 3년",
+        "published_at": "2026-11-30T17:41:25+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankyung-51748fa922",
+        "outlet_id": "hankyung",
+        "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:20:23+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-21376a712b",
+        "outlet_id": "chosun",
+        "title": "‘헌법재판관 미임명’ 한덕수 전 총리 1심서 징역 3년",
+        "published_at": "2026-11-30T15:21:38+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-1139e72502",
+        "outlet_id": "dailian",
+        "title": "[속보] 한덕수 '헌법재판관 미임명' 1심서 징역 3년 실형",
+        "published_at": "2026-11-30T15:21:49+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-7ed904d7c6",
+        "outlet_id": "joongang",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:22:23+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-1bca4fa369",
+        "outlet_id": "hankyung",
+        "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+        "published_at": "2026-11-30T15:23:50+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-6701929b71",
+        "outlet_id": "chosun",
+        "title": "‘헌법재판관 미임명’ 한덕수에 징역 3년 선고한 이진관 부장판사는 누구",
+        "published_at": "2026-11-30T15:24:54+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-00eb30102b",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현 징역 2년",
+        "published_at": "2026-11-30T15:39:17+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-7382f5750c",
+        "outlet_id": "segye",
+        "title": "[속보] ‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:46:35+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-d9c6408851",
+        "outlet_id": "dailian",
+        "title": "한덕수 전 총리 '헌법재판관 미임명' 1심서 징역 3년 실형 선고",
+        "published_at": "2026-11-30T15:50:43+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-ecf049a146",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:58:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-61c084fe24",
+        "outlet_id": "joongang",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석 징역 2년",
+        "published_at": "2026-11-30T16:46:06+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-9168378b90",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현도 징역 2년",
+        "published_at": "2026-11-30T17:08:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
       {
         "article_id": "ytn-e9edf775ad",
         "outlet_id": "ytn",
@@ -3844,32 +4047,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankyung-51748fa922",
-        "outlet_id": "hankyung",
-        "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
-        "published_at": "2026-11-30T15:20:23+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sedaily-491f78373b",
         "outlet_id": "sedaily",
         "title": "한덕수, ‘헌법재판관 미임명’ 1심 징역 3년",
         "published_at": "2026-11-30T15:20:34+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-8a7a98b69e",
-        "outlet_id": "khan",
-        "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
-        "published_at": "2026-11-30T15:21:00+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -3884,50 +4067,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "chosun-21376a712b",
-        "outlet_id": "chosun",
-        "title": "‘헌법재판관 미임명’ 한덕수 전 총리 1심서 징역 3년",
-        "published_at": "2026-11-30T15:21:38+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "dailian-1139e72502",
-        "outlet_id": "dailian",
-        "title": "[속보] 한덕수 '헌법재판관 미임명' 1심서 징역 3년 실형",
-        "published_at": "2026-11-30T15:21:49+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "jtbc-d76a0b73d2",
         "outlet_id": "jtbc",
         "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년…'언론사 단전·단수' 허석곤 무죄",
         "published_at": "2026-11-30T15:22:06+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-7ed904d7c6",
-        "outlet_id": "joongang",
-        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
-        "published_at": "2026-11-30T15:22:23+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "kmib-f49e5f4f81",
-        "outlet_id": "kmib",
-        "title": "‘헌법재판관 미임명’ 한덕수, 1심 징역 3년⋯“尹 임기 중단 막으려했다”",
-        "published_at": "2026-11-30T15:22:57+09:00",
         "analyzed": false,
         "reason": "cap_reached",
         "lean_value": null,
@@ -3940,36 +4083,6 @@
         "published_at": "2026-11-30T15:23:39+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-1bca4fa369",
-        "outlet_id": "hankyung",
-        "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
-        "published_at": "2026-11-30T15:23:50+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-6a82bf9a59",
-        "outlet_id": "seoul",
-        "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
-        "published_at": "2026-11-30T15:24:13+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-6701929b71",
-        "outlet_id": "chosun",
-        "title": "‘헌법재판관 미임명’ 한덕수에 징역 3년 선고한 이진관 부장판사는 누구",
-        "published_at": "2026-11-30T15:24:54+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -3994,16 +4107,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankookilbo-184476cc68",
-        "outlet_id": "hankookilbo",
-        "title": "'헌법재판관 미임명·졸속 지명' 한덕수 1심 징역 3년",
-        "published_at": "2026-11-30T15:26:38+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-4f4086dd1d",
         "outlet_id": "yna",
         "title": "[2보] '헌법재판관 미임명' 한덕수 1심 징역3년 선고…\"내란극복 막아\"",
@@ -4018,16 +4121,6 @@
         "outlet_id": "tvchosun",
         "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년",
         "published_at": "2026-11-30T15:36:45+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-00eb30102b",
-        "outlet_id": "donga",
-        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현 징역 2년",
-        "published_at": "2026-11-30T15:39:17+09:00",
         "analyzed": false,
         "reason": "cap_reached",
         "lean_value": null,
@@ -4054,16 +4147,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "segye-7382f5750c",
-        "outlet_id": "segye",
-        "title": "[속보] ‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
-        "published_at": "2026-11-30T15:46:35+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "mbn-2b4753b3b3",
         "outlet_id": "mbn",
         "title": "'헌법재판관 미임명' 한덕수, 1심서 징역 3년",
@@ -4084,30 +4167,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "dailian-d9c6408851",
-        "outlet_id": "dailian",
-        "title": "한덕수 전 총리 '헌법재판관 미임명' 1심서 징역 3년 실형 선고",
-        "published_at": "2026-11-30T15:50:43+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sbs-48a8f84ff1",
         "outlet_id": "sbs",
         "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
         "published_at": "2026-11-30T15:54:21+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-ecf049a146",
-        "outlet_id": "donga",
-        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
-        "published_at": "2026-11-30T15:58:00+09:00",
         "analyzed": false,
         "reason": "cap_reached",
         "lean_value": null,
@@ -4134,36 +4197,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "joongang-61c084fe24",
-        "outlet_id": "joongang",
-        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석 징역 2년",
-        "published_at": "2026-11-30T16:46:06+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "ohmynews-a25f47f11f",
-        "outlet_id": "ohmynews",
-        "title": "한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" 직격",
-        "published_at": "2026-11-30T17:04:00+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-9168378b90",
-        "outlet_id": "donga",
-        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현도 징역 2년",
-        "published_at": "2026-11-30T17:08:00+09:00",
-        "analyzed": false,
-        "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sbs-f30adf84b6",
         "outlet_id": "sbs",
         "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
@@ -4174,42 +4207,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hani-a43693d577",
-        "outlet_id": "hani",
-        "title": "한덕수 ‘헌법재판관 미임명’ 1심 징역 3년 선고",
-        "published_at": "2026-11-30T17:23:58+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-cc264d4cdf",
         "outlet_id": "newsis",
         "title": "한덕수 '헌법재판관 미임명' 1심 징역 3년…\"정치 분열 심화시켜\"(종합)",
         "published_at": "2026-11-30T17:26:28+09:00",
         "analyzed": false,
         "reason": "cap_reached",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "mk-79b3b1dc6b",
-        "outlet_id": "mk",
-        "title": "'헌법재판관 임명 거부' 한덕수 실형",
-        "published_at": "2026-11-30T17:29:55+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-0d4926a470",
-        "outlet_id": "hankookilbo",
-        "title": "'헌법재판관 미임명' 한덕수 전 총리 1심서 징역 3년",
-        "published_at": "2026-11-30T17:41:25+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
         "lean_value": null,
         "lean_group": "unknown"
       }

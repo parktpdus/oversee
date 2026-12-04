@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "segye",
+  "name": "세계일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.segye.com/",
+  "ownership": {
+    "summary": "통일교가 세운 뉴스월드커뮤니케이션스가 소유한다(영어판 위키백과).",
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과 리드는 우파 성향의 보수 신문으로 여겨진다고 서술한다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Segye Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Segye_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Segye Ilbo",
+  "interests": [
+    {
+      "description": "소유주 뉴스월드커뮤니케이션스는 통일교가 세웠다.",
+      "evidence": [
+        "R1"
+      ]
+    }
+  ],
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}

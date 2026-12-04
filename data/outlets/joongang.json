@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "joongang",
+  "name": "중앙일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.joongang.co.kr/",
+  "ownership": {
+    "summary": "1965년 삼성이 창간했고 1999년 삼성에서 분리돼 중앙그룹 소유가 됐다(영어판 위키백과).",
+    "major_shareholders": [
+      {
+        "name": "중앙그룹",
+        "as_of": "1999~"
+      }
+    ],
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 1,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과는 '온건 보수(moderate conservatism)', '중도우파~우파'로, RSF는 보수 신문으로 분류한다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "1965~1999",
+        "change": "삼성 계열이었다가 1999년 분리됐다.",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "JoongAng Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/JoongAng_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "JoongAng Ilbo",
+  "founded": "1965-09-22",
+  "interests": [
+    {
+      "description": "모회사 중앙그룹(중앙홀딩스)이 JTBC 지분 25%를 가진 최대주주다(영어판 위키백과).",
+      "evidence": [
+        "R1"
+      ]
+    }
+  ],
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 1,
+    "n_events": 1,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 1,
+      "source_sentences": 18,
+      "core_facts": 5
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.0,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.0,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 5.0,
+        "source_balance": 3.0,
+        "headline_honesty": 5.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-han-duck-soo-justice-appointment-verdict",
+        "event_title": "한덕수 전 총리, '헌법재판관 미임명' 직무유기 등 1심 징역 3년",
+        "article_id": "joongang-61c084fe24",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석 징역 2년",
+        "published_at": "2026-11-30T16:46:06+09:00",
+        "headline": "consistent",
+        "framing": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "pressian",
+  "name": "프레시안",
+  "media_type": "internet",
+  "country": "KR",
+  "homepage": "https://www.pressian.com/",
+  "ownership": {
+    "summary": "2013년 협동조합으로 바뀌었다(프레시안협동조합 소유, 위키백과).",
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": -1,
+        "confidence": "low",
+        "rationale": "한국어판 위키백과 인포박스의 성향은 '진보'이고 리드는 '진보 성향 인터넷 언론'이라고 쓴다. 영어판은 정치 스펙트럼 전반의 토론장을 목표로 창간했다고만 적어 서술이 일치하지 않는다(확신도 low).",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Pressian — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pressian",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "프레시안 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/프레시안",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Pressian",
+  "founded": "2001-09-24",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 1,
+    "n_events": 1,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 1,
+      "source_sentences": 23,
+      "core_facts": 4
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.0,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.25,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 3.0,
+        "source_balance": 3.0,
+        "headline_honesty": 5.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261129-president-housing-remarks",
+        "event_title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+        "article_id": "pressian-767ce43ffe",
+        "title": "李대통령 \"부동산 폭탄 터질 때 피해 줄이는 게 내 사명\"",
+        "published_at": "2026-11-29T18:06:13+09:00",
+        "headline": "consistent",
+        "framing": []
+      }
+    ]
+  }
+}

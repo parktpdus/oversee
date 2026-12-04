@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "yna",
+  "name": "연합뉴스",
+  "media_type": "wire",
+  "country": "KR",
+  "homepage": "https://www.yna.co.kr/",
+  "ownership": {
+    "summary": "뉴스통신진흥회 30.77%, KBS 27.78%, MBC 22.30%가 주요 주주다(위키백과, 기준 시점 표기 없음). 2003년 「뉴스통신 진흥에 관한 법률」로 국가기간뉴스통신사로 지정됐다.",
+    "major_shareholders": [
+      {
+        "name": "뉴스통신진흥회",
+        "share": "30.77%",
+        "as_of": "미상"
+      },
+      {
+        "name": "한국방송공사",
+        "share": "27.78%",
+        "as_of": "미상"
+      },
+      {
+        "name": "문화방송",
+        "share": "22.30%",
+        "as_of": "미상"
+      }
+    ],
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "영어·한국어판 위키백과 모두 정치 성향을 적지 않아 비워 둔다.",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "issue_differences": [
+      {
+        "issue": "정부와의 관계",
+        "note": "영어판 위키백과는 사장이 대개 정부와 연관된 인물이라 언론 자유를 해친다는 비판이 있지만 정부 비판 보도도 한다고 서술한다.",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Yonhap News Agency — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yonhap_News_Agency",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "연합뉴스 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/연합뉴스",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Yonhap News Agency",
+  "founded": "1980-12-19",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 3,
+    "n_events": 3,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 3,
+      "source_sentences": 48,
+      "core_facts": 11
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.104,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.0,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 4.67,
+        "context": 4.0,
+        "source_balance": 3.33,
+        "headline_honesty": 5.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-han-duck-soo-justice-appointment-verdict",
+        "event_title": "한덕수 전 총리, '헌법재판관 미임명' 직무유기 등 1심 징역 3년",
+        "article_id": "yna-94ee79ccbd",
+        "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합)",
+        "published_at": "2026-11-30T16:33:29+09:00",
+        "headline": "consistent",
+        "framing": []
+      },
+      {
+        "event_id": "20261130-kim-jong-un-china-state-visit",
+        "event_title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+        "article_id": "yna-5c1eba6152",
+        "title": "김정은, 시진핑 초청으로 첫 국빈방중…6개월만에 정상회담(종합2보)",
+        "published_at": "2026-11-30T11:27:23+09:00",
+        "headline": "consistent",
+        "framing": [
+          "agent_deletion"
+        ]
+      },
+      {
+        "event_id": "20261129-president-housing-remarks",
+        "event_title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+        "article_id": "yna-ed721f0991",
+        "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+        "published_at": "2026-11-29T17:53:16+09:00",
+        "headline": "consistent",
+        "framing": []
+      }
+    ]
+  }
+}

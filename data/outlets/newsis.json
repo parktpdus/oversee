@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "newsis",
+  "name": "뉴시스",
+  "media_type": "wire",
+  "country": "KR",
+  "homepage": "https://www.newsis.com/",
+  "ownership": {
+    "summary": "민영 통신사로, 2014년 1월 머니투데이 미디어그룹에 합류했다(한국어판 위키백과).",
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "영어·한국어판 위키백과 모두 정치 성향을 적지 않아 비워 둔다.",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Newsis — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Newsis",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "뉴시스 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/뉴시스",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Newsis",
+  "founded": "2001-09",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 1,
+    "n_events": 1,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 1,
+      "source_sentences": 7,
+      "core_facts": 2
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.714,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.0,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 3.0,
+        "source_balance": 2.0,
+        "headline_honesty": 5.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-kim-jong-un-china-state-visit",
+        "event_title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+        "article_id": "newsis-5923f77341",
+        "title": "첫 국빈 방중 김정은, 中 파격 예우 받을까…'혈맹' 의전 격상 주목",
+        "published_at": "2026-11-30T16:27:45+09:00",
+        "headline": "consistent",
+        "framing": [
+          "agent_deletion"
+        ]
+      }
+    ]
+  }
+}

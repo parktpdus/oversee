@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "id": "munhwa",
+  "name": "문화일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.munhwa.com/",
+  "ownership": {
+    "summary": "현대 그룹이 소유했다가 외환위기 뒤 경영권을 넘겼다. 인포박스의 소유주는 문화일보사다(영어판 위키백과).",
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 1,
+        "confidence": "low",
+        "rationale": "영어판 위키백과 인포박스는 '보수주의(Conservatism)'로 적는다(2차 자료 하나).",
+        "evidence": [
+          "R1"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "2006",
+        "change": "청와대가 구독 57부를 끊었고, 당시 야당은 정부 비판 보도 때문이라고 주장했다(청와대는 부인).",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Munhwa Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Munhwa_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Munhwa Ilbo",
+  "founded": "1991-11-01",
+  "interests": [
+    {
+      "description": "2005년 4월부터 노컷뉴스와 기사·사진을 공유하는 제휴를 맺었다(영어판 위키백과).",
+      "evidence": [
+        "R1"
+      ]
+    }
+  ],
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 1,
+    "n_events": 1,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 1,
+      "source_sentences": 6,
+      "core_facts": 4
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.0,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.25,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 5.0,
+        "context": 3.0,
+        "source_balance": 4.0,
+        "headline_honesty": 5.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261129-president-housing-remarks",
+        "event_title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+        "article_id": "munhwa-658e29cdd9",
+        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인”",
+        "published_at": "2026-11-30T07:40:09+09:00",
+        "headline": "consistent",
+        "framing": []
+      }
+    ]
+  }
+}

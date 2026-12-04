@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:02:35+09:00",
+  "generated_at": "2026-12-04T23:11:55+09:00",
   "events": [
     {
       "id": "20261129-president-housing-remarks",
@@ -21,7 +21,10 @@
       "n_outlets": 25,
       "n_analyzed": 7,
       "lean_distribution": {
-        "unknown": 25
+        "conservative": 7,
+        "progressive": 4,
+        "center": 4,
+        "unknown": 10
       },
       "blindspot_count": 1,
       "skew": null,
@@ -75,7 +78,10 @@
       "n_outlets": 23,
       "n_analyzed": 7,
       "lean_distribution": {
-        "unknown": 23
+        "conservative": 6,
+        "progressive": 3,
+        "center": 4,
+        "unknown": 10
       },
       "blindspot_count": 0,
       "skew": null,
@@ -127,7 +133,10 @@
       "n_outlets": 28,
       "n_analyzed": 7,
       "lean_distribution": {
-        "unknown": 28
+        "unknown": 14,
+        "conservative": 7,
+        "progressive": 3,
+        "center": 4
       },
       "blindspot_count": 1,
       "skew": null,

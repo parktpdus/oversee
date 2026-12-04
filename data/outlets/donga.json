@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "id": "donga",
+  "name": "동아일보",
+  "media_type": "daily",
+  "country": "KR",
+  "homepage": "https://www.donga.com/",
+  "ownership": {
+    "summary": "동아미디어그룹(계열사 11곳)의 모기업이다(영어판 위키백과). 지분 구성은 확인한 자료에 없다.",
+    "evidence": [
+      "R1"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": 1,
+        "confidence": "medium",
+        "rationale": "영어판 위키백과 인포박스는 'Right-wing', 'Conservatism'으로, RSF는 보수 신문으로 분류한다. 정량 측정 자료가 없어 +1로 둔다.",
+        "evidence": [
+          "R1",
+          "R2"
+        ]
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "1920~1975",
+        "change": "영어판 위키백과 인포박스는 이 시기 성향을 자유주의(Liberalism)로 적는다.",
+        "evidence": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "The Dong-A Ilbo — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Dong-A_Ilbo",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "South Korea — 국경없는기자회 국가 보고서",
+      "publisher": "Reporters Without Borders (RSF)",
+      "url": "https://rsf.org/en/south-korea",
+      "kind": "institution",
+      "accessed_at": "2026-12-04",
+      "note": "주요 전국 일간지를 보수(조선·중앙·동아), 자유주의(한겨레·경향), 중도(한국일보)로 나눠 소개한다. 언론 지형의 정치적 양극화도 적었다.",
+      "id": "R2"
+    },
+    {
+      "title": "채널A — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/채널A",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R3"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "The Dong-A Ilbo",
+  "founded": "1920-04-01",
+  "interests": [
+    {
+      "description": "채널A의 최대주주다(위키백과 채널A 문서 기준 동아일보사 25.00%).",
+      "evidence": [
+        "R3"
+      ]
+    }
+  ],
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 1,
+    "n_events": 1,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics_n": {
+      "articles": 1,
+      "source_sentences": 5,
+      "core_facts": 2
+    },
+    "metrics_insufficient": true,
+    "metrics": {
+      "anonymous_source_ratio": 0.4,
+      "headline_exaggeration_rate": 0.0,
+      "omission_rate": 0.0,
+      "corrections": 0,
+      "deviation_count": 0,
+      "quality_mean": {
+        "factual_accuracy": 4.0,
+        "context": 5.0,
+        "source_balance": 4.0,
+        "headline_honesty": 3.0
+      }
+    },
+    "deviations": [],
+    "recent_articles": [
+      {
+        "event_id": "20261130-kim-jong-un-china-state-visit",
+        "event_title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+        "article_id": "donga-f5715d9c09",
+        "title": "“김정은 국빈 방중” 中·北 동시 발표…북미대화 조율 주목",
+        "published_at": "2026-11-30T10:10:00+09:00",
+        "headline": "consistent",
+        "framing": [
+          "agent_deletion"
+        ]
+      }
+    ]
+  }
+}

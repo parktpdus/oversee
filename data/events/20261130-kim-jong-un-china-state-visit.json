@@ -4777,7 +4777,7 @@
     }
   ],
   "derived": {
-    "computed_at": "2026-12-04T23:02:35+09:00",
+    "computed_at": "2026-12-04T23:11:55+09:00",
     "outlets_covering": [
       "bbc",
       "chosun",
@@ -5795,9 +5795,932 @@
       "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
     },
     "lean_distribution": {
-      "unknown": 28
+      "unknown": 14,
+      "conservative": 7,
+      "progressive": 3,
+      "center": 4
     },
     "headlines": [
+      {
+        "article_id": "khan-c6bff9a5f6",
+        "outlet_id": "khan",
+        "title": "김정은, 내달 초 방중설…이 대통령 “가능한 경우에 다 대비”",
+        "published_at": "2026-11-29T21:26:01+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-8e2d2eda16",
+        "outlet_id": "hani",
+        "title": "철길에 가림막·호텔 숙박 제한…단둥 곳곳 ‘김정은 방중’ 신호",
+        "published_at": "2026-11-29T21:40:27+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-df522f6bcd",
+        "outlet_id": "hani",
+        "title": "김정은, 시진핑 초청으로 첫 ‘국빈 방중’",
+        "published_at": "2026-11-30T10:18:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-8c8014259d",
+        "outlet_id": "hani",
+        "title": "북·중 “김정은 곧 중국 국빈방문” 공식 발표",
+        "published_at": "2026-11-30T10:25:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-b578ff50df",
+        "outlet_id": "hani",
+        "title": "북한 “12월 말 최고인민회의 소집”…김정은 곧 방중",
+        "published_at": "2026-11-30T10:55:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "ohmynews-18827792ce",
+        "outlet_id": "ohmynews",
+        "title": "통일부, 김정은 방중에 \"한반도 평화·안정 기여하길 기대\"",
+        "published_at": "2026-11-30T11:17:29+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-29b3c8f7eb",
+        "outlet_id": "hani",
+        "title": "Kim Jong-un to visit China ‘soon,’ says North Korean state media",
+        "published_at": "2026-11-30T11:37:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "ohmynews-b1ebb0bc72",
+        "outlet_id": "ohmynews",
+        "title": "국정원 \"김정은 오늘 중국행... 단둥 경유해 정상외교후 내달3일 복귀\"",
+        "published_at": "2026-11-30T13:18:46+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-6505f3010a",
+        "outlet_id": "hani",
+        "title": "국정원 “김정은 오늘 기차로 중국행…단둥 경유 현지 도착, 3일 복귀”",
+        "published_at": "2026-11-30T14:12:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "khan-89fec04c08",
+        "outlet_id": "khan",
+        "title": "중 외교부, 김정은 방문 기간 “환영행사와 정상회담, 만찬 있을 것”…구체적 날짜는 대답 안 해",
+        "published_at": "2026-11-30T16:14:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "khan-694adc41ad",
+        "outlet_id": "khan",
+        "title": "김정은, 방중 일정에도 눈길···상하이·칭다오 처음 찾을까",
+        "published_at": "2026-11-30T16:50:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "khan-5575aeb334",
+        "outlet_id": "khan",
+        "title": "‘김일성 이후 44년만’ 김정은, 중국 국빈방문…1일 오후 베이징 도착할 듯",
+        "published_at": "2026-11-30T16:51:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hankookilbo-0102672b5e",
+        "outlet_id": "hankookilbo",
+        "title": "12월 초 북중 정상회담 급부상…단둥 호텔 \"회의 있다\" 예약 중단",
+        "published_at": "2026-11-29T08:42:01+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-cc48b82a93",
+        "outlet_id": "seoul",
+        "title": "日언론 “김정은, 12월 초 방중해 시진핑과 회담 검토”",
+        "published_at": "2026-11-29T10:22:44+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-8cae29acc3",
+        "outlet_id": "seoul",
+        "title": "김정은 방중 임박 징후…철로 가림막에 호텔 예약 중단",
+        "published_at": "2026-11-29T14:18:28+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-8e04ef5f7f",
+        "outlet_id": "hankookilbo",
+        "title": "김정은, G20 앞 중국 가나... 압록강변 주변 호텔 예약 중단",
+        "published_at": "2026-11-29T15:48:07+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-6e82331ec9",
+        "outlet_id": "seoul",
+        "title": "李대통령 “김정은 방중 가능성 있지만 확정 아냐…난 동맹파이면서 자주파”",
+        "published_at": "2026-11-29T18:13:11+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-67bb5be2fc",
+        "outlet_id": "seoul",
+        "title": "북중, 주요 국면마다 전략적 소통… 내년 상반기 북미 회담 가능성도",
+        "published_at": "2026-11-29T18:40:26+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-b9e58d7a1e",
+        "outlet_id": "seoul",
+        "title": "[사설] 김정은 訪中 초읽기… 정세 급물살에 전방위 대비해야",
+        "published_at": "2026-11-29T20:07:02+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-1f401ecc65",
+        "outlet_id": "seoul",
+        "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박",
+        "published_at": "2026-11-29T20:38:11+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "kmib-cb5ea51170",
+        "outlet_id": "kmib",
+        "title": "압록강철교에 가림막⋯ 김정은 ‘방중 열차’ 출발 신호",
+        "published_at": "2026-11-29T21:40:27+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-3a4f1a84f8",
+        "outlet_id": "hankookilbo",
+        "title": "[사설] 북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록",
+        "published_at": "2026-11-30T00:10:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-04607500d1",
+        "outlet_id": "seoul",
+        "title": "북중, 주요 국면마다 전략적 소통… 내년 상반기 북미 회담 가능성도",
+        "published_at": "2026-11-30T00:48:00+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-6f654d8760",
+        "outlet_id": "seoul",
+        "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박",
+        "published_at": "2026-11-30T00:49:15+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "mk-a464eaf4cb",
+        "outlet_id": "mk",
+        "title": "[속보] “김정은, 중국 국빈 방문 예정”",
+        "published_at": "2026-11-30T10:07:10+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-335125d644",
+        "outlet_id": "seoul",
+        "title": "북중 “김정은, 중국 국빈 방문 예정”…일정은 미공개",
+        "published_at": "2026-11-30T10:07:14+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "kmib-68b54b72d6",
+        "outlet_id": "kmib",
+        "title": "김정은, 中 국빈 방문 예정…국정원 “오늘 중국 향할 듯”",
+        "published_at": "2026-11-30T10:07:26+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-608e2cf0d0",
+        "outlet_id": "hankookilbo",
+        "title": "\"김정은, 중국 국빈 방문 예정… 시진핑 초청\" 中 신화통신 보도",
+        "published_at": "2026-11-30T10:07:30+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-7d72c528fa",
+        "outlet_id": "hankookilbo",
+        "title": "북한, \"김정은, 시진핑 초청으로 곧 중국 방문\"",
+        "published_at": "2026-11-30T10:19:17+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-14563cfac5",
+        "outlet_id": "seoul",
+        "title": "北 “김정은, 시진핑 초청으로 곧 방중”…북중 정상회담 예정",
+        "published_at": "2026-11-30T10:28:18+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-2af4e3badb",
+        "outlet_id": "hankookilbo",
+        "title": "청와대, 김정은 방중에 \"中정부와 긴밀히 소통 중...변화 예의주시\"",
+        "published_at": "2026-11-30T10:44:56+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-e197348744",
+        "outlet_id": "seoul",
+        "title": "靑 “김정은 방중…현지 변화에 대해 예의 주시하고 있어”",
+        "published_at": "2026-11-30T10:50:03+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "kmib-293433c999",
+        "outlet_id": "kmib",
+        "title": "靑, 김정은 중국행 공개되자 “변화 예의주시…中과 긴밀 소통”",
+        "published_at": "2026-11-30T10:52:28+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-a79a9acd3c",
+        "outlet_id": "hankookilbo",
+        "title": "김정은, 집권 후 첫 중국 국빈방문… 시진핑과 북핵 문제 조율?",
+        "published_at": "2026-11-30T10:54:44+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-f337740235",
+        "outlet_id": "hankookilbo",
+        "title": "李정부 첫 공관장회의에 주중대사 불참... 김정은 방중에 잔류한 듯",
+        "published_at": "2026-11-30T12:00:43+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-48213edb9c",
+        "outlet_id": "hankookilbo",
+        "title": "국정원 \"김정은 오늘 열차로 방중… 12월 3일 귀환 예상\"",
+        "published_at": "2026-11-30T13:15:27+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "mk-5ffd9bf7bb",
+        "outlet_id": "mk",
+        "title": "국정원 “김정은 오늘 중국행…일정 소화 후 내달 3일 복귀”",
+        "published_at": "2026-11-30T13:33:27+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "seoul-4d0411867e",
+        "outlet_id": "seoul",
+        "title": "“국빈 김정은” 이런 예우 처음…시진핑, ‘핵보유국’ 주장에 화답할까? 관전포인트 셋 [권윤희의 월드뷰]",
+        "published_at": "2026-11-30T14:30:37+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "hankookilbo-83d68521f7",
+        "outlet_id": "hankookilbo",
+        "title": "시진핑은 왜 김정은 '위상' 높였나... 북한의 '중국 국빈 방문' 김일성 이후 44년 만",
+        "published_at": "2026-11-30T16:47:15+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": 0,
+        "lean_group": "center"
+      },
+      {
+        "article_id": "dailian-8c1875bda8",
+        "outlet_id": "dailian",
+        "title": "김정은·시진핑 내달 초 만날까…북중 접경지역서 이상 동향 포착",
+        "published_at": "2026-11-29T11:09:31+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-a736c4212a",
+        "outlet_id": "donga",
+        "title": "“단둥 철로에 가림막 등장…김정은·시진핑, 12월 초 회담 가능성”",
+        "published_at": "2026-11-29T11:31:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-69ca0b6949",
+        "outlet_id": "joongang",
+        "title": "김정은 방중 임박?…단둥 철로 가림막 설치·호텔 예약 중단",
+        "published_at": "2026-11-29T12:22:46+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-a8b2c5443d",
+        "outlet_id": "joongang",
+        "title": "단둥 압록강변 호텔 예약 중단…김정은 15개월만에 베이징 찾나",
+        "published_at": "2026-11-29T12:42:29+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-03a6e0247b",
+        "outlet_id": "donga",
+        "title": "김정은 방중 임박했나…단둥 호텔 “12월 4일까지 예약 안 받아”",
+        "published_at": "2026-11-29T13:24:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-d316def87a",
+        "outlet_id": "joongang",
+        "title": "방탄 기능에 박격포까지…‘방중 징후’ 김정은, 전용열차 또 탈까",
+        "published_at": "2026-11-29T15:59:23+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-5fd9926f50",
+        "outlet_id": "segye",
+        "title": "전문가들 \"김정은 방중 이유 충분\"…북미 징검다리 역할엔 견해차",
+        "published_at": "2026-11-29T16:32:03+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-ac7657d849",
+        "outlet_id": "joongang",
+        "title": "김정은 방중 임박 징후…연내 두 번째 시진핑 만나나",
+        "published_at": "2026-11-29T17:23:06+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-cb02b54132",
+        "outlet_id": "hankyung",
+        "title": "[사설] 핵전력 공개 직후 방중 채비하는 김정은…더 절박한 한·미 공조",
+        "published_at": "2026-11-29T17:44:52+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-44d4af67bf",
+        "outlet_id": "segye",
+        "title": "김정은 이번주 방중설… 단둥 호텔 예약 ‘스톱’",
+        "published_at": "2026-11-29T18:13:59+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-3682261d36",
+        "outlet_id": "hankyung",
+        "title": "단둥 철로 가림막 설치…김정은 방중 임박했나",
+        "published_at": "2026-11-29T18:17:44+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-a20a1ffd42",
+        "outlet_id": "munhwa",
+        "title": "“단둥 철로 주변 가림막…12월 초 북중정상회담 가능성”",
+        "published_at": "2026-11-29T18:36:39+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-2f274e3479",
+        "outlet_id": "hankyung",
+        "title": "김정은·시진핑, 다음달 만나나…中 단둥 호텔 예약 막혀",
+        "published_at": "2026-11-29T20:13:37+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-3744d35dfe",
+        "outlet_id": "chosun",
+        "title": "李, 北 김정은 방중 가능성에 “왜 노심초사하나”",
+        "published_at": "2026-11-29T21:09:41+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-873887b89f",
+        "outlet_id": "joongang",
+        "title": "김정은, 주중 방중 징후…내달 4일까지 단둥 호텔 예약중단",
+        "published_at": "2026-11-30T00:19:02+09:00",
+        "analyzed": false,
+        "reason": "pre_event",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-6af4099ce6",
+        "outlet_id": "joongang",
+        "title": "[사설] 김정은 핵보유국 지위 노리는데 ‘북핵은 방어용’이라니",
+        "published_at": "2026-11-30T00:28:00+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-b397744cda",
+        "outlet_id": "chosun",
+        "title": "단둥 호텔 예약 중단, 철로엔 한때 가림막… 김정은 방중 임박 징후",
+        "published_at": "2026-11-30T00:45:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-81f1b1a959",
+        "outlet_id": "donga",
+        "title": "단둥 호텔 “4일까지 예약 불가”… 김정은 열차 방중에 무게",
+        "published_at": "2026-11-30T04:30:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-8d5cdc5383",
+        "outlet_id": "donga",
+        "title": "김정은-시진핑 초밀착… 올해 두번째 회담 임박",
+        "published_at": "2026-11-30T04:30:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-771359ca89",
+        "outlet_id": "hankyung",
+        "title": "[속보] \"김정은, 중국 국빈 방문 예정\" [신화통신]",
+        "published_at": "2026-11-30T10:04:26+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-8b2747c6b1",
+        "outlet_id": "joongang",
+        "title": "中 “김정은, 시진핑 초청으로 중국 국빈 방문 예정”",
+        "published_at": "2026-11-30T10:05:31+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-fb1e9f7543",
+        "outlet_id": "chosun",
+        "title": "김정은 1일 방중할 듯… 첫 국빈 방문",
+        "published_at": "2026-11-30T10:07:44+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-f5715d9c09",
+        "outlet_id": "donga",
+        "title": "“김정은 국빈 방중” 中·北 동시 발표…북미대화 조율 주목",
+        "published_at": "2026-11-30T10:10:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-e1bf35279d",
+        "outlet_id": "hankyung",
+        "title": "[속보] 北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"",
+        "published_at": "2026-11-30T10:12:38+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-712495c07f",
+        "outlet_id": "dailian",
+        "title": "[속보] 中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
+        "published_at": "2026-11-30T10:14:30+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-0be07409c1",
+        "outlet_id": "segye",
+        "title": "[속보] “김정은, 중국 국빈 방문 예정”",
+        "published_at": "2026-11-30T10:16:00+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-6520a53221",
+        "outlet_id": "donga",
+        "title": "김정은→시진핑→트럼프…북미 대화 ‘메시지 외교’ 가동되나",
+        "published_at": "2026-11-30T10:17:56+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-99599b114e",
+        "outlet_id": "segye",
+        "title": "[속보] 中 “김정은, 시진핑 초청으로 중국 국빈 방문 예정”",
+        "published_at": "2026-11-30T10:18:01+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-164c7cf2cd",
+        "outlet_id": "donga",
+        "title": "“아쉬울 것 없다” 높아진 김정은 몸값…트럼프 ‘패싱’ 후 시진핑과 ‘판 키우기’",
+        "published_at": "2026-11-30T10:18:26+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-f255743e2b",
+        "outlet_id": "chosun",
+        "title": "김정은, 시진핑 초청으로 곧 방중…北 조선중앙통신 공식 발표",
+        "published_at": "2026-11-30T10:21:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-1ca9f1e1f0",
+        "outlet_id": "segye",
+        "title": "中 “김정은, 시진핑 초청으로 국빈 방중”...오늘 오후 평양 출발",
+        "published_at": "2026-11-30T10:32:40+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-46ee056d2b",
+        "outlet_id": "donga",
+        "title": "北 “김정은 총비서, 시진핑 초청으로 곧 중국 방문”",
+        "published_at": "2026-11-30T10:36:46+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-d5675f3c15",
+        "outlet_id": "hankyung",
+        "title": "[속보] 통일부, 김정은 방중에 \"北·유관국 대화 일관지지\"",
+        "published_at": "2026-11-30T10:41:35+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-d2c7f584b9",
+        "outlet_id": "dailian",
+        "title": "[속보] 靑, 김정은 방중 예고에 \"中정부와 긴밀 소통하며 예의 주시중\"",
+        "published_at": "2026-11-30T10:42:16+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-30daf59272",
+        "outlet_id": "dailian",
+        "title": "김정은, 시진핑 초청으로 곧 중국 국빈 방문",
+        "published_at": "2026-11-30T10:47:00+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-eedcf739af",
+        "outlet_id": "donga",
+        "title": "靑, 김정은 방중 예고에 “中 정부와 긴밀히 소통…현지 변화 예의주시”",
+        "published_at": "2026-11-30T11:06:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-b663fbc695",
+        "outlet_id": "dailian",
+        "title": "靑 \"김정은 방중, 현지 변화 예의주시…중국과 긴밀 소통\"",
+        "published_at": "2026-11-30T11:32:50+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-8dacb25844",
+        "outlet_id": "donga",
+        "title": "김정은, 7번째 방중서 첫 국빈 초청…전용열차로 이동 유력",
+        "published_at": "2026-11-30T11:39:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-f950d5b117",
+        "outlet_id": "joongang",
+        "title": "\"김정은 곧 방중\" 中 공식발표…반년만의 상호 국빈 방문 성사",
+        "published_at": "2026-11-30T11:50:35+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-879b740cf4",
+        "outlet_id": "chosun",
+        "title": "김정은, 방중 앞두고 김주애와 공군 비행기지·무기학원 방문",
+        "published_at": "2026-11-30T11:51:46+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-5c83a49a22",
+        "outlet_id": "munhwa",
+        "title": "압록강철교 가림막 하루뒤 철거… 김정은, 항공편 등 이용 가능성",
+        "published_at": "2026-11-30T12:08:02+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-e26810351c",
+        "outlet_id": "munhwa",
+        "title": "김정은, 미사일·드론 과시 뒤 방중… “중국 통해 ‘핵보유국 인정’ 미국 압박”",
+        "published_at": "2026-11-30T12:08:05+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "munhwa-dfc6c9eac5",
+        "outlet_id": "munhwa",
+        "title": "김정은 국빈 訪中… 시진핑과 ‘베이징 회담’",
+        "published_at": "2026-11-30T12:10:08+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-37e7726a2d",
+        "outlet_id": "hankyung",
+        "title": "[속보] 국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
+        "published_at": "2026-11-30T12:14:04+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "joongang-f90aef3381",
+        "outlet_id": "joongang",
+        "title": "국정원 “김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유”",
+        "published_at": "2026-11-30T12:14:56+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-1457b99f16",
+        "outlet_id": "hankyung",
+        "title": "[속보] 국정원 \"김정은, 내일부터 이틀간 중국 현지 정상외교 일정\"",
+        "published_at": "2026-11-30T12:16:25+09:00",
+        "analyzed": false,
+        "reason": "low_substance",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-bf398e634d",
+        "outlet_id": "hankyung",
+        "title": "국정원 \"김정은 내달 3일 귀북…방중서 대미 메시지 조율\"",
+        "published_at": "2026-11-30T12:27:00+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "dailian-0432b0bc2d",
+        "outlet_id": "dailian",
+        "title": "국정원, 국회 정보위에 \"김정은 오늘 중국행\" 보고…내달 3일 복귀",
+        "published_at": "2026-11-30T13:48:04+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "segye-fbb0cf4f6e",
+        "outlet_id": "segye",
+        "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+        "published_at": "2026-11-30T13:57:22+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-a08c1edaf8",
+        "outlet_id": "chosun",
+        "title": "국정원 “김정은 오늘 중국行… 정상외교 후 내달 3일 복귀”",
+        "published_at": "2026-11-30T14:19:16+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "hankyung-960372d0af",
+        "outlet_id": "hankyung",
+        "title": "'트럼프, 보고 있나'…김정은의 첫 국빈 방중 노림수 [차이나 워치]",
+        "published_at": "2026-11-30T15:26:48+09:00",
+        "analyzed": false,
+        "reason": "not_selected",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "chosun-dd85688e2b",
+        "outlet_id": "chosun",
+        "title": "中 “김정은·시진핑, 공동 관심사 논의”… G20 앞두고 대미 협상 전략 조율하나",
+        "published_at": "2026-11-30T16:46:01+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
+      {
+        "article_id": "donga-b0b2ff917e",
+        "outlet_id": "donga",
+        "title": "‘727 1953’ 아우루스 탄 김정은…방중 때도 이 차 이용할까",
+        "published_at": "2026-11-30T16:54:09+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": 1,
+        "lean_group": "conservative"
+      },
       {
         "article_id": "sbs-f280ebafad",
         "outlet_id": "sbs",
@@ -5815,16 +6738,6 @@
         "published_at": "2026-11-29T08:21:50+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-0102672b5e",
-        "outlet_id": "hankookilbo",
-        "title": "12월 초 북중 정상회담 급부상…단둥 호텔 \"회의 있다\" 예약 중단",
-        "published_at": "2026-11-29T08:42:01+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -5879,36 +6792,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "seoul-cc48b82a93",
-        "outlet_id": "seoul",
-        "title": "日언론 “김정은, 12월 초 방중해 시진핑과 회담 검토”",
-        "published_at": "2026-11-29T10:22:44+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "dailian-8c1875bda8",
-        "outlet_id": "dailian",
-        "title": "김정은·시진핑 내달 초 만날까…북중 접경지역서 이상 동향 포착",
-        "published_at": "2026-11-29T11:09:31+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-a736c4212a",
-        "outlet_id": "donga",
-        "title": "“단둥 철로에 가림막 등장…김정은·시진핑, 12월 초 회담 가능성”",
-        "published_at": "2026-11-29T11:31:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-53c1a0210e",
         "outlet_id": "newsis",
         "title": "\"김정은·시진핑, 12월 회담 가능성\"…압록강변 호텔 예약 중단",
@@ -5939,30 +6822,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "joongang-69ca0b6949",
-        "outlet_id": "joongang",
-        "title": "김정은 방중 임박?…단둥 철로 가림막 설치·호텔 예약 중단",
-        "published_at": "2026-11-29T12:22:46+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sbs-a9d6672d04",
         "outlet_id": "sbs",
         "title": "가림막 설치, 호텔 예약 막았다…\"북중정상회담 가능성\"",
         "published_at": "2026-11-29T12:34:35+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-a8b2c5443d",
-        "outlet_id": "joongang",
-        "title": "단둥 압록강변 호텔 예약 중단…김정은 15개월만에 베이징 찾나",
-        "published_at": "2026-11-29T12:42:29+09:00",
         "analyzed": false,
         "reason": "pre_event",
         "lean_value": null,
@@ -5975,16 +6838,6 @@
         "published_at": "2026-11-29T12:54:44+09:00",
         "analyzed": false,
         "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-03a6e0247b",
-        "outlet_id": "donga",
-        "title": "김정은 방중 임박했나…단둥 호텔 “12월 4일까지 예약 안 받아”",
-        "published_at": "2026-11-29T13:24:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6019,16 +6872,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "seoul-8cae29acc3",
-        "outlet_id": "seoul",
-        "title": "김정은 방중 임박 징후…철로 가림막에 호텔 예약 중단",
-        "published_at": "2026-11-29T14:18:28+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-72911d4c93",
         "outlet_id": "yna",
         "title": "전문가들 \"김정은 방중 이유 충분\"…북미 징검다리 역할엔 견해차",
@@ -6049,30 +6892,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankookilbo-8e04ef5f7f",
-        "outlet_id": "hankookilbo",
-        "title": "김정은, G20 앞 중국 가나... 압록강변 주변 호텔 예약 중단",
-        "published_at": "2026-11-29T15:48:07+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-dd6c1e5120",
         "outlet_id": "ytn",
         "title": "김정은 '방중 열차' 곧 출발하나...단둥 곳곳서 신호 포착",
         "published_at": "2026-11-29T15:49:00+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-d316def87a",
-        "outlet_id": "joongang",
-        "title": "방탄 기능에 박격포까지…‘방중 징후’ 김정은, 전용열차 또 탈까",
-        "published_at": "2026-11-29T15:59:23+09:00",
         "analyzed": false,
         "reason": "pre_event",
         "lean_value": null,
@@ -6095,16 +6918,6 @@
         "published_at": "2026-11-29T16:25:51+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-5fd9926f50",
-        "outlet_id": "segye",
-        "title": "전문가들 \"김정은 방중 이유 충분\"…북미 징검다리 역할엔 견해차",
-        "published_at": "2026-11-29T16:32:03+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6169,62 +6982,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "joongang-ac7657d849",
-        "outlet_id": "joongang",
-        "title": "김정은 방중 임박 징후…연내 두 번째 시진핑 만나나",
-        "published_at": "2026-11-29T17:23:06+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-57e8e95e60",
         "outlet_id": "yna",
         "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
         "published_at": "2026-11-29T17:43:48+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-cb02b54132",
-        "outlet_id": "hankyung",
-        "title": "[사설] 핵전력 공개 직후 방중 채비하는 김정은…더 절박한 한·미 공조",
-        "published_at": "2026-11-29T17:44:52+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-6e82331ec9",
-        "outlet_id": "seoul",
-        "title": "李대통령 “김정은 방중 가능성 있지만 확정 아냐…난 동맹파이면서 자주파”",
-        "published_at": "2026-11-29T18:13:11+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-44d4af67bf",
-        "outlet_id": "segye",
-        "title": "김정은 이번주 방중설… 단둥 호텔 예약 ‘스톱’",
-        "published_at": "2026-11-29T18:13:59+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-3682261d36",
-        "outlet_id": "hankyung",
-        "title": "단둥 철로 가림막 설치…김정은 방중 임박했나",
-        "published_at": "2026-11-29T18:17:44+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6259,30 +7022,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "munhwa-a20a1ffd42",
-        "outlet_id": "munhwa",
-        "title": "“단둥 철로 주변 가림막…12월 초 북중정상회담 가능성”",
-        "published_at": "2026-11-29T18:36:39+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "news1-7320106c19",
         "outlet_id": "news1",
         "title": "李대통령 \"북중회담 하면 좋지만, 전망 어려워…담담히 대비\"(종합)",
         "published_at": "2026-11-29T18:40:20+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-67bb5be2fc",
-        "outlet_id": "seoul",
-        "title": "북중, 주요 국면마다 전략적 소통… 내년 상반기 북미 회담 가능성도",
-        "published_at": "2026-11-29T18:40:26+09:00",
         "analyzed": false,
         "reason": "pre_event",
         "lean_value": null,
@@ -6399,40 +7142,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "seoul-b9e58d7a1e",
-        "outlet_id": "seoul",
-        "title": "[사설] 김정은 訪中 초읽기… 정세 급물살에 전방위 대비해야",
-        "published_at": "2026-11-29T20:07:02+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "news1-2ae9d2cd86",
         "outlet_id": "news1",
         "title": "김정은 방중 동향 속속…압록강철교 보이는 호텔 예약 중단(종합3보)",
         "published_at": "2026-11-29T20:10:04+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-2f274e3479",
-        "outlet_id": "hankyung",
-        "title": "김정은·시진핑, 다음달 만나나…中 단둥 호텔 예약 막혀",
-        "published_at": "2026-11-29T20:13:37+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-1f401ecc65",
-        "outlet_id": "seoul",
-        "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박",
-        "published_at": "2026-11-29T20:38:11+09:00",
         "analyzed": false,
         "reason": "pre_event",
         "lean_value": null,
@@ -6459,50 +7172,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "chosun-3744d35dfe",
-        "outlet_id": "chosun",
-        "title": "李, 北 김정은 방중 가능성에 “왜 노심초사하나”",
-        "published_at": "2026-11-29T21:09:41+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-570b7ab9d1",
         "outlet_id": "ytn",
         "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐...전월세 대책 준비 중\"",
         "published_at": "2026-11-29T21:11:00+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-c6bff9a5f6",
-        "outlet_id": "khan",
-        "title": "김정은, 내달 초 방중설…이 대통령 “가능한 경우에 다 대비”",
-        "published_at": "2026-11-29T21:26:01+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-8e2d2eda16",
-        "outlet_id": "hani",
-        "title": "철길에 가림막·호텔 숙박 제한…단둥 곳곳 ‘김정은 방중’ 신호",
-        "published_at": "2026-11-29T21:40:27+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "kmib-cb5ea51170",
-        "outlet_id": "kmib",
-        "title": "압록강철교에 가림막⋯ 김정은 ‘방중 열차’ 출발 신호",
-        "published_at": "2026-11-29T21:40:27+09:00",
         "analyzed": false,
         "reason": "pre_event",
         "lean_value": null,
@@ -6539,92 +7212,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankookilbo-3a4f1a84f8",
-        "outlet_id": "hankookilbo",
-        "title": "[사설] 북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록",
-        "published_at": "2026-11-30T00:10:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sedaily-e12a04eabb",
         "outlet_id": "sedaily",
         "title": "[사설] 김정은 내달 초 방중 신호…한미 동맹·북핵 불용 빈틈 없어야",
         "published_at": "2026-11-30T00:10:05+09:00",
         "analyzed": false,
         "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-873887b89f",
-        "outlet_id": "joongang",
-        "title": "김정은, 주중 방중 징후…내달 4일까지 단둥 호텔 예약중단",
-        "published_at": "2026-11-30T00:19:02+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-6af4099ce6",
-        "outlet_id": "joongang",
-        "title": "[사설] 김정은 핵보유국 지위 노리는데 ‘북핵은 방어용’이라니",
-        "published_at": "2026-11-30T00:28:00+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-b397744cda",
-        "outlet_id": "chosun",
-        "title": "단둥 호텔 예약 중단, 철로엔 한때 가림막… 김정은 방중 임박 징후",
-        "published_at": "2026-11-30T00:45:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-04607500d1",
-        "outlet_id": "seoul",
-        "title": "북중, 주요 국면마다 전략적 소통… 내년 상반기 북미 회담 가능성도",
-        "published_at": "2026-11-30T00:48:00+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-6f654d8760",
-        "outlet_id": "seoul",
-        "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박",
-        "published_at": "2026-11-30T00:49:15+09:00",
-        "analyzed": false,
-        "reason": "pre_event",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-81f1b1a959",
-        "outlet_id": "donga",
-        "title": "단둥 호텔 “4일까지 예약 불가”… 김정은 열차 방중에 무게",
-        "published_at": "2026-11-30T04:30:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-8d5cdc5383",
-        "outlet_id": "donga",
-        "title": "김정은-시진핑 초밀착… 올해 두번째 회담 임박",
-        "published_at": "2026-11-30T04:30:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6699,26 +7292,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankyung-771359ca89",
-        "outlet_id": "hankyung",
-        "title": "[속보] \"김정은, 중국 국빈 방문 예정\" [신화통신]",
-        "published_at": "2026-11-30T10:04:26+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-8b2747c6b1",
-        "outlet_id": "joongang",
-        "title": "中 “김정은, 시진핑 초청으로 중국 국빈 방문 예정”",
-        "published_at": "2026-11-30T10:05:31+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-d9242558a0",
         "outlet_id": "ytn",
         "title": "[속보] \"김정은, 중국 국빈 방문 예정\" [신화통신]",
@@ -6733,56 +7306,6 @@
         "outlet_id": "yna",
         "title": "中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
         "published_at": "2026-11-30T10:06:06+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "mk-a464eaf4cb",
-        "outlet_id": "mk",
-        "title": "[속보] “김정은, 중국 국빈 방문 예정”",
-        "published_at": "2026-11-30T10:07:10+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-335125d644",
-        "outlet_id": "seoul",
-        "title": "북중 “김정은, 중국 국빈 방문 예정”…일정은 미공개",
-        "published_at": "2026-11-30T10:07:14+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "kmib-68b54b72d6",
-        "outlet_id": "kmib",
-        "title": "김정은, 中 국빈 방문 예정…국정원 “오늘 중국 향할 듯”",
-        "published_at": "2026-11-30T10:07:26+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-608e2cf0d0",
-        "outlet_id": "hankookilbo",
-        "title": "\"김정은, 중국 국빈 방문 예정… 시진핑 초청\" 中 신화통신 보도",
-        "published_at": "2026-11-30T10:07:30+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-fb1e9f7543",
-        "outlet_id": "chosun",
-        "title": "김정은 1일 방중할 듯… 첫 국빈 방문",
-        "published_at": "2026-11-30T10:07:44+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
         "lean_value": null,
@@ -6819,32 +7342,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "donga-f5715d9c09",
-        "outlet_id": "donga",
-        "title": "“김정은 국빈 방중” 中·北 동시 발표…북미대화 조율 주목",
-        "published_at": "2026-11-30T10:10:00+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-79e997882f",
         "outlet_id": "yna",
         "title": "[속보] 北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"",
         "published_at": "2026-11-30T10:11:26+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-e1bf35279d",
-        "outlet_id": "hankyung",
-        "title": "[속보] 北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"",
-        "published_at": "2026-11-30T10:12:38+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6859,16 +7362,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "dailian-712495c07f",
-        "outlet_id": "dailian",
-        "title": "[속보] 中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
-        "published_at": "2026-11-30T10:14:30+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-8a030ca5a8",
         "outlet_id": "ytn",
         "title": "김정은 방중설...이번에도 '달리는 요새' 태양호 타나? [앵커리포트]",
@@ -6879,82 +7372,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "segye-0be07409c1",
-        "outlet_id": "segye",
-        "title": "[속보] “김정은, 중국 국빈 방문 예정”",
-        "published_at": "2026-11-30T10:16:00+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ichannela-022c82bec1",
         "outlet_id": "ichannela",
         "title": "“김정은 곧 중국 방문” 北 조중통 발표…中 신화통신도 “국빈 방문 예정” 공식화",
         "published_at": "2026-11-30T10:16:39+09:00",
         "analyzed": false,
         "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-6520a53221",
-        "outlet_id": "donga",
-        "title": "김정은→시진핑→트럼프…북미 대화 ‘메시지 외교’ 가동되나",
-        "published_at": "2026-11-30T10:17:56+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-df522f6bcd",
-        "outlet_id": "hani",
-        "title": "김정은, 시진핑 초청으로 첫 ‘국빈 방중’",
-        "published_at": "2026-11-30T10:18:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-99599b114e",
-        "outlet_id": "segye",
-        "title": "[속보] 中 “김정은, 시진핑 초청으로 중국 국빈 방문 예정”",
-        "published_at": "2026-11-30T10:18:01+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-164c7cf2cd",
-        "outlet_id": "donga",
-        "title": "“아쉬울 것 없다” 높아진 김정은 몸값…트럼프 ‘패싱’ 후 시진핑과 ‘판 키우기’",
-        "published_at": "2026-11-30T10:18:26+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-7d72c528fa",
-        "outlet_id": "hankookilbo",
-        "title": "북한, \"김정은, 시진핑 초청으로 곧 중국 방문\"",
-        "published_at": "2026-11-30T10:19:17+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-f255743e2b",
-        "outlet_id": "chosun",
-        "title": "김정은, 시진핑 초청으로 곧 방중…北 조선중앙통신 공식 발표",
-        "published_at": "2026-11-30T10:21:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -6989,42 +7412,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hani-8c8014259d",
-        "outlet_id": "hani",
-        "title": "북·중 “김정은 곧 중국 국빈방문” 공식 발표",
-        "published_at": "2026-11-30T10:25:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-1f529752a2",
         "outlet_id": "yna",
         "title": "北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"",
         "published_at": "2026-11-30T10:26:33+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-14563cfac5",
-        "outlet_id": "seoul",
-        "title": "北 “김정은, 시진핑 초청으로 곧 방중”…북중 정상회담 예정",
-        "published_at": "2026-11-30T10:28:18+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-1ca9f1e1f0",
-        "outlet_id": "segye",
-        "title": "中 “김정은, 시진핑 초청으로 국빈 방중”...오늘 오후 평양 출발",
-        "published_at": "2026-11-30T10:32:40+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7043,16 +7436,6 @@
         "outlet_id": "yna",
         "title": "[속보] 통일부, 김정은 방중에 \"北·유관국 대화 일관지지\"",
         "published_at": "2026-11-30T10:36:38+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-46ee056d2b",
-        "outlet_id": "donga",
-        "title": "北 “김정은 총비서, 시진핑 초청으로 곧 중국 방문”",
-        "published_at": "2026-11-30T10:36:46+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
         "lean_value": null,
@@ -7079,52 +7462,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankyung-d5675f3c15",
-        "outlet_id": "hankyung",
-        "title": "[속보] 통일부, 김정은 방중에 \"北·유관국 대화 일관지지\"",
-        "published_at": "2026-11-30T10:41:35+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "dailian-d2c7f584b9",
-        "outlet_id": "dailian",
-        "title": "[속보] 靑, 김정은 방중 예고에 \"中정부와 긴밀 소통하며 예의 주시중\"",
-        "published_at": "2026-11-30T10:42:16+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-2af4e3badb",
-        "outlet_id": "hankookilbo",
-        "title": "청와대, 김정은 방중에 \"中정부와 긴밀히 소통 중...변화 예의주시\"",
-        "published_at": "2026-11-30T10:44:56+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "yna-226b65ecf6",
         "outlet_id": "yna",
         "title": "靑, 김정은 방중계획 발표에 \"변화 예의주시…中과 긴밀 소통\"",
         "published_at": "2026-11-30T10:45:24+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "dailian-30daf59272",
-        "outlet_id": "dailian",
-        "title": "김정은, 시진핑 초청으로 곧 중국 국빈 방문",
-        "published_at": "2026-11-30T10:47:00+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7149,52 +7492,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "seoul-e197348744",
-        "outlet_id": "seoul",
-        "title": "靑 “김정은 방중…현지 변화에 대해 예의 주시하고 있어”",
-        "published_at": "2026-11-30T10:50:03+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "kmib-293433c999",
-        "outlet_id": "kmib",
-        "title": "靑, 김정은 중국행 공개되자 “변화 예의주시…中과 긴밀 소통”",
-        "published_at": "2026-11-30T10:52:28+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-334e32ebd4",
         "outlet_id": "newsis",
         "title": "靑, 김정은 방중에 \"中정부와 긴밀히 소통중…변화 예의주시\"",
         "published_at": "2026-11-30T10:53:20+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-a79a9acd3c",
-        "outlet_id": "hankookilbo",
-        "title": "김정은, 집권 후 첫 중국 국빈방문… 시진핑과 북핵 문제 조율?",
-        "published_at": "2026-11-30T10:54:44+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-b578ff50df",
-        "outlet_id": "hani",
-        "title": "북한 “12월 말 최고인민회의 소집”…김정은 곧 방중",
-        "published_at": "2026-11-30T10:55:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7259,16 +7562,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "donga-eedcf739af",
-        "outlet_id": "donga",
-        "title": "靑, 김정은 방중 예고에 “中 정부와 긴밀히 소통…현지 변화 예의주시”",
-        "published_at": "2026-11-30T11:06:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-e04579573d",
         "outlet_id": "newsis",
         "title": "中, \"시진핑 초청 김정은 방중\" 발표…첫 국빈방문(종합)",
@@ -7313,16 +7606,6 @@
         "outlet_id": "ytn",
         "title": "G20 앞두고 시진핑 찾는 김정은... '핵보유국 인정' 메시지? [Y녹취록]",
         "published_at": "2026-11-30T11:17:00+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "ohmynews-18827792ce",
-        "outlet_id": "ohmynews",
-        "title": "통일부, 김정은 방중에 \"한반도 평화·안정 기여하길 기대\"",
-        "published_at": "2026-11-30T11:17:29+09:00",
         "analyzed": false,
         "reason": "not_selected",
         "lean_value": null,
@@ -7389,42 +7672,12 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "dailian-b663fbc695",
-        "outlet_id": "dailian",
-        "title": "靑 \"김정은 방중, 현지 변화 예의주시…중국과 긴밀 소통\"",
-        "published_at": "2026-11-30T11:32:50+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-df69ad7ad7",
         "outlet_id": "ytn",
         "title": "북, 김정은 방중 공식화...\"시진핑 초청\"",
         "published_at": "2026-11-30T11:36:00+09:00",
         "analyzed": false,
         "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-29b3c8f7eb",
-        "outlet_id": "hani",
-        "title": "Kim Jong-un to visit China ‘soon,’ says North Korean state media",
-        "published_at": "2026-11-30T11:37:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-8dacb25844",
-        "outlet_id": "donga",
-        "title": "김정은, 7번째 방중서 첫 국빈 초청…전용열차로 이동 유력",
-        "published_at": "2026-11-30T11:39:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7479,36 +7732,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "joongang-f950d5b117",
-        "outlet_id": "joongang",
-        "title": "\"김정은 곧 방중\" 中 공식발표…반년만의 상호 국빈 방문 성사",
-        "published_at": "2026-11-30T11:50:35+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-879b740cf4",
-        "outlet_id": "chosun",
-        "title": "김정은, 방중 앞두고 김주애와 공군 비행기지·무기학원 방문",
-        "published_at": "2026-11-30T11:51:46+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-f337740235",
-        "outlet_id": "hankookilbo",
-        "title": "李정부 첫 공관장회의에 주중대사 불참... 김정은 방중에 잔류한 듯",
-        "published_at": "2026-11-30T12:00:43+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "jtbc-b2aca3afaf",
         "outlet_id": "jtbc",
         "title": "시진핑 초청으로 김정은 중국행...청와대 \"중국과 긴밀히 소통하고 있다\"",
@@ -7529,40 +7752,10 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "munhwa-5c83a49a22",
-        "outlet_id": "munhwa",
-        "title": "압록강철교 가림막 하루뒤 철거… 김정은, 항공편 등 이용 가능성",
-        "published_at": "2026-11-30T12:08:02+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "munhwa-e26810351c",
-        "outlet_id": "munhwa",
-        "title": "김정은, 미사일·드론 과시 뒤 방중… “중국 통해 ‘핵보유국 인정’ 미국 압박”",
-        "published_at": "2026-11-30T12:08:05+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sbs-83ecbb2b40",
         "outlet_id": "sbs",
         "title": "김정은, G20 앞두고 중국 국빈 방문…대미 전략 조율하나",
         "published_at": "2026-11-30T12:08:08+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "munhwa-dfc6c9eac5",
-        "outlet_id": "munhwa",
-        "title": "김정은 국빈 訪中… 시진핑과 ‘베이징 회담’",
-        "published_at": "2026-11-30T12:10:08+09:00",
         "analyzed": false,
         "reason": "not_selected",
         "lean_value": null,
@@ -7585,36 +7778,6 @@
         "published_at": "2026-11-30T12:13:55+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-37e7726a2d",
-        "outlet_id": "hankyung",
-        "title": "[속보] 국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
-        "published_at": "2026-11-30T12:14:04+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "joongang-f90aef3381",
-        "outlet_id": "joongang",
-        "title": "국정원 “김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유”",
-        "published_at": "2026-11-30T12:14:56+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-1457b99f16",
-        "outlet_id": "hankyung",
-        "title": "[속보] 국정원 \"김정은, 내일부터 이틀간 중국 현지 정상외교 일정\"",
-        "published_at": "2026-11-30T12:16:25+09:00",
-        "analyzed": false,
-        "reason": "low_substance",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7655,16 +7818,6 @@
         "published_at": "2026-11-30T12:23:24+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankyung-bf398e634d",
-        "outlet_id": "hankyung",
-        "title": "국정원 \"김정은 내달 3일 귀북…방중서 대미 메시지 조율\"",
-        "published_at": "2026-11-30T12:27:00+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7719,26 +7872,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankookilbo-48213edb9c",
-        "outlet_id": "hankookilbo",
-        "title": "국정원 \"김정은 오늘 열차로 방중… 12월 3일 귀환 예상\"",
-        "published_at": "2026-11-30T13:15:27+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "ohmynews-b1ebb0bc72",
-        "outlet_id": "ohmynews",
-        "title": "국정원 \"김정은 오늘 중국행... 단둥 경유해 정상외교후 내달3일 복귀\"",
-        "published_at": "2026-11-30T13:18:46+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-8dab5fcd02",
         "outlet_id": "ytn",
         "title": "국정원 \"김정은 오늘 중국행...정상외교 뒤 다음 달 3일 복귀\"",
@@ -7753,16 +7886,6 @@
         "outlet_id": "sbs",
         "title": "김정은, 베이징서 시진핑 만날 듯…상하이·칭다오 방문도 가능",
         "published_at": "2026-11-30T13:31:55+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "mk-5ffd9bf7bb",
-        "outlet_id": "mk",
-        "title": "국정원 “김정은 오늘 중국행…일정 소화 후 내달 3일 복귀”",
-        "published_at": "2026-11-30T13:33:27+09:00",
         "analyzed": false,
         "reason": "not_selected",
         "lean_value": null,
@@ -7809,26 +7932,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "dailian-0432b0bc2d",
-        "outlet_id": "dailian",
-        "title": "국정원, 국회 정보위에 \"김정은 오늘 중국행\" 보고…내달 3일 복귀",
-        "published_at": "2026-11-30T13:48:04+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "segye-fbb0cf4f6e",
-        "outlet_id": "segye",
-        "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
-        "published_at": "2026-11-30T13:57:22+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "newsis-b5f3545285",
         "outlet_id": "newsis",
         "title": "국정원 \"김정은, 오후 평양 출발·내일 새벽 단둥 통과…다음달 3일 복귀\"(종합)",
@@ -7855,36 +7958,6 @@
         "published_at": "2026-11-30T14:08:11+09:00",
         "analyzed": false,
         "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hani-6505f3010a",
-        "outlet_id": "hani",
-        "title": "국정원 “김정은 오늘 기차로 중국행…단둥 경유 현지 도착, 3일 복귀”",
-        "published_at": "2026-11-30T14:12:00+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "chosun-a08c1edaf8",
-        "outlet_id": "chosun",
-        "title": "국정원 “김정은 오늘 중국行… 정상외교 후 내달 3일 복귀”",
-        "published_at": "2026-11-30T14:19:16+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "seoul-4d0411867e",
-        "outlet_id": "seoul",
-        "title": "“국빈 김정은” 이런 예우 처음…시진핑, ‘핵보유국’ 주장에 화답할까? 관전포인트 셋 [권윤희의 월드뷰]",
-        "published_at": "2026-11-30T14:30:37+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -7979,16 +8052,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "hankyung-960372d0af",
-        "outlet_id": "hankyung",
-        "title": "'트럼프, 보고 있나'…김정은의 첫 국빈 방중 노림수 [차이나 워치]",
-        "published_at": "2026-11-30T15:26:48+09:00",
-        "analyzed": false,
-        "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "ytn-40439f0c4e",
         "outlet_id": "ytn",
         "title": "김정은 전격 방중…G20 앞둔 북중 정상회담 배경은? [뉴스모아]",
@@ -8045,16 +8108,6 @@
         "published_at": "2026-11-30T15:50:48+09:00",
         "analyzed": false,
         "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-89fec04c08",
-        "outlet_id": "khan",
-        "title": "중 외교부, 김정은 방문 기간 “환영행사와 정상회담, 만찬 있을 것”…구체적 날짜는 대답 안 해",
-        "published_at": "2026-11-30T16:14:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },
@@ -8119,16 +8172,6 @@
         "lean_group": "unknown"
       },
       {
-        "article_id": "chosun-dd85688e2b",
-        "outlet_id": "chosun",
-        "title": "中 “김정은·시진핑, 공동 관심사 논의”… G20 앞두고 대미 협상 전략 조율하나",
-        "published_at": "2026-11-30T16:46:01+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
         "article_id": "sbs-70b364e848",
         "outlet_id": "sbs",
         "title": "\"'국빈 방문' 김정은, 시진핑과 양자관계·공동 관심사 논의할 것\"",
@@ -8145,46 +8188,6 @@
         "published_at": "2026-11-30T16:47:00+09:00",
         "analyzed": false,
         "reason": "not_selected",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "hankookilbo-83d68521f7",
-        "outlet_id": "hankookilbo",
-        "title": "시진핑은 왜 김정은 '위상' 높였나... 북한의 '중국 국빈 방문' 김일성 이후 44년 만",
-        "published_at": "2026-11-30T16:47:15+09:00",
-        "analyzed": false,
-        "reason": "text_access_blocked",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-694adc41ad",
-        "outlet_id": "khan",
-        "title": "김정은, 방중 일정에도 눈길···상하이·칭다오 처음 찾을까",
-        "published_at": "2026-11-30T16:50:00+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "khan-5575aeb334",
-        "outlet_id": "khan",
-        "title": "‘김일성 이후 44년만’ 김정은, 중국 국빈방문…1일 오후 베이징 도착할 듯",
-        "published_at": "2026-11-30T16:51:00+09:00",
-        "analyzed": true,
-        "verdict": "consistent",
-        "lean_value": null,
-        "lean_group": "unknown"
-      },
-      {
-        "article_id": "donga-b0b2ff917e",
-        "outlet_id": "donga",
-        "title": "‘727 1953’ 아우루스 탄 김정은…방중 때도 이 차 이용할까",
-        "published_at": "2026-11-30T16:54:09+09:00",
-        "analyzed": false,
-        "reason": "same_outlet_covered",
         "lean_value": null,
         "lean_group": "unknown"
       },

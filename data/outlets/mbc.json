@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "mbc",
+  "name": "MBC",
+  "media_type": "broadcast_public",
+  "country": "KR",
+  "homepage": "https://imnews.imbc.com/",
+  "ownership": {
+    "summary": "공익법인 방송문화진흥회가 70%, 정수장학회가 30%를 가진 주식회사다(한국어판 위키백과, 2025년 말 기준).",
+    "major_shareholders": [
+      {
+        "name": "방송문화진흥회",
+        "share": "70%",
+        "as_of": "2025"
+      },
+      {
+        "name": "정수장학회",
+        "share": "30%",
+        "as_of": "2025"
+      }
+    ],
+    "evidence": [
+      "R1",
+      "R2"
+    ]
+  },
+  "reputation": {
+    "method_note": "공개 2차 자료(위키백과 한국어·영어판)와 국경없는기자회(RSF) 국가 보고서의 분류를 정리했다. 학술·기관의 정량 측정 자료를 찾지 못해 값은 모두 ±1 이하로 두었다(DECISIONS D-016). 자료가 축별 성향을 서술하지 않은 축은 비워 뒀다. 위키백과만 근거인 값은 확신도 low다. 관측 성향(observed)은 이 앱의 분석에서 따로 계산하며 평판을 덮어쓰지 않는다.",
+    "axes": {
+      "politics": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "한국어판 위키백과는 집권 세력이 바뀔 때마다 서로 다른 방향에서 편향 비판을 받아 왔다고 서술한다(2008~2017년에는 정권 편향, 2017년 이후에는 친민주당 편향 비판). 고정된 평판 성향을 매기지 않는다.",
+        "evidence": []
+      },
+      "economy": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "north_korea": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      },
+      "labor": {
+        "value": null,
+        "confidence": "low",
+        "rationale": "축별 성향을 서술한 공개 자료를 찾지 못해 비워 둔다(추측으로 채우지 않는다).",
+        "evidence": []
+      }
+    },
+    "government_relation": [
+      {
+        "period": "2025-06~",
+        "government": "이재명 정부",
+        "assessment": {
+          "value": null,
+          "confidence": "low",
+          "rationale": "현 정부 시기의 논조를 평가한 공개 자료를 찾지 못했다(추측으로 채우지 않는다). 관측 성향은 이 앱의 분석으로 따로 계산한다.",
+          "evidence": []
+        }
+      }
+    ],
+    "history": [
+      {
+        "period": "2022-05~2025-04",
+        "change": "윤석열 정부 시기 방송통신심의위원회 등의 법정 제재가 MBC에 집중됐고, 이후 제재 취소 소송에서 규제 기관이 잇따라 패소했다(한국어판 위키백과).",
+        "evidence": [
+          "R2"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Munhwa Broadcasting Corporation — 위키백과(영어판)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Munhwa_Broadcasting_Corporation",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R1"
+    },
+    {
+      "title": "문화방송 — 위키백과(한국어판)",
+      "publisher": "Wikipedia",
+      "url": "https://ko.wikipedia.org/wiki/문화방송",
+      "kind": "encyclopedia",
+      "accessed_at": "2026-12-04",
+      "id": "R2"
+    }
+  ],
+  "updated_at": "2026-12-04T23:11:22+09:00",
+  "name_en": "Munhwa Broadcasting Corporation",
+  "founded": "1961-02-21",
+  "observed": {
+    "computed_at": "2026-12-04T23:11:55+09:00",
+    "n_articles": 0,
+    "n_events": 0,
+    "sample_min": 30,
+    "axes": {
+      "politics": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "economy": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "north_korea": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "labor": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      },
+      "government": {
+        "mean": null,
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    "metrics": {},
+    "deviations": [],
+    "recent_articles": []
+  }
+}
