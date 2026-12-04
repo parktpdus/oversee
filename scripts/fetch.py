@@ -25,6 +25,7 @@ import json
 import re
 import sys
 import time
+from datetime import timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -71,17 +72,34 @@ _PUB_PATTERNS = [
 ]
 
 
+_ARC_FIRST_PUBLISH = re.compile(r'"first_publish_date"\s*:\s*"([^"]+)"')
+
+
 def page_published_time(html: str) -> str | None:
-    """기사 페이지가 밝힌 발행 시각(ISO, KST). 피드 시각보다 우선한다. 타임존이 없으면 KST로 본다."""
+    """기사 페이지가 밝힌 발행 시각(ISO, KST). 피드 시각보다 우선한다. 타임존이 없으면 KST로 본다.
+
+    Arc CMS(조선일보 등)는 article:published_time·datePublished에 '작성 시작 시각(created_date)'을 넣는다.
+    선고 전에 미리 써 둔 기사는 이 값이 실제 공개보다 몇 시간 이르다. 그래서 first_publish_date가 있고
+    그 값이 작성 시각 이후 48시간 안이면 그것을 쓴다(페이지의 다른 기사 값을 잘못 집지 않도록 범위를 둔다)."""
     from collect import parse_any_date
 
+    def parse(raw: str):
+        return parse_any_date(re.sub(r"\.\d+", "", raw.strip()))
+
+    created = None
     for rx in _PUB_PATTERNS:
         m = rx.search(html)
         if m:
-            raw = re.sub(r"\.\d+", "", m.group(1).strip())
-            dt = parse_any_date(raw)
-            if dt:
-                return iso(dt)
+            created = parse(m.group(1))
+            if created:
+                break
+    m = _ARC_FIRST_PUBLISH.search(html)
+    if m:
+        first = parse(m.group(1))
+        if first and (created is None or created <= first <= created + timedelta(hours=48)):
+            return iso(first)
+    if created:
+        return iso(created)
     return None
 
 
@@ -208,7 +226,12 @@ def outlet_name_patterns() -> re.Pattern:
             if n and len(n) >= 2:
                 names.add(re.escape(n))
     names |= {re.escape(x) for x in ("연합뉴스TV", "조선닷컴", "한경닷컴", "매경닷컴", "뉴시스", "뉴스1", "CBS", "노컷", "오마이", "디지털타임스", "헤럴드경제", "머니투데이", "이데일리", "아시아경제", "TV조선", "채널A", "MBC", "KBS", "YTN", "SBS", "JTBC", "MBN")}
-    return re.compile("|".join(sorted(names, key=len, reverse=True)))
+    # 로마자만으로 된 이름(AP, BBC, NYT …)은 단어 경계를 둔다. 'APEC' 속 'AP'를 가리지 않게.
+    alts = []
+    for n in sorted(names, key=len, reverse=True):
+        plain = n.replace("\\", "")
+        alts.append(rf"(?<![A-Za-z]){n}(?![A-Za-z])" if re.fullmatch(r"[A-Za-z .&'-]+", plain) else n)
+    return re.compile("|".join(alts))
 
 
 def mask_text(text: str) -> str:
@@ -221,7 +244,10 @@ def mask_text(text: str) -> str:
     t = re.sub(r"\(?0\d{1,2}\)?[-.\s]?\d{3,4}[-.\s]\d{4}", "[전화번호]", t)
     t = re.sub(r"[가-힣]{2,4}\s?/\s?(?=\[기자\]|기자)", "", t)
     t = pat.sub("[언론사]", t)
-    t = re.sub(r"\[언론사\]\s?[가-힣]{2,4}(?=입니다|\s*$|\s?기자)", "[언론사] [기자]", t, flags=re.M)
+    # '홍길동/뉴스1 기자'처럼 이름 뒤에 언론사명이 오는 바이라인: 언론사명을 가린 뒤 남은 이름을 지운다
+    t = re.sub(r"[가-힣]{2,4}\s?/\s?(?=\[언론사\]|\[기자\])", "[기자]/", t)
+    t = re.sub(r"\[기자\]/\[기자\]", "[기자]", t)
+    t = re.sub(r"\[언론사\]\s?(?!뉴스|통신|방송|신문|보도|기자)[가-힣]{2,4}(?=입니다|\s*$|\s?기자)", "[언론사] [기자]", t, flags=re.M)
     return re.sub(r"(?m)([가-힣]{2,4})입니다\.?\s*$", "[기자]입니다.", t) if "[언론사]" in t else t
 
 

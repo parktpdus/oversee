@@ -42,7 +42,7 @@ const conf = Math.round(v.confidence.value * 100);
     <p class="small">{v.media_take.overall}</p>
     <div class="grid-2 small">
       <div><strong>가장 충실한 보도</strong><ul>{v.media_take.most_faithful.map((j) => <li><a href={`#${articleAnchor(j.article_id)}`}>{outletName(art(j.article_id)?.outlet_id || "")}</a> — {j.why} <Refs ev={ev} refs={j.evidence} /></li>)}</ul></div>
-      <div><strong>사실 목록·원문에서 가장 멀어진 보도</strong><ul>{v.media_take.most_distorted.map((j) => <li><a href={`#${articleAnchor(j.article_id)}`}>{outletName(art(j.article_id)?.outlet_id || "")}</a> — {j.why} <Refs ev={ev} refs={j.evidence} /></li>)}</ul></div>
+      <div><strong>사실 목록·원문에서 가장 멀어진 보도</strong>{v.media_take.most_distorted.length === 0 ? <p class="small muted">크게 벗어난 보도를 찾지 못했다.</p> : <ul>{v.media_take.most_distorted.map((j) => <li><a href={`#${articleAnchor(j.article_id)}`}>{outletName(art(j.article_id)?.outlet_id || "")}</a> — {j.why} <Refs ev={ev} refs={j.evidence} /></li>)}</ul>}</div>
     </div>
 
     {v.intent_speculation && v.intent_speculation.length > 0 && (

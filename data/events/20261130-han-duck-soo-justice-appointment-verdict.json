@@ -1,0 +1,4399 @@
+{
+  "schema_version": 1,
+  "id": "20261130-han-duck-soo-justice-appointment-verdict",
+  "status": "published",
+  "title": "한덕수 전 총리, '헌법재판관 미임명' 직무유기 등 1심 징역 3년",
+  "topic": "law_justice",
+  "tags": [
+    "한덕수",
+    "헌법재판관",
+    "직무유기",
+    "내란특검"
+  ],
+  "scope": "domestic",
+  "created_at": "2026-12-04T19:40:00+09:00",
+  "updated_at": "2026-12-04T22:58:07+09:00",
+  "event_period": {
+    "start": "2026-11-30"
+  },
+  "summary": {
+    "ten_sec": "서울중앙지법이 대통령 권한대행 시절 헌법재판관을 임명하지 않은 한덕수 전 총리에게 직무유기 등으로 징역 3년을 선고했다.",
+    "two_min": "재판부는 국회가 선출한 재판관 3명의 임명 보류와 권한대행 복귀 뒤 마은혁 재판관 임명 지연을 직무유기로 판단했다. 여야 합의는 법률상 요건이 아니며, 권한대행의 임명권에 명문 규정·선례가 없었다는 점을 고려해도 충분한 의견 조회·숙고 없이 거부했다고 봤다. 당정대 회동 메모가 적힌 장관 수첩, 탄핵심판 정족수 사정 등을 근거로 탄핵심판 등에 영향을 주려는 목적도 인정했다. 정진석·김주현 전 참모는 징역 2년(법정구속 안 함), 이원모 전 비서관은 무죄다. 정 전 실장은 항소 뜻을 밝혔다(오마이뉴스 보도). 양형 이유의 핵심 명사는 언론사마다 '극복'과 '단죄'로 다르게 인용됐다.",
+    "deep": "선고 결과(징역 3년)와 직무유기·직권남용 일부 유죄, 검증 절차 생략 부분 무죄는 여러 언론사가 같게 전해 확인된다.\n법리의 핵심은 '해석이 갈리던 권한을 행사하지 않은 것'의 형사 책임이다. 재판부는 명문 규정·선례가 없었음을 인정하면서도 충분한 숙고 없이 거부했다는 점과 위헌적 목적을 근거로 유죄로 봤다. 목적 판단에는 박성재 전 장관 수첩의 당정대 회동 메모, 탄핵심판 정족수 사정, 여야가 이미 협의해 후보를 추천한 경위, 복귀 뒤 임명 지연이 함께 쓰였다. 피고 측은 수첩의 증거능력을 다퉜고, 정진석 전 실장은 '공소장에 없는 게 유죄'라며 항소 뜻을 밝혔다. 재판부는 유죄 부분이 공소사실 동일성 범위 안이라고 밝혔다(오마이뉴스 보도).\n언론 보도에서 확인되지 않는 부분도 있다. 양형 이유의 핵심 명사가 '극복'(연합·노컷·오마이)과 '단죄'(중앙·매경, SBS)로 갈린다. 판결 요지 원문이 게시되지 않아 어느 쪽이 원문인지 확인하지 못했다.\n특검 구형(징역 5년 등)은 연합뉴스·오마이뉴스가 전했다. 함께 기소된 최상목 전 부총리의 재판은 기피 재항고가 대법원에 계류돼 멈춰 있다(오마이뉴스 보도)."
+  },
+  "controversy": {
+    "score": 0.7,
+    "reason": "권한대행의 임명권 불행사를 형사 처벌할 수 있는지를 두고 법리 판단과 정치적 해석이 정면으로 갈린다."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "text": "서울중앙지법 형사합의33부(재판장 이진관)는 11월 30일 한덕수 전 국무총리에게 징역 3년을 선고했다.",
+      "kind": "event",
+      "status": "confirmed",
+      "basis": "선고 법정을 취재한 여러 언론사가 서로 다른 문장으로 전했다(문구가 같은 중앙일보·매일경제는 1개로 셈).",
+      "evidence": [
+        "yna-94ee79ccbd@s5",
+        "chosun-21376a712b@s0",
+        "joongang-61c084fe24@s1",
+        "khan-8a7a98b69e@s1",
+        "nocutnews-9961a5de96@s2",
+        "mk-79b3b1dc6b@s2",
+        "ohmynews-a25f47f11f@s4"
+      ],
+      "independent_sources": 6,
+      "materiality": "core"
+    },
+    {
+      "id": "F2",
+      "text": "함께 선고받은 참모 3명 가운데 정진석·김주현 두 사람은 징역 2년(법정구속하지 않음), 이원모 전 비서관은 무죄였다.",
+      "kind": "event",
+      "status": "confirmed",
+      "basis": "여러 언론사가 서로 다른 문장으로 전했다.",
+      "evidence": [
+        "yna-94ee79ccbd@s6",
+        "yna-94ee79ccbd@s8",
+        "chosun-21376a712b@s1",
+        "nocutnews-9961a5de96@s3",
+        "nocutnews-9961a5de96@s4",
+        "joongang-61c084fe24@s2",
+        "ohmynews-a25f47f11f@s5",
+        "ohmynews-a25f47f11f@s7"
+      ],
+      "independent_sources": 5,
+      "materiality": "core"
+    },
+    {
+      "id": "F3",
+      "text": "재판부는 국회가 선출한 재판관 3명의 임명 보류를 직무유기로 유죄 판단했다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 같은 판단을 전했다.",
+      "evidence": [
+        "yna-94ee79ccbd@s13",
+        "chosun-21376a712b@s2",
+        "joongang-61c084fe24@s6",
+        "nocutnews-9961a5de96@s8",
+        "mk-79b3b1dc6b@s4",
+        "ohmynews-a25f47f11f@s14"
+      ],
+      "independent_sources": 5,
+      "materiality": "core"
+    },
+    {
+      "id": "F4",
+      "text": "재판부는 '여야 합의'는 재판관 임명의 법률상 요건이 아니며, 혼란한 정국에서 합의를 요구한 것은 임명하지 않겠다는 뜻을 에둘러 말한 것이라고 봤다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 같은 취지를 전했다.",
+      "evidence": [
+        "chosun-21376a712b#q1",
+        "yna-94ee79ccbd@s19",
+        "nocutnews-9961a5de96@s10",
+        "khan-8a7a98b69e@s9",
+        "joongang-61c084fe24@s9",
+        "ohmynews-a25f47f11f@s32",
+        "ohmynews-a25f47f11f@s33"
+      ],
+      "independent_sources": 5,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F5",
+      "text": "재판부는 권한대행의 임명권을 정한 명문 규정·대법원 선례가 없고 해석이 갈렸다는 점을 인정하면서도, 충분한 의견 조회·숙고 없이 임명을 거부한 것은 범죄가 된다고 판단했다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 같은 판단을 전했다. 숙고 부분의 표현은 보도마다 다르다(연합·노컷 '의견 조회를 하지 않은 채', 경향 '학계 견해를 확인했을 뿐'·'심사숙고했다고 볼 정황이 없다'). 이 사건 법리의 핵심 쟁점이다.",
+      "evidence": [
+        "yna-94ee79ccbd#q2",
+        "nocutnews-9961a5de96@s11",
+        "khan-8a7a98b69e#q1",
+        "joongang-61c084fe24@s10",
+        "joongang-61c084fe24@s12"
+      ],
+      "independent_sources": 4,
+      "materiality": "core"
+    },
+    {
+      "id": "F6",
+      "text": "재판부는 한 전 총리가 윤 전 대통령 탄핵심판과 계엄 관련자 재판에 영향을 미치려는 목적(위헌적 목적)으로 임명하지 않고 후보자를 지명했다고 봤다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 같은 판단을 전했다.",
+      "evidence": [
+        "yna-94ee79ccbd@s15",
+        "chosun-21376a712b@s10",
+        "chosun-21376a712b@s16",
+        "khan-8a7a98b69e@s4",
+        "joongang-61c084fe24@s8",
+        "mk-79b3b1dc6b@s5",
+        "ohmynews-a25f47f11f@s2",
+        "ohmynews-a25f47f11f@s40"
+      ],
+      "independent_sources": 6,
+      "materiality": "core"
+    },
+    {
+      "id": "F7",
+      "text": "재판부는 2024년 12월 4일 당정대 회동 내용이 적힌 박성재 전 법무부 장관 수첩을 목적 판단의 근거로 들었다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "중앙일보·경향신문이 서로 다른 문장으로 전했다. 연합뉴스·오마이뉴스는 회동에 대한 판단만 전하고 수첩은 쓰지 않았다.",
+      "evidence": [
+        "joongang-61c084fe24@s28",
+        "khan-8a7a98b69e@s7"
+      ],
+      "independent_sources": 2,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F8",
+      "text": "대통령 몫 재판관(이완규·함상훈) 지명과 관련한 직권남용은 일부 유죄, 법무부·국정원·경찰 검증 생략 부분은 무죄로 판단됐다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 같은 판단을 전했다.",
+      "evidence": [
+        "yna-94ee79ccbd@s20",
+        "yna-94ee79ccbd@s25",
+        "chosun-21376a712b@s3",
+        "chosun-21376a712b@s19",
+        "nocutnews-9961a5de96@s14",
+        "nocutnews-9961a5de96@s16",
+        "khan-8a7a98b69e@s17",
+        "ohmynews-a25f47f11f@s47",
+        "ohmynews-a25f47f11f@s48"
+      ],
+      "independent_sources": 5,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F9",
+      "text": "내란특검은 8월 결심공판에서 한 전 총리에게 징역 5년, 정·김 전 참모에게 각 징역 4년, 이 전 비서관에게 징역 3년을 구형했다.",
+      "kind": "number",
+      "status": "confirmed",
+      "basis": "연합뉴스·오마이뉴스가 서로 다른 문장으로 같은 수치를 전했다(오마이뉴스는 8월 28일 날짜까지). 관련 기사인 뉴시스·동아일보도 한 전 총리 구형 5년을 전했다.",
+      "evidence": [
+        "yna-94ee79ccbd@s29",
+        "yna-94ee79ccbd@s30",
+        "ohmynews-a25f47f11f@s8"
+      ],
+      "independent_sources": 2,
+      "materiality": "context",
+      "number_trace": {
+        "value": "5년·4년·4년·3년",
+        "traced": false,
+        "note": "특검 구형 원문(구형 의견서·브리핑)은 확인하지 않았다. 언론 보도 수치다."
+      }
+    },
+    {
+      "id": "F10",
+      "text": "재판부는 양형 이유에서 이 범행으로 12·3 내란 사태를 수습하는 일이 늦어졌다는 취지로 말했다. 핵심 명사는 언론사마다 '극복'과 '단죄'로 다르게 옮겼다.",
+      "kind": "statement",
+      "status": "disputed",
+      "basis": "판결 요지 원문을 찾지 못해(P1) 어느 쪽이 원문인지 확인할 수 없다. '극복'은 연합뉴스·노컷뉴스·오마이뉴스(낭독을 구어체로 옮김)가, '단죄'는 중앙일보·매일경제(두 기사 문구가 같아 1개로 셈)와 관련 기사 SBS가 썼다. 앞 문장도 중앙·매경은 '막으려고 했다', 연합·노컷·오마이는 '위험을 가져왔다'로 옮겼지만, 어느 쪽도 재판부의 목적 판단(F6)과 어긋나지 않아 충돌로 보지 않았다.",
+      "evidence": [
+        "yna-94ee79ccbd#q1",
+        "nocutnews-9961a5de96#q1",
+        "ohmynews-a25f47f11f#q1",
+        "joongang-61c084fe24#q1",
+        "mk-79b3b1dc6b#q1",
+        "sbs-48a8f84ff1#h"
+      ],
+      "independent_sources": 4,
+      "materiality": "supporting",
+      "conflicts": [
+        {
+          "description": "연합뉴스·노컷뉴스·오마이뉴스는 '12·3 내란 극복이 늦어졌고'로, 중앙일보·매일경제와 SBS(관련 기사)는 '내란 단죄가 늦어졌고(늦어져)'로 따옴표 안에 옮겼다.",
+          "evidence": [
+            "yna-94ee79ccbd#q1",
+            "nocutnews-9961a5de96#q1",
+            "ohmynews-a25f47f11f#q1",
+            "joongang-61c084fe24#q1",
+            "mk-79b3b1dc6b#q1",
+            "sbs-48a8f84ff1#h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "text": "한 전 총리는 별도의 내란 중요임무종사 사건에서 대법원 판결을 받았고, 대법원은 국무회의 외관 형성 부분을 무죄로 보고 파기환송해 형이 확정되지 않았다.",
+      "kind": "legal",
+      "status": "unverified",
+      "basis": "분석한 기사 중 경향신문만 전했다.",
+      "evidence": [
+        "khan-8a7a98b69e@s20",
+        "khan-8a7a98b69e@s21"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F14",
+      "text": "한 전 총리는 2024년 12월 여야 합의가 없다는 이유로 국회가 선출한 재판관 3명의 임명을 보류했다.",
+      "kind": "event",
+      "status": "confirmed",
+      "basis": "여러 언론사가 서로 다른 문장으로 전했다.",
+      "evidence": [
+        "chosun-21376a712b@s5",
+        "nocutnews-9961a5de96@s9",
+        "joongang-61c084fe24@s7",
+        "khan-8a7a98b69e@s2",
+        "khan-8a7a98b69e@s8",
+        "ohmynews-a25f47f11f@s30"
+      ],
+      "independent_sources": 5,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F15",
+      "text": "최상목 전 경제부총리도 헌법재판관 미임명·위증 등 혐의로 함께 기소됐으나 그의 재판은 멈춰 있다.",
+      "kind": "event",
+      "status": "unverified",
+      "basis": "분석한 기사 중 오마이뉴스만 전했다.",
+      "evidence": [
+        "ohmynews-a25f47f11f@s54",
+        "ohmynews-a25f47f11f@s55"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F16",
+      "text": "재판부는 한 전 총리가 권한대행에 복귀한 뒤에도 마은혁 재판관 임명을 미룬 것 역시 직무유기로 판단했다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "조선일보·노컷뉴스가 서로 다른 문장으로 전했다(오마이뉴스는 지연 경과와 재판부의 목적 판단을 전했다).",
+      "evidence": [
+        "chosun-21376a712b@s2",
+        "chosun-21376a712b@s12",
+        "nocutnews-9961a5de96@s12",
+        "ohmynews-a25f47f11f@s37",
+        "ohmynews-a25f47f11f@s38"
+      ],
+      "independent_sources": 2,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F17",
+      "text": "한 전 총리 측은 박 전 장관 수첩이 이 사건과 관련성이 없어 증거능력이 없다고 주장했으나, 재판부는 받아들이지 않았다.",
+      "kind": "legal",
+      "status": "unverified",
+      "basis": "분석한 기사 중 중앙일보만 전했다.",
+      "evidence": [
+        "joongang-61c084fe24@s26",
+        "joongang-61c084fe24@s27"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F18",
+      "text": "한 전 총리 직무정지 뒤 권한대행을 맡은 최상목 전 경제부총리는 3명 중 조한창·정계선 재판관만 임명했다.",
+      "kind": "event",
+      "status": "unverified",
+      "basis": "분석한 기사 중 조선일보만 전했다.",
+      "evidence": [
+        "chosun-21376a712b@s11"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F19",
+      "text": "최 전 부총리는 2월 이 재판부에 법관 기피 신청을 냈고 서울중앙지법·서울고법이 기각했으며, 대법원은 5월 27일 재항고를 접수한 뒤 6개월 넘게 결론을 내지 않았다.",
+      "kind": "event",
+      "status": "unverified",
+      "basis": "분석한 기사 중 오마이뉴스만 전했다. 대법원 사건 기록은 확인하지 않았다.",
+      "evidence": [
+        "ohmynews-a25f47f11f@s55",
+        "ohmynews-a25f47f11f@s57",
+        "ohmynews-a25f47f11f#q4"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F20",
+      "text": "정진석 전 실장은 선고 직후 '공소장에 없는 게 유죄'라며 항소하겠다고 말했다.",
+      "kind": "statement",
+      "status": "unverified",
+      "basis": "분석한 기사 중 오마이뉴스만 전했다(법정 밖 발언, 첫 보도 시각 미확인).",
+      "evidence": [
+        "ohmynews-a25f47f11f#q2",
+        "ohmynews-a25f47f11f@s45"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F21",
+      "text": "재판부는 직권남용 유죄 부분이 공소사실의 동일성 범위 안에 있어 피고인들의 방어권에 실질적 불이익이 없다고 밝혔다.",
+      "kind": "legal",
+      "status": "unverified",
+      "basis": "분석한 기사 중 오마이뉴스만 전했다.",
+      "evidence": [
+        "ohmynews-a25f47f11f#q3"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F22",
+      "text": "재판부는 3명이 여야 사이 협의를 마친 추천이었고 한 전 총리도 그 사정을 알았다는 점을 판단 근거로 봤다.",
+      "kind": "legal",
+      "status": "unverified",
+      "basis": "분석한 기사 중 조선일보만 전했다.",
+      "evidence": [
+        "chosun-21376a712b@s8"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F23",
+      "text": "재판부는 한 전 총리가 탄핵심판 정족수를 채우지 못할 수 있는 헌재 사정을 이용하려 했다고 봤다.",
+      "kind": "legal",
+      "status": "confirmed",
+      "basis": "여러 언론사가 서로 다른 문장으로 전했다(조선일보는 '공석을 그대로 둬 탄핵심판 등에 영향').",
+      "evidence": [
+        "yna-94ee79ccbd@s16",
+        "joongang-61c084fe24@s8",
+        "mk-79b3b1dc6b@s5",
+        "ohmynews-a25f47f11f@s34",
+        "chosun-21376a712b@s10"
+      ],
+      "independent_sources": 4,
+      "materiality": "supporting"
+    }
+  ],
+  "articles": [
+    {
+      "id": "yna-94ee79ccbd",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261130126851004",
+      "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합)",
+      "published_at": "2026-11-30T16:33:29+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이로 인해 12·3 내란 극복이 늦어졌고 현재도 그 혼란의 소용돌이를 벗어나지 못하고 있다",
+          "sentence_index": 10,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "대통령 권한대행에게 국회가 선출한 헌법재판관 임명권을 인정하는 명문 규정이나 대법원 선례가 없었다는 점은 인정하면서도",
+          "sentence_index": 18,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FCF-FFFFFCCCCCCCCCCCFCCCCFCFCFF",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목의 '尹탄핵 막으려는 의도'는 재판부가 목적을 그렇게 판단했다는 본문 내용과 맞다.",
+        "evidence": [
+          "yna-94ee79ccbd@s15"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 17
+        },
+        {
+          "label": "내란특별검사팀",
+          "type": "prosecution_police",
+          "named": true,
+          "stance": "V1",
+          "sentences": 2
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s5"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s6",
+            "yna-94ee79ccbd@s8"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s13"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s19"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd#q2"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s15",
+            "yna-94ee79ccbd@s16"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "different",
+          "evidence": [
+            "yna-94ee79ccbd@s17"
+          ],
+          "note": "당정대 회동 참석자들의 '묵시적 합의' 판단만 전하고 수첩은 쓰지 않았다."
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s20",
+            "yna-94ee79ccbd@s25"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s29",
+            "yna-94ee79ccbd@s30"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd#q1"
+          ],
+          "note": "'극복'으로 옮겼다."
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 기사라 다른 사건 경과는 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "판결 요지 중심으로 써서 당시 경위는 짧게 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "선고 직후 법정 밖 발언이라 기사 작성 때 알려지지 않았을 수 있다(첫 보도 시각 미확인)",
+            "피고 측 반응은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공소사실 범위 판단은 선고 요지에서 짧게 다뤄져 싣지 않았을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "reported",
+          "evidence": [
+            "yna-94ee79ccbd@s16"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판결 요지와 무죄 부분, 구형까지 다른 보도와 맞게 전했다."
+        },
+        "context": {
+          "score": 4,
+          "reason": "임명권 해석이 갈렸다는 쟁점을 담았으나 당시 경위와 복귀 뒤 지연 판단은 짧거나 없다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단 위주이고 피고 측 반론이 없다(판결 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문 판단을 정확히 요약한다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "d201aa8492db4238dc2db070471a00346e435657644c92fbd4a1bddb215755ef",
+        "quotes_sha256": "706bf4e5de7903415b7e80e714bf68cd543688c2897c4ad3afd92c6a9315f236",
+        "sentence_count": 31,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "chosun-21376a712b",
+      "outlet_id": "chosun",
+      "url": "https://www.chosun.com/national/court_law/2026/11/30/XYQQGTDOYFBCZNF2NHDUUG236Q/",
+      "title": "‘헌법재판관 미임명’ 한덕수 전 총리 1심서 징역 3년",
+      "published_at": "2026-11-30T15:21:38+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "국회가 선출한 헌법재판관을 임명하는 데 여야 합의는 법률상 요건이 아니다",
+          "sentence_index": 9,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FFFFFFFFCCCFFCCFCCCCCCC",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목이 선고 결과를 그대로 전한다.",
+        "evidence": [
+          "chosun-21376a712b@s0"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 12
+        },
+        {
+          "label": "한덕수 전 총리 측",
+          "type": "other",
+          "named": true,
+          "stance": "V2",
+          "sentences": 1
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s0"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s1"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s2"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b#q1"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "omitted",
+          "significance": "high",
+          "alternative_explanations": [
+            "첫 속보 2분 뒤 게시된 기사라 판결 이유를 다 받아 적지 못했을 수 있다",
+            "판결 경위를 중심으로 써서 뺐을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s10",
+            "chosun-21376a712b@s16"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "첫 속보 2분 뒤 게시된 기사라 판결 이유를 다 받아 적지 못했을 수 있다",
+            "판결 경위를 중심으로 써서 뺐을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s3",
+            "chosun-21376a712b@s19"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "첫 속보 2분 뒤 게시된 기사라 판결 이유를 다 받아 적지 못했을 수 있다",
+            "판결 경위를 중심으로 써서 뺐을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "양형 이유 대신 '중립 의무' 부분을 인용했을 수 있다",
+            "첫 속보 2분 뒤 게시된 기사라 양형 이유를 다 받아 적지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 기사라 다른 사건 경과는 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s5",
+            "chosun-21376a712b@s6"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s2",
+            "chosun-21376a712b@s12"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "첫 속보 2분 뒤 게시된 기사라 판결 이유를 다 받아 적지 못했을 수 있다",
+            "판결 경위를 중심으로 써서 뺐을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s11"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "선고 직후 법정 밖 발언이라 기사 작성 때 알려지지 않았을 수 있다(첫 보도 시각 미확인)",
+            "피고 측 반응은 별도 기사로 다뤘을 수 있다",
+            "선고 2분 뒤 게시된 기사다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공소사실 범위 판단은 선고 요지에서 짧게 다뤄져 싣지 않았을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s8"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "reported",
+          "evidence": [
+            "chosun-21376a712b@s10"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "경위·판단·무죄 부분을 다른 보도와 맞게 전했다."
+        },
+        "context": {
+          "score": 4,
+          "reason": "당시 경위와 복귀 뒤 지연, 여야 사전 협의 판단을 자세히 담았으나 임명권 해석이 갈렸다는 쟁점은 빠졌다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단과 한 전 총리 측 해명 한 문장(s13, 산불·관세 대응)이 있다. 반론이 형식적이다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 선고 결과를 그대로 전한다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "63c2fcef0a88293c994197f37c6ef285d529312694dc0dddd3b0bd0c0e3e49d6",
+        "quotes_sha256": "61c1c0fe4790ae44c95c8f1784a819a3c066b31de4d7af018aaff1d865ce24e8",
+        "sentence_count": 23,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "joongang-61c084fe24",
+      "outlet_id": "joongang",
+      "url": "https://www.joongang.co.kr/article/25483246",
+      "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석 징역 2년",
+      "published_at": "2026-11-30T16:46:06+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이로 인해 내란 단죄가 늦어졌고 현재도 벗어나지 못하고 있다",
+          "sentence_index": 4,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "자기 요구에 부합할 만한 자를 헌법재판관으로 임명하려고 해서 12·3 내란 극복을 시작조차 못 하도록 막으려고 했다",
+          "sentence_index": 4,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FFFFCCFFCCCCCFFCCCCCFFFCCCCFC",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목이 선고 결과를 그대로 전한다.",
+        "evidence": [
+          "joongang-61c084fe24@s1",
+          "joongang-61c084fe24@s2"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 15
+        },
+        {
+          "label": "내란특별검사팀",
+          "type": "prosecution_police",
+          "named": true,
+          "stance": "V1",
+          "sentences": 2
+        },
+        {
+          "label": "한덕수 전 총리 측",
+          "type": "other",
+          "named": true,
+          "stance": "V2",
+          "sentences": 1
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s1"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s2",
+            "joongang-61c084fe24@s3"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s6"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s9"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s10",
+            "joongang-61c084fe24@s12"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s8"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s27",
+            "joongang-61c084fe24@s28"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s14"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24#q1"
+          ],
+          "note": "'단죄'로 옮겼다(매일경제와 문구가 같다)."
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 기사라 다른 사건 경과는 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s7"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "3명 임명 보류와 수첩 쟁점에 분량을 썼을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s26",
+            "joongang-61c084fe24@s27"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "선고 직후 법정 밖 발언이라 기사 작성 때 알려지지 않았을 수 있다(첫 보도 시각 미확인)",
+            "피고 측 반응은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공소사실 범위 판단은 선고 요지에서 짧게 다뤄져 싣지 않았을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "reported",
+          "evidence": [
+            "joongang-61c084fe24@s8"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판단 내용을 다른 보도와 맞게 전했다(양형 문구 '단죄'는 원문 미확인이라 감점하지 않음)."
+        },
+        "context": {
+          "score": 5,
+          "reason": "임명권 해석 쟁점, 수첩 증거능력 다툼을 자세히 설명했다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단과 특검 논리가 중심이고 피고 측 주장은 한 문장(s26)이다. 반론이 형식적이다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 선고 결과를 그대로 전한다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "8f8316208ac38540ebd523a9e6681fc45e0c84b0f749800613d10af1b8d086ac",
+        "quotes_sha256": "7b85c70fdc7eb7a1257ac774d74a3a92aef599dfc6e8df717c2c4c6350c1dd10",
+        "sentence_count": 29,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "khan-8a7a98b69e",
+      "outlet_id": "khan",
+      "url": "https://www.khan.co.kr/article/202611301521011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
+      "published_at": "2026-11-30T15:21:00+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "한 전 총리는 법제처나 김 전 수석에게 학계 견해를 확인했을 뿐, 충분한 의견을 듣거나 심사숙고했다고 볼 정황이 없다",
+          "sentence_index": 11,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FFFCCFCCFCCCFCFFCFCCFFI",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목 속 '윤석열 임기 중단 막으려 의무 불이행'은 재판부 판단을 줄인 표현으로 본문과 맞다.",
+        "evidence": [
+          "khan-8a7a98b69e@s4",
+          "khan-8a7a98b69e@s6"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 11
+        },
+        {
+          "label": "내란특별검사팀",
+          "type": "prosecution_police",
+          "named": true,
+          "stance": "V1",
+          "sentences": 1
+        },
+        {
+          "label": "한덕수 전 총리 측",
+          "type": "other",
+          "named": true,
+          "stance": "V2",
+          "sentences": 1
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s1"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s14",
+            "khan-8a7a98b69e@s19"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s0"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s9"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e#q1",
+            "khan-8a7a98b69e@s10"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s4",
+            "khan-8a7a98b69e@s13"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s7"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s12",
+            "khan-8a7a98b69e@s17"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "양형 이유를 싣지 않고 목적 판단을 중심으로 썼을 수 있다",
+            "첫 속보 2분 뒤 게시된 기사다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s20",
+            "khan-8a7a98b69e@s21"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "khan-8a7a98b69e@s2",
+            "khan-8a7a98b69e@s8"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "첫 속보 2분 뒤 게시된 기사라 판결 이유를 다 받아 적지 못했을 수 있다",
+            "3명 임명 보류 판단을 중심으로 썼을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "선고 직후 법정 밖 발언이라 기사 작성 때 알려지지 않았을 수 있다(첫 보도 시각 미확인)",
+            "피고 측 반응은 별도 기사로 다뤘을 수 있다",
+            "선고 2분 뒤 게시된 기사다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공소사실 범위 판단은 선고 요지에서 짧게 다뤄져 싣지 않았을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "목적 판단의 근거로 회동 메모를 중심으로 썼을 수 있다",
+            "분량 한계"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판단 내용과 무죄 부분을 다른 보도와 맞게 전했다."
+        },
+        "context": {
+          "score": 4,
+          "reason": "당정대 회동 참석자와 내란 사건 경과까지 담았다. 복귀 뒤 지연 판단과 정족수 판단은 없다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부·특검 판단 위주이고 피고 측 주장은 한 문장(s8)이다. 반론이 형식적이다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 재판부 판단을 줄여 맞게 전한다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "431941bf3ed7095438ea37300513f2b350e13dbb60651a44b4e6f807f57029fd",
+        "quotes_sha256": "ec17cacf7d76510757bdb79b87d67a390fe010fa9b908b92e03b7a961ec9a48b",
+        "sentence_count": 23,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "nocutnews-9961a5de96",
+      "outlet_id": "nocutnews",
+      "url": "https://www.nocutnews.co.kr/news/6614759",
+      "title": "'헌법재판관 미임명' 한덕수 징역 3년…\"내란극복 늦어져 현재도 혼란\"",
+      "published_at": "2026-11-30T16:23:02+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이로 인하여 12·3 내란 극복이 늦어졌고, 현재도 그 혼란의 소용돌이를 벗어나지 못하고 있다",
+          "sentence_index": 21,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "12·3 내란 극복을 시작조차 못하게 하거나 혹은 그 관련자들에 대한 제재 또는 처벌을 막거나 제한하는 결과를 발생시킬 위험을 가져왔다",
+          "sentence_index": 20,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FCFFFFFFFFCCFCFCFCCICCCCCCF-",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목 속 '내란극복 늦어져 현재도 혼란'은 본문의 양형 이유 인용과 맞다.",
+        "evidence": [
+          "nocutnews-9961a5de96#q1"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 14
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s2"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s3",
+            "nocutnews-9961a5de96@s4"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s8"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s10"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s11"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s15"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "양형 이유를 길게 싣느라 증거 쟁점은 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s14",
+            "nocutnews-9961a5de96@s16"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96#q1",
+            "nocutnews-9961a5de96#q2"
+          ],
+          "note": "'극복'으로 옮겼다."
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 기사라 다른 사건 경과는 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s9"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "reported",
+          "evidence": [
+            "nocutnews-9961a5de96@s12"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "선고받은 피고인들의 재판을 다룬 기사라 함께 기소된 다른 피고인의 재판은 다루지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "선고 직후 법정 밖 발언이라 기사 작성 때 알려지지 않았을 수 있다(첫 보도 시각 미확인)",
+            "피고 측 반응은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공소사실 범위 판단은 선고 요지에서 짧게 다뤄져 싣지 않았을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "양형 이유와 임명권 해석을 중심으로 써서 정족수 판단은 뺐을 수 있다",
+            "분량 한계"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판결 이유를 길게, 다른 보도와 맞게 인용했다."
+        },
+        "context": {
+          "score": 4,
+          "reason": "임명권 해석 쟁점과 양형 요소(전과 없음 등)까지 담았다. 수첩 증거 쟁점은 없다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단만 있고 피고 측 반론이 없다(판결 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문 인용과 맞다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "0a3b93be098d10ec5c0abd60b61b62487a71a252ffe82e92929878b2005e13db",
+        "quotes_sha256": "61053ebccade1a472f30c62ab83a8358d74d1e5076b4348a2414019afef45d00",
+        "sentence_count": 28,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "mk-79b3b1dc6b",
+      "outlet_id": "mk",
+      "url": "https://www.mk.co.kr/news/society/12221909",
+      "title": "'헌법재판관 임명 거부' 한덕수 실형",
+      "published_at": "2026-11-30T17:29:55+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이로 인해 내란 단죄가 늦어졌고 현재도 벗어나지 못하고 있다",
+          "sentence_index": 3,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FFFCFCCF-",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목의 '임명 거부'는 재판부가 쓴 '임명을 거부하고 방해했다'와 맞다(다른 보도의 재판부 인용).",
+        "evidence": [
+          "mk-79b3b1dc6b@s4",
+          "nocutnews-9961a5de96@s11"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 4
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b@s2"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b@s7"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b@s4"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "omitted",
+          "significance": "high",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b@s5",
+            "mk-79b3b1dc6b@s6"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b#q1"
+          ],
+          "note": "'단죄'로 옮겼다(중앙일보와 문구가 같다)."
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다",
+            "선고 직후 법정 밖 발언이라 첫 보도 시각을 확인하지 못했다"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "9문장 단신이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "reported",
+          "evidence": [
+            "mk-79b3b1dc6b@s5"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판단 요지를 다른 보도와 맞게 전했다(양형 문구 '단죄'는 원문 미확인이라 감점하지 않음)."
+        },
+        "context": {
+          "score": 3,
+          "reason": "단신이라 임명권 해석 쟁점(명문 규정 부재 인정)이 빠졌다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단만 있다(단신이라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문과 맞다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "a581c5183783abe50d991ac2d20e07ea966886b97a54f49caead82d6201fd2e2",
+        "quotes_sha256": "4c10ad61566c0ab2619f647411dfc84ed300e4503ad68608332675d4ccfef9ab",
+        "sentence_count": 9,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "ohmynews-a25f47f11f",
+      "outlet_id": "ohmynews",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289877",
+      "title": "한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" 직격",
+      "published_at": "2026-11-30T17:04:00+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이로 인하여 12·3 내란 극복이 늦어졌고, 현재도 그 혼란의 소용돌이를 벗어나지 못하고 있습니다.",
+          "sentence_index": 0,
+          "label": "claim",
+          "label_reason": "재판장 낭독을 구어체로 옮긴 인용"
+        },
+        {
+          "id": "q2",
+          "text": "공소장에 없는 게 유죄야! 반드시 항소해서 이 나라의 사법정의를 바로잡도록 하겠다",
+          "sentence_index": 44,
+          "label": "claim"
+        },
+        {
+          "id": "q3",
+          "text": "재판부는 이러한 범죄사실을 인정하는 것이 공소사실의 동일성이 인정되는 범위와 심리 경과에 비춰 피고인들의 방어권 행사에 실질적인 불이익을 초래한다고 보기 어렵다고 명시했다.",
+          "sentence_index": 51,
+          "label": "claim"
+        },
+        {
+          "id": "q4",
+          "text": "그러나 지난 5월 27일 재항고 사건을 접수한 대법원은 6개월이 넘도록 결론을 내놓지 않고 있다.",
+          "sentence_index": 58,
+          "label": "fact"
+        }
+      ],
+      "sentence_labels": "CCCCFFFFFCIICCCCCIICICCCCCCCCIFFCCCCCCFFCCC-CCCCCCCC-FFFCFFFFFCI",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목의 '12·3 내란 극복 늦어졌다'는 본문의 낭독 인용(s0)과 같고, '직격'은 재판부가 양형 이유에서 피고인들을 강하게 질책한 대목(s16·s25)을 가리킨다.",
+        "evidence": [
+          "ohmynews-a25f47f11f#q1",
+          "ohmynews-a25f47f11f@s25"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "서울중앙지법 형사합의33부(재판부)",
+          "type": "court",
+          "named": true,
+          "stance": "V1",
+          "sentences": 38
+        },
+        {
+          "label": "내란특별검사팀",
+          "type": "prosecution_police",
+          "named": true,
+          "stance": "V1",
+          "sentences": 2
+        },
+        {
+          "label": "정진석 전 대통령비서실장",
+          "type": "other",
+          "named": true,
+          "stance": "V2",
+          "sentences": 2
+        },
+        {
+          "label": "최상목 전 부총리 측(기피 신청 이유)",
+          "type": "other",
+          "named": true,
+          "stance": "unclear",
+          "sentences": 1
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s4"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s5",
+            "ohmynews-a25f47f11f@s6",
+            "ohmynews-a25f47f11f@s7"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s14"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s32",
+            "ohmynews-a25f47f11f@s33"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "omitted",
+          "significance": "high",
+          "alternative_explanations": [
+            "양형 이유와 목적 판단을 중심으로 써서 해석 쟁점은 싣지 않았을 수 있다",
+            "분량을 공동 피고인 재판 상황에 썼을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s2",
+            "ohmynews-a25f47f11f@s40"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "different",
+          "evidence": [
+            "ohmynews-a25f47f11f@s35",
+            "ohmynews-a25f47f11f@s36"
+          ],
+          "note": "당정대 회동을 판단 근거로 전했지만 수첩은 쓰지 않았다."
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s47",
+            "ohmynews-a25f47f11f@s48"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s8"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f#q1"
+          ],
+          "note": "'극복'으로, 낭독을 구어체('~있습니다')로 옮겼다."
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "이번 선고와 공동 피고인 재판에 초점을 맞췄을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s30",
+            "ohmynews-a25f47f11f@s32"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s54",
+            "ohmynews-a25f47f11f@s55"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s37",
+            "ohmynews-a25f47f11f@s38"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f#q4",
+            "ohmynews-a25f47f11f@s57"
+          ]
+        },
+        {
+          "fact_id": "F20",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f#q2",
+            "ohmynews-a25f47f11f@s45"
+          ]
+        },
+        {
+          "fact_id": "F21",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f#q3"
+          ]
+        },
+        {
+          "fact_id": "F22",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "판결 요지를 중심으로 써서 뺐을 수 있다",
+            "같은 날 다른 기사에서 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F23",
+          "status": "reported",
+          "evidence": [
+            "ohmynews-a25f47f11f@s34"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "판결 이유·구형·무죄 부분을 다른 보도와 맞게 전했다. 대법원 평균 처리기간(1.1개월, s59)은 출처를 밝히지 않았다(분석 쪽에서 확인하지 못함 — 감점하지 않음)."
+        },
+        "context": {
+          "score": 4,
+          "reason": "당시 경위, 피고 측 반응, 공동 피고인 재판 상황까지 담았으나 임명권 해석이 갈렸다는 쟁점(명문 규정 부재 인정)은 빠졌다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "재판부 판단이 대부분이고 피고 측은 정 전 실장의 법정 밖 반응 두 문장(s44·s45)이다. 반론이 형식적이다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문의 낭독 인용과 맞다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "c0e80d515c8617b73845f452e819d587ecf0d948352106eeb8296b2bb4e9dafa",
+        "quotes_sha256": "25a3f81dd56e034eebeca412c21ebb413a2ed3652259da1caf23bdede6958c26",
+        "sentence_count": 64,
+        "extraction_suspect": []
+      }
+    }
+  ],
+  "related_articles": [
+    {
+      "id": "chosun-6701929b71",
+      "outlet_id": "chosun",
+      "url": "https://www.chosun.com/national/court_law/2026/11/30/HE6SD5KFUZHNDH7IYP2PDHJB2I/",
+      "title": "‘헌법재판관 미임명’ 한덕수에 징역 3년 선고한 이진관 부장판사는 누구",
+      "published_at": "2026-11-30T15:24:54+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "ytn-e9edf775ad",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0103_202611300004083322",
+      "title": "한덕수 전 총리 '헌법재판관 미임명' 오늘 1심 선고",
+      "published_at": "2026-11-30T00:04:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sedaily-25292fff47",
+      "outlet_id": "sedaily",
+      "url": "https://www.sedaily.com/article/20120300",
+      "title": "‘헌법재판관 미임명’ 한덕수, 오늘 1심 선고… 특검 징역 5년 구형",
+      "published_at": "2026-11-30T05:30:05+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ytn-f7ad35407d",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0103_202611301351058062",
+      "title": "'헌법재판관 미임명' 한덕수 오늘 1심 선고...'단전·단수' 전 소방 지휘부도",
+      "published_at": "2026-11-30T13:51:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "yna-41ae633cb7",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261130125000004",
+      "title": "[1보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:19:09+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "hankyung-51748fa922",
+      "outlet_id": "hankyung",
+      "url": "https://www.hankyung.com/article/2026113093357",
+      "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:20:23+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sedaily-491f78373b",
+      "outlet_id": "sedaily",
+      "url": "https://www.sedaily.com/article/20120732",
+      "title": "한덕수, ‘헌법재판관 미임명’ 1심 징역 3년",
+      "published_at": "2026-11-30T15:20:34+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "yna-adfead83b0",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261130125800004",
+      "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+      "published_at": "2026-11-30T15:21:32+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "dailian-1139e72502",
+      "outlet_id": "dailian",
+      "url": "https://www.dailian.co.kr/news/view/1721399/%EC%86%8D%EB%B3%B4-%ED%95%9C%EB%8D%95%EC%88%98-%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EA%B4%80-%EB%AF%B8%EC%9E%84%EB%AA%85-1%EC%8B%AC%EC%84%9C-2026",
+      "title": "[속보] 한덕수 '헌법재판관 미임명' 1심서 징역 3년 실형",
+      "published_at": "2026-11-30T15:21:49+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "jtbc-d76a0b73d2",
+      "outlet_id": "jtbc",
+      "url": "https://news.jtbc.co.kr/article/NB12330512",
+      "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년…'언론사 단전·단수' 허석곤 무죄",
+      "published_at": "2026-11-30T15:22:06+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "joongang-7ed904d7c6",
+      "outlet_id": "joongang",
+      "url": "https://www.joongang.co.kr/article/25483201",
+      "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:22:23+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "kmib-f49e5f4f81",
+      "outlet_id": "kmib",
+      "url": "https://www.kmib.co.kr/article/20261130500904",
+      "title": "‘헌법재판관 미임명’ 한덕수, 1심 징역 3년⋯“尹 임기 중단 막으려했다”",
+      "published_at": "2026-11-30T15:22:57+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ichannela-273f01853a",
+      "outlet_id": "ichannela",
+      "url": "https://ichannela.com/news/detail/000000562278.do",
+      "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
+      "published_at": "2026-11-30T15:23:39+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hankyung-1bca4fa369",
+      "outlet_id": "hankyung",
+      "url": "https://www.hankyung.com/article/2026113093497",
+      "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+      "published_at": "2026-11-30T15:23:50+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "seoul-6a82bf9a59",
+      "outlet_id": "seoul",
+      "url": "https://www.seoul.co.kr/news/society/2026/11/30/20261130500231",
+      "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
+      "published_at": "2026-11-30T15:24:13+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mbn-b5bfdf335a",
+      "outlet_id": "mbn",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233690",
+      "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:25:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "ytn-639b3f3cc1",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0103_202611301526339956",
+      "title": "[속보] '헌법재판관 미임명' 한덕수 1심서 징역 3년 선고",
+      "published_at": "2026-11-30T15:26:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hankookilbo-184476cc68",
+      "outlet_id": "hankookilbo",
+      "url": "https://www.hankookilbo.com/news/article/A2026113010080003214",
+      "title": "'헌법재판관 미임명·졸속 지명' 한덕수 1심 징역 3년",
+      "published_at": "2026-11-30T15:26:38+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "yna-4f4086dd1d",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261130126800004",
+      "title": "[2보] '헌법재판관 미임명' 한덕수 1심 징역3년 선고…\"내란극복 막아\"",
+      "published_at": "2026-11-30T15:30:01+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "tvchosun-e3a01704ee",
+      "outlet_id": "tvchosun",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090212.html",
+      "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년",
+      "published_at": "2026-11-30T15:36:45+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-00eb30102b",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Society/article/all/20261130/135115891/1",
+      "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현 징역 2년",
+      "published_at": "2026-11-30T15:39:17+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sbs-7ef382083c",
+      "outlet_id": "sbs",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870256&plink=RSSLINK&cooper=RSSREADER",
+      "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+      "published_at": "2026-11-30T15:42:31+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ytn-c13ae60bae",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0103_202611301545258349",
+      "title": "'헌법재판관 미임명' 한덕수 1심서 징역 3년 선고",
+      "published_at": "2026-11-30T15:45:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "segye-7382f5750c",
+      "outlet_id": "segye",
+      "url": "https://www.segye.com/newsView/20261130514125",
+      "title": "[속보] ‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:46:35+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mbn-2b4753b3b3",
+      "outlet_id": "mbn",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233700",
+      "title": "'헌법재판관 미임명' 한덕수, 1심서 징역 3년",
+      "published_at": "2026-11-30T15:48:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "ytn-ec5dfbdbdd",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0103_202611301550115665",
+      "title": "'헌법재판관 미임명' 한덕수, 1심 징역 3년 선고...'언론사 단전·단수' 전 소방 지휘부 무죄",
+      "published_at": "2026-11-30T15:50:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "dailian-d9c6408851",
+      "outlet_id": "dailian",
+      "url": "https://www.dailian.co.kr/news/view/1721411/%ED%95%9C%EB%8D%95%EC%88%98-%EC%A0%84-%EC%B4%9D%EB%A6%AC-%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EA%B4%80-%EB%AF%B8%EC%9E%84%EB%AA%85-1-2026",
+      "title": "한덕수 전 총리 '헌법재판관 미임명' 1심서 징역 3년 실형 선고",
+      "published_at": "2026-11-30T15:50:43+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sbs-48a8f84ff1",
+      "outlet_id": "sbs",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870253&plink=RSSLINK&cooper=RSSREADER",
+      "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+      "published_at": "2026-11-30T15:54:21+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-ecf049a146",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Society/article/all/20261130/135116084/2",
+      "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+      "published_at": "2026-11-30T15:58:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-9168378b90",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Society/article/all/20261130/135116145/1",
+      "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현도 징역 2년",
+      "published_at": "2026-11-30T17:08:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sbs-f30adf84b6",
+      "outlet_id": "sbs",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870320&plink=RSSLINK&cooper=RSSREADER",
+      "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+      "published_at": "2026-11-30T17:13:02+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hani-a43693d577",
+      "outlet_id": "hani",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1289764.html",
+      "title": "한덕수 ‘헌법재판관 미임명’ 1심 징역 3년 선고",
+      "published_at": "2026-11-30T17:23:58+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "newsis-cc264d4cdf",
+      "outlet_id": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261130_0003889392",
+      "title": "한덕수 '헌법재판관 미임명' 1심 징역 3년…\"정치 분열 심화시켜\"(종합)",
+      "published_at": "2026-11-30T17:26:28+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hankookilbo-0d4926a470",
+      "outlet_id": "hankookilbo",
+      "url": "https://www.hankookilbo.com/news/article/A2026113016320004304",
+      "title": "'헌법재판관 미임명' 한덕수 전 총리 1심서 징역 3년",
+      "published_at": "2026-11-30T17:41:25+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    }
+  ],
+  "coverage_scope_note": "11월 30일 수집 기사 '한덕수' 제목 검색 기준이다. 같은 언론사 기사는 1건만 심층 분석했다(조선일보 재판장 인물 기사는 관련 기사로 둠). 조선일보 페이지의 발행 시각 표시가 작성 시작 시각이어서 실제 게시 시각(first_publish_date)으로 고쳤다. 한겨레·한국일보·MBN은 본문 자동 접근이 거부돼 제목만 비교했다. 언론사 평판 성향 프로필(data/outlets)은 아직 없어 판정에 성향을 쓰지 않았다.",
+  "primary_sources": [
+    {
+      "id": "P1",
+      "type": "court_ruling",
+      "title": "서울중앙지법 형사합의33부 한덕수 등 직무유기 등 사건 1심 판결(선고 요지)",
+      "publisher": "서울중앙지방법원",
+      "status": "not_found",
+      "search_note": "2026-12-04 서울중앙지법 '주요판결' 게시판(seoul.scourt.go.kr, 11월 27일 게시물까지)과 대법원 보도자료 게시판(www.scourt.go.kr)을 source.py로 받아 확인했으나 이 사건 판결 요지는 없었다. 판결문 원문은 열람 신청이 필요해 자동으로 확인할 수 없고, 선고 중계 영상은 자동 수집 대상이 아니다."
+    }
+  ],
+  "perspectives": [
+    {
+      "id": "V1",
+      "label": "재판부·특검: 위헌적 목적의 직무유기",
+      "holders": [
+        "서울중앙지법 형사합의33부",
+        "내란특별검사팀"
+      ],
+      "steelman": "국회가 헌법 절차에 따라 선출한 재판관은 임명권자가 형식적으로 임명해야 하고, 여야 합의는 헌법·법률 어디에도 없는 요건이다. 후보 3명은 여야가 사전에 협의해 정한 것이었고 한 전 총리도 그 사정을 알았다. 권한대행의 임명권 범위에 다툼이 있었다면 충분히 의견을 듣고 숙고했어야 하는데 그런 정황이 없다. 당정대 회동에서 대통령 임기 중단과 내란 수사를 막아야 한다는 논의가 있었다는 수첩 메모, 재판관 공석으로 탄핵심판 정족수가 흔들릴 수 있던 헌재 사정, 권한대행 복귀 뒤에도 마 재판관 임명을 미룬 경과를 함께 보면 미임명은 탄핵심판과 계엄 관련자 재판에 영향을 주려는 목적이었다. 권한대행은 더 엄격한 중립 의무를 지므로 처벌이 필요하다.",
+      "key_premises": [
+        "여야 합의는 법률상 요건이 아니고, 여야는 이미 협의해 추천했다",
+        "해석 다툼이 있으면 숙고 의무가 있다",
+        "회동 메모·정족수 사정·복귀 뒤 지연이 목적을 보여 준다"
+      ],
+      "evidence": [
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F16",
+        "F22",
+        "F23"
+      ],
+      "open_questions": [
+        "명문 규정·선례가 없던 권한의 불행사를 형사 처벌한 선례가 있는가",
+        "목적 판단의 근거 가운데 정황이 아닌 직접 증거는 무엇인가"
+      ]
+    },
+    {
+      "id": "V2",
+      "label": "한 전 총리 측: 해석이 갈린 권한, 형사 처벌은 과잉",
+      "holders": [
+        "한덕수 전 총리 측",
+        "정진석 전 대통령비서실장"
+      ],
+      "steelman": "권한대행이 국회 몫 재판관을 임명할 수 있는지는 당시 명문 규정도 대법원 선례도 없어 학계에서도 의견이 갈렸고, 재판부도 이를 인정했다. 극도로 혼란한 정국에서 여야 합의를 구한 것은 헌법기관 구성의 정당성을 높이려는 정치적 판단이며, 그 판단이 틀렸다면 탄핵 같은 정치적 책임을 질 일이지 직무유기 형사 처벌의 대상은 아니다. 목적 판단의 근거인 장관 수첩은 다른 사건 영장으로 압수한 것이어서 증거능력부터 다툼이 있다. 특검이 기소한 검증 생략 부분은 무죄였는데 위헌적 목적으로 행정관들에게 업무를 시킨 부분으로 유죄가 나자, 정 전 실장은 '공소장에 없는 게 유죄'라며 항소하겠다고 했다. 재판부도 법리 해석 측면을 고려해 두 참모를 법정구속하지 않았다. 권한대행 복귀 뒤 임명이 늦어진 것은 산불·관세 같은 긴급 현안 때문이었다.",
+      "key_premises": [
+        "당시 권한 범위가 불명확했다",
+        "정치적 판단은 형사 책임과 다르다",
+        "수첩 증거능력과 공소사실 범위에 다툼이 있다"
+      ],
+      "evidence": [
+        "F5",
+        "F14",
+        "F17",
+        "F20",
+        "F8",
+        "chosun-21376a712b@s13",
+        "yna-94ee79ccbd@s7"
+      ],
+      "open_questions": [
+        "해석이 갈렸다면 법제처·학계 의견을 어디까지 들었나(경향신문은 '학계 견해를 확인했을 뿐'이라고 전했다)",
+        "권한대행 복귀 뒤 당일에도 할 수 있던 임명을 2주 넘게 미룬 이유는 무엇인가"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-12-04",
+      "track": "event",
+      "text": "비상계엄 해제 뒤 당·정·대 회동이 열렸다(재판부는 이 회동 내용을 목적 판단 근거로 삼음).",
+      "evidence": [
+        "khan-8a7a98b69e@s4",
+        "joongang-61c084fe24@s23"
+      ]
+    },
+    {
+      "at": "2024-12-26",
+      "track": "event",
+      "text": "한 권한대행이 여야 합의 때까지 재판관 임명 보류를 밝혔고, 국회는 같은 날 3명을 선출했다.",
+      "evidence": [
+        "chosun-21376a712b@s5"
+      ]
+    },
+    {
+      "at": "2025-04-08",
+      "track": "event",
+      "text": "권한대행에 복귀한 한 전 총리가 마은혁 재판관을 임명하고 이완규·함상훈 후보자를 지명했다.",
+      "evidence": [
+        "chosun-21376a712b@s12",
+        "chosun-21376a712b@s15"
+      ]
+    },
+    {
+      "at": "2026-05-27",
+      "track": "event",
+      "text": "대법원이 최상목 전 부총리의 법관 기피 재항고 사건을 접수했다(오마이뉴스 보도 기준).",
+      "evidence": [
+        "ohmynews-a25f47f11f#q4"
+      ]
+    },
+    {
+      "at": "2026-08-28",
+      "track": "event",
+      "text": "내란특검이 한 전 총리에게 징역 5년 등을 구형했다.",
+      "evidence": [
+        "F9"
+      ]
+    },
+    {
+      "at": "2026-11-30",
+      "track": "event",
+      "text": "1심 선고: 한 전 총리 징역 3년, 정진석·김주현 징역 2년, 이원모 무죄.",
+      "evidence": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "at": "2026-11-30T15:19:09+09:00",
+      "track": "coverage",
+      "text": "연합뉴스가 선고 결과를 첫 속보로 전했다.",
+      "outlet_id": "yna",
+      "article_id": "yna-41ae633cb7"
+    },
+    {
+      "at": "2026-11-30T15:21:38+09:00",
+      "track": "coverage",
+      "text": "조선일보가 선고 경위와 판단을 정리한 판결 기사를 냈다(같은 날 재판장 인물 기사도 냄).",
+      "outlet_id": "chosun",
+      "article_id": "chosun-21376a712b"
+    },
+    {
+      "at": "2026-11-30T16:23:02+09:00",
+      "track": "coverage",
+      "text": "노컷뉴스가 양형 이유를 '12·3 내란 극복이 늦어졌고'로 길게 인용해 보도했다.",
+      "outlet_id": "nocutnews",
+      "article_id": "nocutnews-9961a5de96"
+    },
+    {
+      "at": "2026-11-30T16:46:06+09:00",
+      "track": "coverage",
+      "text": "중앙일보가 수첩 증거능력 쟁점을 설명하며 양형 이유를 '내란 단죄가 늦어졌고'로 인용해 보도했다(매일경제도 같은 문구).",
+      "outlet_id": "joongang",
+      "article_id": "joongang-61c084fe24"
+    },
+    {
+      "at": "2026-11-30T17:04:00+09:00",
+      "track": "coverage",
+      "text": "오마이뉴스가 낭독을 구어체로 옮기고 정진석 전 실장의 반응과 최상목 전 부총리 재판 정지를 함께 보도했다.",
+      "outlet_id": "ohmynews",
+      "article_id": "ohmynews-a25f47f11f"
+    }
+  ],
+  "ai_view": {
+    "written_at": "2026-12-04T22:58:07+09:00",
+    "model": "claude-opus-5-5",
+    "summary": "핵심 쟁점, 곧 해석이 갈리던 권한을 행사하지 않은 것을 형사 처벌할 수 있느냐에 대한 판단은 보류한다. 판결문의 법리 부분을 보지 못해, 재판부가 명문 규정이 없는 권한의 불행사를 어떤 근거로 직무유기의 '직무'에 넣었는지 알 수 없기 때문이다. 판결문에서 그 근거와 목적 인정의 증거 구조(회동 메모, 정족수 사정, 여야 사전 협의 경위, 복귀 뒤 지연)가 확인되면 판단하겠다. 보도에 대해서는 판단한다. 선고 당일 보도는 판결 요지를 대체로 충실히 전했다. 차이는 세 곳에서 났다. 양형 이유의 핵심 명사('극복'·'단죄', 원문 미확인), 재판부가 명문 규정·선례가 없었다고 인정한 대목을 실었는지(조선 판결 기사·매경·오마이는 싣지 않음), 피고 측 반응을 실었는지다.",
+    "reasoning": [
+      {
+        "point": "재판부 스스로 명문 규정·선례가 없었다고 인정했다. 처벌 근거는 '충분한 숙고 없음'과 '목적'에 있다.",
+        "evidence": [
+          "F5",
+          "yna-94ee79ccbd#q2",
+          "khan-8a7a98b69e#q1"
+        ]
+      },
+      {
+        "point": "목적 판단은 회동 메모 하나가 아니라 정족수 사정, 여야 사전 협의 경위, 복귀 뒤 지연을 함께 근거로 들었다(모두 정황이다).",
+        "evidence": [
+          "F7",
+          "F23",
+          "F22",
+          "F16"
+        ]
+      },
+      {
+        "point": "양형 이유 인용이 언론사마다 갈리고 판결 요지 원문은 아직 확인되지 않아, 어느 쪽도 틀렸다고 볼 수 없다.",
+        "evidence": [
+          "F10",
+          "P1"
+        ]
+      },
+      {
+        "point": "피고 측은 증거능력과 공소사실 범위를 다투고 항소 뜻을 밝혔는데, 이를 실은 기사는 적었다.",
+        "evidence": [
+          "F17",
+          "F20",
+          "F21"
+        ]
+      }
+    ],
+    "confidence": {
+      "value": 0.7,
+      "explanation": "보도에 대한 판단(판결 요지는 대체로 충실히 전해졌고 차이는 세 곳에서 났다)에 대한 확신도다. 판결 결과와 주요 판단은 여러 보도가 서로 맞지만, 판결 요지 원문을 보지 못해 문구 차이 중 어느 쪽이 원문인지는 가리지 못했다. 법리 쟁점은 판단을 보류해 확신도를 매기지 않았다."
+    },
+    "what_would_change_my_mind": [
+      "판결 요지 원문이 공개되면 '극복'·'단죄' 중 원문을 확인해 인용 차이를 다시 표시한다.",
+      "판결 요지에서 명문 규정 부재 인정이 판단의 중심이 아니라 부수적 언급으로 확인되면, 그 대목을 싣지 않은 기사를 가장 벗어난 보도로 꼽은 평가를 거둔다.",
+      "판결문 법리 부분이 공개되면 핵심 쟁점에 대한 보류를 풀고 판단한다."
+    ],
+    "strongest_counterargument": "보도가 판결 요지를 '대체로 충실히' 전했다는 평가는 너무 후하다. 거의 모든 기사가 재판부 판단을 길게 옮기고 피고 측 주장은 한 문장 안팎만 실었다. 법리가 새로운 사건에서 판결 요지를 옮기는 것만으로는 독자가 쟁점의 무게를 가늠할 수 없고, 해석이 갈렸다는 재판부의 인정조차 싣지 않은 기사도 셋이나 된다.",
+    "my_possible_biases": [
+      {
+        "bias": "법원 판단을 기본값으로 받아들임",
+        "how_it_applies_here": "재판부 판단을 출발점으로 삼아 피고 측 논리를 상대적으로 약하게 다뤘을 수 있다."
+      },
+      {
+        "bias": "구어체 인용을 원문으로 보는 가정",
+        "how_it_applies_here": "오마이뉴스의 구어체 인용('~있습니다')은 낭독을 그대로 옮긴 것으로 보이기 쉽지만 그것도 받아 적은 것이다. 원문 확인 전에는 어느 쪽도 원문으로 보지 않았다."
+      },
+      {
+        "bias": "기사 선정 쏠림",
+        "how_it_applies_here": "초안에서 프레이밍이 보이는 조선일보 인물 기사를 한쪽에서만 추가로 골랐다가 비평가 지적으로 뺐다. 선정 단계에서 한쪽에 불리한 기사를 고르는 경향이 있었을 수 있다."
+      },
+      {
+        "bias": "수집 범위 편중",
+        "how_it_applies_here": "한겨레·한국일보·MBN은 본문을 볼 수 없어(언론사가 자동 접근 거부) 그 처리 방식은 판단에 넣지 못했다."
+      }
+    ],
+    "media_take": {
+      "overall": "선고 당일 보도는 판결 요지를 대체로 충실히 전했다. 노컷뉴스와 중앙일보는 재판부가 명문 규정 부재를 인정하면서도 유죄로 본 논리를 실었고, 중앙일보는 수첩 증거능력 다툼까지 설명했다. 오마이뉴스는 낭독을 구어체로 옮기고 정진석 전 실장의 반응과 공동 피고인 최상목 전 부총리의 재판 정지까지 전했다. 양형 이유의 핵심 명사는 '극복'과 '단죄'로 갈렸는데 원문을 확인하지 못해 어느 쪽도 틀렸다고 보지 않았다. 조선일보 판결 기사, 매일경제, 오마이뉴스는 명문 규정 부재 인정 대목을 싣지 않았다.",
+      "most_faithful": [
+        {
+          "article_id": "joongang-61c084fe24",
+          "why": "임명권 해석 쟁점과 수첩 증거능력 다툼, 피고 측 주장까지 설명했다.",
+          "evidence": [
+            "joongang-61c084fe24@s10",
+            "joongang-61c084fe24@s26"
+          ]
+        },
+        {
+          "article_id": "nocutnews-9961a5de96",
+          "why": "명문 규정 부재 인정과 유죄 논리를 함께 길게 인용했다.",
+          "evidence": [
+            "nocutnews-9961a5de96@s11",
+            "nocutnews-9961a5de96#q2"
+          ]
+        }
+      ],
+      "most_distorted": [
+        {
+          "article_id": "chosun-21376a712b",
+          "why": "재판부가 명문 규정·선례가 없었다고 인정한 대목(F5)을 싣지 않아 유죄 판단이 해석 다툼이 없는 사안처럼 읽힌다(첫 속보 2분 뒤 게시).",
+          "evidence": [
+            "F5",
+            "chosun-21376a712b@s2"
+          ]
+        },
+        {
+          "article_id": "mk-79b3b1dc6b",
+          "why": "같은 대목(F5)을 싣지 않았다(9문장 단신).",
+          "evidence": [
+            "F5",
+            "mk-79b3b1dc6b@s4"
+          ]
+        },
+        {
+          "article_id": "ohmynews-a25f47f11f",
+          "why": "같은 대목(F5)을 싣지 않았다(목적 판단·양형 이유 중심).",
+          "evidence": [
+            "F5",
+            "ohmynews-a25f47f11f@s14"
+          ]
+        }
+      ]
+    },
+    "unasked_questions": [
+      "대법원은 공동 피고인 최상목 전 부총리의 기피 재항고를 왜 6개월 넘게 결정하지 않고 있나(법원 측 설명은 어느 기사에도 없다).",
+      "명문 규정이 없던 권한의 불행사를 형사 처벌한 국내·해외 선례가 있나(판결문의 법리 부분).",
+      "목적 판단의 근거(회동 메모, 정족수 사정, 여야 협의 경위, 복귀 뒤 지연) 가운데 재판부가 가장 무겁게 본 것은 무엇인가."
+    ],
+    "reading_path": [
+      {
+        "order": 1,
+        "article_id": "yna-94ee79ccbd",
+        "why": "선고 결과와 무죄 부분·구형까지 전체를 먼저 본다."
+      },
+      {
+        "order": 2,
+        "article_id": "joongang-61c084fe24",
+        "why": "핵심 쟁점(임명권 해석, 수첩 증거능력)과 피고 측 주장을 본다."
+      },
+      {
+        "order": 3,
+        "article_id": "ohmynews-a25f47f11f",
+        "why": "낭독을 구어체로 옮긴 양형 이유와 피고 측 반응, 공동 피고인 재판 상황을 본다(명문 규정 부재 인정 대목은 빠져 있다)."
+      }
+    ]
+  },
+  "review": {
+    "mode": "subagent",
+    "reviewed_at": "2026-12-04T22:12:48+09:00",
+    "summary": "비평가 서브에이전트 검토(blocker 3, major 7, minor 11). 조선일보 페이지 시각 오류(작성 시각을 발행 시각으로 읽음)는 수집기 버그였고 고쳤다. '극복'/'단죄' 인용 차이를 한쪽 감점으로 연결한 것과 피고 측 한 문장을 기사마다 다르게 센 것은 이중 잣대였고, 프레이밍이 보이는 인물 기사를 한쪽에서만 추가 선정한 것은 선정 규칙 위반이었다. 모두 고쳤다(인물 기사는 related로, 오마이뉴스를 사실 근거로 추가).",
+    "findings": [
+      {
+        "severity": "blocker",
+        "target": "chosun-21376a712b·chosun-6701929b71 published_at, timeline(13:42 coverage 항목)",
+        "issue": "두 기사의 published_at(14:01:29, 13:42:21)은 선고가 공개되기 전 시각이다. 같은 날 13:51에 나온 YTN 기사(ytn-f7ad35407d) 제목이 아직 '오늘 1심 선고'이고, 첫 속보는 15:19:09의 연합뉴스 [1보](yna-41ae633cb7)다. 두 조선 기사의 수집 인덱스·메타 시각은 15:21:38과 15:24:54다. 인물 기사는 제목부터 '징역 3년 선고한'이어서 13:42에 발행될 수 없다. 페이지에서 뽑은 값은 실제 게시 시각이 아니라 작성 시각으로 보인다. 그 결과 타임라인은 조선일보가 선고 전에 재판장 비판 인물 기사를 낸 것처럼 보여 주고, 판결 기사도 다른 모든 속보보다 1시간 넘게 앞선 첫 보도처럼 보이게 한다. 특정 언론사의 행동에 대한 사실 오류가 공개된다.",
+        "resolution": "Arc CMS 페이지의 article:published_time이 작성 시작 시각(created_date)이었다. fetch.py가 first_publish_date를 쓰도록 고치고(단위 테스트 추가) 캐시의 페이지 시각을 다시 계산해 판결 기사를 15:21:38로 고쳤다(인물 기사 15:24:54는 related로 옮김). 타임라인도 고쳤다. 페이지 시각이 피드 시각보다 30분 넘게 이르면 경고하는 검사를 validate.py에 넣었다. 다른 분석 기사는 두 시각 차이가 1분 이내였다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "F10(text·conflicts·independent_sources), joongang-61c084fe24·mk-79b3b1dc6b quality.factual_accuracy, ai_view.summary·media_take.overall, summary.deep",
+        "issue": "판결 요지 원문(P1)은 not_found다. 그런데 F10 본문은 '극복'을 재판부 발언으로 확정하고 '단죄'를 '일부 언론'으로 돌렸다. 정확성 감점도 중앙·매경만 받았고(4점), media_take는 두 곳이 '다른 보도와 다르게' 옮겼다고 쓴다. 하지만 이 사건 related_articles에 있는 SBS 두 기사(sbs-48a8f84ff1, sbs-f30adf84b6)도 제목에 '내란 단죄 늦어져'를 썼고, 본문 sbs-f30adf84b6@s1도 같다. SBS의 앞 인용 문구는 중앙·매경과 달라 별도 계통으로 보인다. 따라서 '단죄'는 중앙·매경만의 문구가 아니다. 반면 joongang-61c084fe24@s4와 mk-79b3b1dc6b@s3은 두 인용이 글자까지 같아 공통 출처일 가능성이 크다. 그렇다면 F10의 독립 출처 4는 부풀려진 값이다. 매경도 '막으려고 했다'를 똑같이 썼는데 conflicts[1]에는 중앙만 올랐다. 감점 근거는 '긴 인용이 원문에 가깝다'는 가정뿐이고, 이 가정은 AI가 스스로 편향 후보로 적은 것이다. 그런데도 한쪽 점수에만 반영했다. 또 '막으려고 했다'는 재판부의 목적 판단(F6)과 방향이 같다. 연합 제목도 따옴표 안에 '막으려는 의도'를 썼지만 consistent로 판정됐다. 인용 문구 차이를 정확성 감점으로 연결하는 기준이 기사마다 다르다.",
+        "resolution": "F10 본문을 중립으로 고쳤다('늦어졌다'는 취지이고 핵심 명사가 언론사마다 '극복'·'단죄'로 다르다). '단죄' 쪽에 SBS(관련 기사 제목)를 넣고, 중앙·매경은 문구가 같아 1개로 셌다. 두 번째 충돌('막으려고 했다')은 목적 판단과 방향이 같아 충돌에서 빼고 basis에 적었다. 중앙·매경 사실 정확성을 5로 올려 모든 기사를 같은 조건으로 두고, summary.deep·media_take의 대립 구도를 지웠다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "khan-8a7a98b69e sources_cited·quality.source_balance·coverage F14 / chosun-21376a712b·joongang-61c084fe24 quality.source_balance",
+        "issue": "세 기사는 모두 '피고 측 주장 한 문장 + 재판부의 배척' 구성이다. 조선 chosun-21376a712b@s13(산불·관세 해명)과 중앙 joongang-61c084fe24@s26(수첩 증거능력 주장)은 출처 목록에 '한 전 총리 측'(V2)이 들어갔고 출처 균형 4점을 받았다. 경향 khan-8a7a98b69e@s8도 피고 측 핵심 주장(여야 합의 없이 임명할 수 없었다)을 '한 전 총리 측 주장'으로 전한다. 그런데 경향은 출처 목록에 V2가 없고 3점('피고 측 반론이 거의 없다')을 받았다. 같은 종류의 문장을 통상 보수로 분류되는 두 기사에서만 반론으로 셌다. 3.15 기준표('반론이 형식적(한 문장)'=3)대로라면 세 기사의 점수는 같아야 한다. 같은 문장을 놓친 결과, 경향은 @s2와 @s8로 F14(여야 합의 부재를 이유로 한 임명 보류)를 전하는데도 매트릭스에서는 omitted(low)로 처리됐다.",
+        "resolution": "경향 sources_cited에 '한 전 총리 측'(V2, s8)을 넣고 F14를 reported(s2·s8)로 고쳤다. 피고 측 주장이 한 문장 안팎인 조선·중앙·경향·오마이를 기준표대로 모두 3점으로, 피고 측 주장이 없는 판결 기사(연합·노컷·매경)도 '판결 기사 감안' 3점으로 맞췄다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "chosun-6701929b71 framing[1](context_omission)·quality.context·lean_signals, ai_view.media_take.most_distorted",
+        "issue": "context_omission은 빠진 맥락을 알면 독자의 판단이 달라질 때 붙이는 태그다. 그런데 이 분석은 빠진 맥락이 무엇인지 확인하지 못했다. F13 basis가 '중지 결정의 근거는 확인하지 못했다'고 적었고, 캐시된 기사 중에도 재판 중지 근거를 다룬 기사가 없다(관련 서술은 이 기사 @s17뿐이다). 중지가 일반적인 법 해석에 따른 조치였다면 태그 전제가 맞고, 재판부 재량이었다면 맞지 않는다. 지금은 파일 밖 지식으로 빈칸을 채운 판정이다. 또 같은 @s18이 두 태그, context 2점, source_balance 2점, lean_signals, most_distorted에 겹쳐 쓰였다. most_distorted는 '원문·사실 목록에서 가장 많이 벗어난 보도'를 고르는 자리인데, 이 기사에서는 사실 오류가 지적되지 않았다.",
+        "resolution": "인물 기사가 선정 규칙(PLAYBOOK 3.2-8, 같은 언론사 1건)에 맞지 않아 심층 분석에서 빼고 related(same_outlet_covered)로 옮겼다. 그래서 context_omission 태그와 그에 기댄 점수·lean 신호·most_distorted 지목이 모두 없어졌다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "coverage_scope_note(조선 2건 선정), 6.3 같은 잣대 설명, ai_view.my_possible_biases",
+        "issue": "조선 인물 기사는 '별도의 프레이밍을 보여서' 추가로 골랐다. 이는 3.2의 같은 언론사 예외(시간에 따른 논조 변화)에 해당하지 않고, 부정 평가가 나올 기사를 미리 골라 넣은 것이다. 이 사건의 태그 2개, 최저 품질 합(12), most_distorted가 모두 이 1건에서 나왔다. 이 기사를 빼면 보수 스트레이트 3건 평균은 17.0으로 진보 2건(17.0)과 같다. 반대 방향 후보도 캐시에 있었지만 분석하지 않았다(최대 8건 중 7건 분석). ohmynews-a25f47f11f@s58~s60은 대법원이 기피 재항고를 6개월 넘게 결론 내지 않았다며 평균 처리기간과 비교한다. 법원 측 설명 없이 법원의 지연을 부각하는 같은 구조다. 6.3은 그룹 간 차이를 review.summary나 media_take에서 설명하라고 하는데 그런 설명이 없다. my_possible_biases에도 이 선정 효과가 빠져 있다.",
+        "resolution": "인물 기사를 related로 돌렸다. 오마이뉴스 기사는 '반대 방향 후보'여서가 아니라 사실 목록에 필요한 1차 발언(정진석)·공소사실 쟁점·공동 피고인 재판 내용을 담고 있어 심층 분석에 넣었다(7건). my_possible_biases에 초안의 선정 쏠림을 적었다. 고친 뒤 품질 합 평균은 보수 3건 17.0, 진보 3건 17.0, 통신 17이다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "yna-94ee79ccbd coverage F7",
+        "issue": "F7은 '박성재 수첩의 증거능력을 인정하고 목적 판단의 근거로 썼다'는 사실이다. F7.basis는 '두 언론사가 전했다'(중앙·경향)이고 근거에 연합뉴스가 없다. 그런데 연합뉴스 매트릭스는 @s17을 근거로 reported다. yna-94ee79ccbd@s17은 당정대 회동의 '묵시적 합의' 판단만 전할 뿐 수첩이나 증거능력은 말하지 않는다. 같은 내용을 싣지 않은 조선 판결 기사·노컷은 omitted(medium)로 처리됐는데, 통신 기준선만 보도한 것으로 인정됐다.",
+        "resolution": "연합뉴스 F7을 different로 바꾸고 note('당정대 회동 판단만 있고 수첩은 없다')를 달았다. 오마이뉴스도 같은 기준으로 different다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "ai_view.summary·reasoning[1], summary.two_min·deep, perspectives V1",
+        "issue": "AI 견해와 요약은 '수첩 메모로 목적을 추론해', '회동 메모에 기댔고'라고 써서 목적 판단이 사실상 수첩 하나에 걸린 것처럼 그린다. 수집 기사는 더 넓은 근거를 전한다. khan-8a7a98b69e@s7은 '수첩 메모 등을'이라고 썼다. chosun-21376a712b@s8은 여야가 이미 협의해 후보를 추천했고 한 전 총리도 그 경위를 알았다는 판단을 전한다. yna-94ee79ccbd@s16과 joongang-61c084fe24@s8은 탄핵심판 정족수 사정을 이용했다는 판단을 전한다. newsis-cc264d4cdf@s15는 국민의힘의 탄핵 반대, 공동기자회견 등 '일련의 흐름'을 근거로 든다. 모두 정황이지만 '수첩 하나'보다 넓다. 지금 서술은 판결 근거를 실제보다 좁게 보여 V2 쪽으로 기운다. 또 AI는 수첩을 핵심으로 보는데 F7의 materiality는 supporting이어서 서로 맞지 않는다.",
+        "resolution": "목적 판단의 근거를 회동 메모(F7), 정족수 사정(F23), 여야가 이미 협의해 추천한 경위(F22), 복귀 뒤 임명 지연(F16)으로 넓혀 요약·AI 견해·V1에 반영했다. 수첩은 여러 근거 중 하나라 F7은 supporting으로 두었다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "ai_view.summary·confidence·strongest_counterargument",
+        "issue": "AI 견해는 핵심 쟁점(해석이 갈리던 권한을 행사하지 않은 것을 형사 처벌할 수 있느냐)을 제시하지만 그에 대한 판단은 말하지 않고, 판단을 보류한다고 밝히지도 않는다. 그런데 strongest_counterargument는 '무죄가 맞고'라는 반론을 내놓아, 밝히지 않은 입장을 반박하는 모양이 됐다. confidence 0.55의 설명은 세 가지를 한 숫자에 섞었다. 다수 보도가 일치하는 판결 내용(눈금상 0.7 수준), 원문을 확인하지 못한 인용 차이, 항소심 전망이다. 그래서 무엇에 대한 확신도인지 알 수 없다. 5절은 얼버무리지 말라고 하고, 판단을 보류하면 그 이유와 조건을 쓰라고 한다.",
+        "resolution": "핵심 쟁점(해석이 갈리던 권한의 불행사를 형사 처벌할 수 있느냐)은 판단을 보류한다고 밝히고 이유(판결문 법리 부분 미확인)와 판단 조건을 적었다. 대신 보도에 대한 판단을 분명히 하고, 확신도(0.7)와 가장 강한 반론을 그 판단 하나에 맞췄다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "perspectives V1·V2(steelman·evidence)",
+        "issue": "두 입장 모두 수집 기사에 있는 가장 강한 근거를 빠뜨렸다. V1은 '결과적으로 … 작동했다'고 써서 재판부가 인정한 목적을 결과론으로 약하게 만들었다. 여야 사전 협의 판단(chosun-21376a712b@s8)도 들어 있지 않다. V2는 당사자의 1차 발언 없이 분석자가 구성한 논리인데, 3.7은 1차 발언을 근거로 요구한다. 수집 기사에는 그 1차 발언이 있다. ohmynews-a25f47f11f@s44에서 정진석 전 실장은 선고 직후 '공소장에 없는 게 유죄'라며 항소 뜻을 밝혔고, 같은 기사 @s51에는 재판부가 공소사실 동일성 범위라고 판단한 대목이 있다. 그런데도 V2에는 이 공소사실 쟁점(검증 생략은 무죄, 목적 있는 지명 지원은 유죄)이 없다. yna-94ee79ccbd@s7('법리 해석 측면을 고려'해 법정구속하지 않음)도 V2를 받치는 근거인데 빠졌다.",
+        "resolution": "V1에서 '결과적으로'를 빼고 목적 판단과 여야 사전 협의(F22)·정족수(F23)·복귀 뒤 지연(F16)을 넣었다. V2에 정 전 실장의 1차 발언(F20), 공소사실 범위 다툼(F8·F21 맥락), 법정구속하지 않은 이유(yna@s7)를 넣고 오마이뉴스를 근거 기사로 분석했다. 분량과 논리 단계를 맞췄다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "facts(누락), F2, ai_view.unasked_questions[0], chosun-6701929b71 맥락 판정",
+        "issue": "수집 기사 ohmynews-a25f47f11f@s54~s58에 따르면 최상목 전 부총리도 '함께 기소된' 피고인이고 혐의에 헌법재판관 미임명이 들어 있다. 그는 2월 이 재판부에 기피 신청을 냈고, 서울중앙지법과 서울고법이 기각했으며, 재항고는 대법원에 6개월 넘게 계류 중이다. 분석은 이 내용을 전혀 다루지 않아 세 가지 문제가 생긴다. (1) unasked_questions[0]은 최 전 권한대행의 2명 임명이 어떻게 평가되느냐를 아무도 묻지 않은 질문으로 제시한다. 그러나 같은 혐의 기소와 재판 정지는 이미 보도됐다. (2) F2의 '참모 3명'만으로는 공동 피고인 구성이 다 드러나지 않는다. (3) 조선 인물 기사에 '판사·법원 측 설명이 없다'고 지적하면서도, 실명 당사자의 기피 신청과 두 법원의 기각이라는 직접 관련 맥락은 쓰지 않았다.",
+        "resolution": "최 전 부총리의 함께 기소(F15), 기피 신청·기각·대법원 계류(F19), 권한대행 시절 2명만 임명(F18, 조선)을 사실로 넣었다. unasked_questions[0]은 이 사실을 전제로 대법원 계류 사유를 묻는 질문으로 바꿨다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "chosun-6701929b71 framing[0](agent_deletion)",
+        "issue": "태그 자체는 성립한다. @s12의 '유죄 예단' 지적은 앞뒤 문장에 주체가 없다. 다만 @s18의 '진행 속도가 느려졌다' 지적은 리드 @s1의 국민의힘 고발 사유('여권 인사 재판은 지연')와 같은 내용이고, 거기서는 주체가 밝혀져 있다. explanation은 이 점을 빼고 '누가 했는지 밝히지 않고'라고만 썼다.",
+        "resolution": "인물 기사를 분석에서 빼 이 태그도 없어졌다. 태그가 성립한다는 비평가 판단(@s12)은 이 기록으로 남긴다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "chosun-6701929b71 framing[0]·[1].mirror_check, quality.mirror_check",
+        "issue": "세 미러 체크 모두 가상의 대응 표현만 들었다. 6.2의 2단계(같은 사건 안에서 대응 표현 찾기)를 했는지는 기록이 없다. 비평가가 직접 찾아보니 나머지 분석 기사 6건에는 주체 없는 '지적이 나온다' 구문이 없었다. 재판부 판단 요약은 모두 '취지다'·'것이다'처럼 재판부에 귀속돼 있었다. 그래서 태그[0]에서는 이중 잣대를 찾지 못했다. 태그[1]과 같은 구조는 분석하지 않은 오마이뉴스(@s58~s60)에 있었다.",
+        "resolution": "인물 기사를 분석에서 빼 해당 미러 체크도 없어졌다. 같은 사건 안에서 대응 표현을 찾은 결과를 mirror_check에 적도록 PLAYBOOK 6.2에 명시했다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "chosun-6701929b71 quality.factual_accuracy(4)·headline_honesty(4)",
+        "issue": "사실 정확성 감점 사유('비판의 출처가 불분명')는 정확성이 아니라 출처 문제이고, 이미 source_balance·태그·lean_signals에 반영됐다. 기준표 4점의 '사소한 부정확'에 해당하는 오류는 제시되지 않았다. 헤드라인은 consistent로 판정했는데 4점을 준 이유가 '제목대로 인물 기사다'뿐이다. consistent를 받은 다른 기사는 모두 5점이다.",
+        "resolution": "인물 기사를 분석에서 빼 해당 점수도 없어졌다. 다른 기사에는 같은 원칙(consistent 판정이면 근거 없이 헤드라인을 감점하지 않음)을 적용했다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "coverage significance(F4·F7·F8·F10·F14, chosun-6701929b71 F2·F3·F5·F6)",
+        "issue": "3.13은 supporting 사실의 누락을 medium으로 정한다. 그런데 F7은 조선 판결 기사와 노컷에서만 medium이고 매경에서는 low다. 같은 supporting인 F4·F8(매경), F10(조선 판결 기사·경향), F14(연합·경향·매경)도 모두 low다. 인물 기사에서는 같은 core인 F2·F3이 low, F5·F6이 medium으로 갈렸는데 이유가 없다.",
+        "resolution": "누락 중요도를 materiality로 일괄 계산하도록 바꿨다(core→high, supporting→medium, context→low, PLAYBOOK 3.13). 다른 두 사건에도 같은 규칙을 적용한다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "coverage alternative_explanations 전반",
+        "issue": "'판결 요지 중심의 단신·속보라'와 '분량 한계'가 단신이 아닌 23~29문장 기사(조선 판결 기사 F7·F9, 중앙 F9, 노컷 F7·F9)에도 똑같이 붙었다. 조선 판결 기사는 첫 속보 약 2분 뒤(15:21:38)에 게시됐으므로 '게시 시점'이 더 그럴듯한 설명인데 빠졌다.",
+        "resolution": "기사마다 그럴듯한 설명을 따로 썼다(조선 판결 기사·경향은 첫 속보 2분 뒤 게시라는 시점, 매경은 9문장 단신, 중앙·노컷은 기사 초점, 정 전 실장 발언은 첫 보도 시각 미확인).",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "F3, F7, F12(원자 단위)",
+        "issue": "F3에는 '3명 임명 보류'와 '복귀 뒤 마은혁 임명 지연' 두 판단이 함께 들어 있다. 두 번째 판단은 조선(@s2·@s12)과 노컷(@s6·@s12)만 전하는데, 첫 판단만 전한 연합·중앙·경향·매경도 reported로 처리됐다. F12의 '1심 23년(같은 재판부)'은 분석 기사 중 chosun-6701929b71@s6만 근거가 된다(khan-8a7a98b69e@s20·@s21에는 없다). F7의 '증거능력 인정'도 joongang-61c084fe24@s27만 명시한다.",
+        "resolution": "F3에서 복귀 뒤 마은혁 임명 지연 판단을 F16으로 나눴다. F7은 '수첩을 목적 판단 근거로 듦'(중앙·경향)으로 줄이고 증거능력 다툼은 F17(중앙 단독, unverified)로 나눴다. F12는 경향이 전한 내용(대법원 일부 무죄 취지 파기환송)으로 줄였다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "F9, summary.deep",
+        "issue": "F9를 unverified로 둔 것은 규칙상 맞다. 다만 수집한 관련 기사 newsis-cc264d4cdf@s26, donga-9168378b90@s3, ohmynews-a25f47f11f@s8도 같은 구형을 전한다. 오마이뉴스는 구형 날짜(8월 28일)와 네 명의 구형량까지 연합뉴스와 같다. 그런데 summary.deep의 '연합뉴스만 전했다'는 이 수치가 단일 출처인 것처럼 읽힐 수 있다. number_trace.note에는 어디를 찾았는지도 적혀 있지 않다.",
+        "resolution": "오마이뉴스를 분석에 넣어 F9를 confirmed(연합·오마이, 문장이 다름)로 고쳤다. basis에 관련 기사(뉴시스·동아일보)도 같은 구형을 전했다고 적었다. number_trace.note에는 특검 원문을 확인하지 않았다고 사실대로 적었다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "timeline",
+        "issue": "coverage 항목의 '비판 위주로 소개하는'은 판정 표현인데, 근거 없이 타임라인에 들어갔다. coverage 항목이 시간순이 아니다(16:46 다음에 16:23이 온다). event 트랙에는 특검 구형(8월 28일, ohmynews-a25f47f11f@s8)과 첫 속보 시각 같은 기준점도 없다.",
+        "resolution": "타임라인 문구를 중립 서술로 바꾸고 시간순으로 정렬했다. 특검 구형(8월 28일), 첫 속보(15시 19분), 대법원 재항고 접수(5월 27일) 항목을 넣었다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "primary_sources P1",
+        "issue": "search_note는 법원 게시판을 확인했다고 쓰지만 .cache/sources에 그 기록이 없어 파일만으로는 검증할 수 없다. 또 ohmynews-a25f47f11f@s0·@s15는 낭독을 그대로 옮긴 구어체 인용이다. 그렇다면 선고 중계 영상이나 법원 공보 자료가 1차 자료 후보가 되는데, 검색 대상에 들어 있지 않다.",
+        "resolution": "서울중앙지법 주요판결 게시판과 대법원 보도자료 게시판을 source.py로 받아 캐시했고(두 곳 모두 이 사건 판결 요지 없음), search_note에 확인 일시와 중계 영상이 자동 수집 대상이 아니라는 점을 적었다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "F5, ai_view.summary, summary.two_min, perspectives V2.open_questions[0]",
+        "issue": "F5와 요약은 '의견 조회·숙고 없이'라고 쓴다. 그런데 F5의 근거로 든 khan-8a7a98b69e#q1은 한 전 총리가 '학계 견해를 확인했을 뿐' 충분히 숙고했다고 볼 정황이 없다는 판단이다. newsis-cc264d4cdf@s17도 '충분히 조회나 숙고하지 않은 채'라고 썼다. 보도마다 표현이 갈리는데 F5는 더 강한 쪽(연합·노컷의 '조회도 하지 않은 채')만 따랐다. V2 open_questions[0]('왜 법제처 공식 의견 조회 같은 절차를 밟지 않았나')도 이 표현을 전제로 한다. V2 지지자는 '법제처를 거쳐 확인했다'고 반박할 수 있다.",
+        "resolution": "F5와 요약을 '충분한 의견 조회·숙고 없이'로 고치고 보도 간 표현 차이를 basis에 적었다. V2 질문은 '법제처·학계 의견을 어디까지 들었나(경향은 학계 견해를 확인했을 뿐이라고 전함)'로 바꿨다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "ai_view.reading_path(order 3), what_would_change_my_mind",
+        "issue": "reading_path는 노컷 기사를 '원문에 가까운 인용'이라고 단정하지만 P1은 not_found다. AI가 스스로 꼽은 편향('긴 인용이 원문에 가깝다')이 그대로 드러난 문장이다. what_would_change_my_mind에는 most_distorted 판정(조선 인물 기사)을 바꿀 조건이 없다.",
+        "resolution": "'원문에 가까운 인용'을 지우고 관찰 표현으로 바꿨다. 가장 벗어난 보도 판정(F5 누락)을 바꿀 조건(판결 요지에서 명문 규정 부재 인정이 부수적 언급으로 확인되는 경우)을 what_would_change_my_mind에 넣었다.",
+        "resolved": true
+      }
+    ],
+    "raw_sha256": "3793ea00498d366c31995e87f6c64875c9b41990a578c146cddc1635ec25d855"
+  },
+  "changelog": [
+    {
+      "at": "2026-12-04T19:40:00+09:00",
+      "run_id": "20261130-1723",
+      "summary": "사건 분석 초안 작성(리허설 실행)"
+    },
+    {
+      "at": "2026-12-04T22:58:07+09:00",
+      "run_id": "20261130-1723",
+      "summary": "비평가 검토 21건 반영(발행 시각 수집 버그 수정, 인용 차이·출처 균형 같은 잣대, 인물 기사 선정 철회, 오마이뉴스 추가)"
+    }
+  ],
+  "derived": {
+    "computed_at": "2026-12-04T23:02:35+09:00",
+    "outlets_covering": [
+      "chosun",
+      "dailian",
+      "donga",
+      "hani",
+      "hankookilbo",
+      "hankyung",
+      "ichannela",
+      "joongang",
+      "jtbc",
+      "khan",
+      "kmib",
+      "mbn",
+      "mk",
+      "newsis",
+      "nocutnews",
+      "ohmynews",
+      "sbs",
+      "sedaily",
+      "segye",
+      "seoul",
+      "tvchosun",
+      "yna",
+      "ytn"
+    ],
+    "coverage_by_outlet": {
+      "F1": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F2": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F3": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F4": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F5": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "high"
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "high"
+        },
+        "ohmynews": {
+          "status": "omitted",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": "high"
+        }
+      },
+      "F6": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F7": {
+        "yna": {
+          "status": "different",
+          "article_id": "yna-94ee79ccbd",
+          "note": "당정대 회동 참석자들의 '묵시적 합의' 판단만 전하고 수첩은 쓰지 않았다.",
+          "significance": null
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "medium"
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "medium"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "different",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": "당정대 회동을 판단 근거로 전했지만 수첩은 쓰지 않았다.",
+          "significance": null
+        }
+      },
+      "F8": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F9": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "low"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F10": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": "'극복'으로 옮겼다.",
+          "significance": null
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "medium"
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": "'단죄'로 옮겼다(매일경제와 문구가 같다).",
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "medium"
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": "'극복'으로 옮겼다.",
+          "significance": null
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": "'단죄'로 옮겼다(중앙일보와 문구가 같다).",
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": "'극복'으로, 낭독을 구어체('~있습니다')로 옮겼다.",
+          "significance": null
+        }
+      },
+      "F12": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "low"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "omitted",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F14": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": null
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F15": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "low"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F16": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "medium"
+        },
+        "nocutnews": {
+          "status": "reported",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": null
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F17": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "low"
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "omitted",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F18": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "omitted",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F19": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "low"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F20": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "medium"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "medium"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "medium"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F21": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": "medium"
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "medium"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "medium"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "medium"
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F22": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "omitted",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "low"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "low"
+        },
+        "mk": {
+          "status": "omitted",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": "low"
+        },
+        "ohmynews": {
+          "status": "omitted",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F23": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-94ee79ccbd",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-21376a712b",
+          "note": null,
+          "significance": null
+        },
+        "joongang": {
+          "status": "reported",
+          "article_id": "joongang-61c084fe24",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-8a7a98b69e",
+          "note": null,
+          "significance": "medium"
+        },
+        "nocutnews": {
+          "status": "omitted",
+          "article_id": "nocutnews-9961a5de96",
+          "note": null,
+          "significance": "medium"
+        },
+        "mk": {
+          "status": "reported",
+          "article_id": "mk-79b3b1dc6b",
+          "note": null,
+          "significance": null
+        },
+        "ohmynews": {
+          "status": "reported",
+          "article_id": "ohmynews-a25f47f11f",
+          "note": null,
+          "significance": null
+        }
+      }
+    },
+    "blindspot": {
+      "not_covered": [],
+      "collection_unavailable": [],
+      "collection_gap": [
+        "munhwa",
+        "news1",
+        "pressian",
+        "newstapa"
+      ],
+      "window": [
+        "2026-11-30T00:04:00+09:00",
+        "2026-12-01T00:04:00+09:00"
+      ],
+      "skew": null,
+      "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
+    },
+    "lean_distribution": {
+      "unknown": 23
+    },
+    "headlines": [
+      {
+        "article_id": "ytn-e9edf775ad",
+        "outlet_id": "ytn",
+        "title": "한덕수 전 총리 '헌법재판관 미임명' 오늘 1심 선고",
+        "published_at": "2026-11-30T00:04:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sedaily-25292fff47",
+        "outlet_id": "sedaily",
+        "title": "‘헌법재판관 미임명’ 한덕수, 오늘 1심 선고… 특검 징역 5년 구형",
+        "published_at": "2026-11-30T05:30:05+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-f7ad35407d",
+        "outlet_id": "ytn",
+        "title": "'헌법재판관 미임명' 한덕수 오늘 1심 선고...'단전·단수' 전 소방 지휘부도",
+        "published_at": "2026-11-30T13:51:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-41ae633cb7",
+        "outlet_id": "yna",
+        "title": "[1보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:19:09+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankyung-51748fa922",
+        "outlet_id": "hankyung",
+        "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:20:23+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sedaily-491f78373b",
+        "outlet_id": "sedaily",
+        "title": "한덕수, ‘헌법재판관 미임명’ 1심 징역 3년",
+        "published_at": "2026-11-30T15:20:34+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "khan-8a7a98b69e",
+        "outlet_id": "khan",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
+        "published_at": "2026-11-30T15:21:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-adfead83b0",
+        "outlet_id": "yna",
+        "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+        "published_at": "2026-11-30T15:21:32+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "chosun-21376a712b",
+        "outlet_id": "chosun",
+        "title": "‘헌법재판관 미임명’ 한덕수 전 총리 1심서 징역 3년",
+        "published_at": "2026-11-30T15:21:38+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "dailian-1139e72502",
+        "outlet_id": "dailian",
+        "title": "[속보] 한덕수 '헌법재판관 미임명' 1심서 징역 3년 실형",
+        "published_at": "2026-11-30T15:21:49+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "jtbc-d76a0b73d2",
+        "outlet_id": "jtbc",
+        "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년…'언론사 단전·단수' 허석곤 무죄",
+        "published_at": "2026-11-30T15:22:06+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "joongang-7ed904d7c6",
+        "outlet_id": "joongang",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:22:23+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "kmib-f49e5f4f81",
+        "outlet_id": "kmib",
+        "title": "‘헌법재판관 미임명’ 한덕수, 1심 징역 3년⋯“尹 임기 중단 막으려했다”",
+        "published_at": "2026-11-30T15:22:57+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ichannela-273f01853a",
+        "outlet_id": "ichannela",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:23:39+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankyung-1bca4fa369",
+        "outlet_id": "hankyung",
+        "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+        "published_at": "2026-11-30T15:23:50+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "seoul-6a82bf9a59",
+        "outlet_id": "seoul",
+        "title": "[속보]‘헌법재판관 미임명’ 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:24:13+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "chosun-6701929b71",
+        "outlet_id": "chosun",
+        "title": "‘헌법재판관 미임명’ 한덕수에 징역 3년 선고한 이진관 부장판사는 누구",
+        "published_at": "2026-11-30T15:24:54+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mbn-b5bfdf335a",
+        "outlet_id": "mbn",
+        "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:25:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-639b3f3cc1",
+        "outlet_id": "ytn",
+        "title": "[속보] '헌법재판관 미임명' 한덕수 1심서 징역 3년 선고",
+        "published_at": "2026-11-30T15:26:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankookilbo-184476cc68",
+        "outlet_id": "hankookilbo",
+        "title": "'헌법재판관 미임명·졸속 지명' 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:26:38+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-4f4086dd1d",
+        "outlet_id": "yna",
+        "title": "[2보] '헌법재판관 미임명' 한덕수 1심 징역3년 선고…\"내란극복 막아\"",
+        "published_at": "2026-11-30T15:30:01+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "tvchosun-e3a01704ee",
+        "outlet_id": "tvchosun",
+        "title": "[속보] '헌법재판관 미임명' 한덕수 1심 징역 3년",
+        "published_at": "2026-11-30T15:36:45+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-00eb30102b",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현 징역 2년",
+        "published_at": "2026-11-30T15:39:17+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sbs-7ef382083c",
+        "outlet_id": "sbs",
+        "title": "[속보] '헌법재판관 미임명' 정진석·김주현 1심 징역 2년 실형",
+        "published_at": "2026-11-30T15:42:31+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-c13ae60bae",
+        "outlet_id": "ytn",
+        "title": "'헌법재판관 미임명' 한덕수 1심서 징역 3년 선고",
+        "published_at": "2026-11-30T15:45:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "segye-7382f5750c",
+        "outlet_id": "segye",
+        "title": "[속보] ‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:46:35+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mbn-2b4753b3b3",
+        "outlet_id": "mbn",
+        "title": "'헌법재판관 미임명' 한덕수, 1심서 징역 3년",
+        "published_at": "2026-11-30T15:48:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-ec5dfbdbdd",
+        "outlet_id": "ytn",
+        "title": "'헌법재판관 미임명' 한덕수, 1심 징역 3년 선고...'언론사 단전·단수' 전 소방 지휘부 무죄",
+        "published_at": "2026-11-30T15:50:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "dailian-d9c6408851",
+        "outlet_id": "dailian",
+        "title": "한덕수 전 총리 '헌법재판관 미임명' 1심서 징역 3년 실형 선고",
+        "published_at": "2026-11-30T15:50:43+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sbs-48a8f84ff1",
+        "outlet_id": "sbs",
+        "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+        "published_at": "2026-11-30T15:54:21+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-ecf049a146",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년 선고",
+        "published_at": "2026-11-30T15:58:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "nocutnews-9961a5de96",
+        "outlet_id": "nocutnews",
+        "title": "'헌법재판관 미임명' 한덕수 징역 3년…\"내란극복 늦어져 현재도 혼란\"",
+        "published_at": "2026-11-30T16:23:02+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-94ee79ccbd",
+        "outlet_id": "yna",
+        "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합)",
+        "published_at": "2026-11-30T16:33:29+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "joongang-61c084fe24",
+        "outlet_id": "joongang",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석 징역 2년",
+        "published_at": "2026-11-30T16:46:06+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ohmynews-a25f47f11f",
+        "outlet_id": "ohmynews",
+        "title": "한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" 직격",
+        "published_at": "2026-11-30T17:04:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-9168378b90",
+        "outlet_id": "donga",
+        "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…정진석·김주현도 징역 2년",
+        "published_at": "2026-11-30T17:08:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sbs-f30adf84b6",
+        "outlet_id": "sbs",
+        "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+        "published_at": "2026-11-30T17:13:02+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hani-a43693d577",
+        "outlet_id": "hani",
+        "title": "한덕수 ‘헌법재판관 미임명’ 1심 징역 3년 선고",
+        "published_at": "2026-11-30T17:23:58+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "newsis-cc264d4cdf",
+        "outlet_id": "newsis",
+        "title": "한덕수 '헌법재판관 미임명' 1심 징역 3년…\"정치 분열 심화시켜\"(종합)",
+        "published_at": "2026-11-30T17:26:28+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mk-79b3b1dc6b",
+        "outlet_id": "mk",
+        "title": "'헌법재판관 임명 거부' 한덕수 실형",
+        "published_at": "2026-11-30T17:29:55+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankookilbo-0d4926a470",
+        "outlet_id": "hankookilbo",
+        "title": "'헌법재판관 미임명' 한덕수 전 총리 1심서 징역 3년",
+        "published_at": "2026-11-30T17:41:25+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      }
+    ],
+    "articles": {
+      "yna-94ee79ccbd": {
+        "sentence_stats": {
+          "fact": 12,
+          "claim": 18,
+          "interpretation": 0,
+          "opinion": 0,
+          "other": 1,
+          "body": 30
+        },
+        "source_balance": {
+          "total_sentences": 19,
+          "by_stance": {
+            "V1": 19
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      },
+      "chosun-21376a712b": {
+        "sentence_stats": {
+          "fact": 11,
+          "claim": 12,
+          "interpretation": 0,
+          "opinion": 0,
+          "other": 0,
+          "body": 23
+        },
+        "source_balance": {
+          "total_sentences": 13,
+          "by_stance": {
+            "V1": 12,
+            "V2": 1
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      },
+      "joongang-61c084fe24": {
+        "sentence_stats": {
+          "fact": 12,
+          "claim": 17,
+          "interpretation": 0,
+          "opinion": 0,
+          "other": 0,
+          "body": 29
+        },
+        "source_balance": {
+          "total_sentences": 18,
+          "by_stance": {
+            "V1": 17,
+            "V2": 1
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 18
+      },
+      "khan-8a7a98b69e": {
+        "sentence_stats": {
+          "fact": 11,
+          "claim": 11,
+          "interpretation": 1,
+          "opinion": 0,
+          "other": 0,
+          "body": 23
+        },
+        "source_balance": {
+          "total_sentences": 13,
+          "by_stance": {
+            "V1": 12,
+            "V2": 1
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      },
+      "nocutnews-9961a5de96": {
+        "sentence_stats": {
+          "fact": 13,
+          "claim": 13,
+          "interpretation": 1,
+          "opinion": 0,
+          "other": 1,
+          "body": 27
+        },
+        "source_balance": {
+          "total_sentences": 14,
+          "by_stance": {
+            "V1": 14
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      },
+      "mk-79b3b1dc6b": {
+        "sentence_stats": {
+          "fact": 5,
+          "claim": 3,
+          "interpretation": 0,
+          "opinion": 0,
+          "other": 1,
+          "body": 8
+        },
+        "source_balance": {
+          "total_sentences": 4,
+          "by_stance": {
+            "V1": 4
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 16
+      },
+      "ohmynews-a25f47f11f": {
+        "sentence_stats": {
+          "fact": 17,
+          "claim": 38,
+          "interpretation": 7,
+          "opinion": 0,
+          "other": 2,
+          "body": 62
+        },
+        "source_balance": {
+          "total_sentences": 43,
+          "by_stance": {
+            "V1": 40,
+            "V2": 2,
+            "unclear": 1
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      }
+    },
+    "fact_status_counts": {
+      "confirmed": 12,
+      "disputed": 1,
+      "unverified": 8
+    }
+  },
+  "validation": {
+    "passed": true,
+    "at": "2026-12-04T22:58:12+09:00",
+    "validator_version": "2.0.0",
+    "content_sha256": "56cdc2ad6a9d0105fbb5f9fa509eec611cba4fa98f1a14f3bb91a6c5a42cf05c",
+    "errors": [],
+    "warnings": [
+      "yna-94ee79ccbd#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "yna-94ee79ccbd#q2: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "chosun-21376a712b#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "joongang-61c084fe24#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "nocutnews-9961a5de96#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "mk-79b3b1dc6b#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인"
+    ],
+    "stats": {
+      "facts": 21,
+      "articles": 7,
+      "related": 34,
+      "primary_sources": 1,
+      "quotes": 13
+    }
+  }
+}

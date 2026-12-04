@@ -7,6 +7,7 @@ import "@fontsource/ibm-plex-mono/400.css";
 import "../styles/global.css";
 import Settings from "../islands/Settings.tsx";
 import DietRecorder from "../islands/DietRecorder.tsx";
+import { manifest } from "../lib/data";
 
 interface Props {
   title: string;
@@ -15,6 +16,7 @@ interface Props {
   pagefind?: boolean;
 }
 const { title, description = "같은 사건을 여러 언론사가 어떻게 다르게 보도했는지 해부합니다. 사실·주장·해석을 구분하고 빠진 사실과 프레이밍을 근거와 함께 보여줍니다.", current = "", pagefind = false } = Astro.props;
+const devBuild = manifest().live === false;
 const base = import.meta.env.BASE_URL;
 const u = (p: string) => `${base}${p}`.replace(/\/{2,}/g, "/");
 const nav = [
@@ -48,6 +50,7 @@ const nav = [
   </head>
   <body>
     <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    {devBuild && <div class="dev-banner" role="note">개발 빌드: 이 사이트는 기사 원문 재검증(실시간 검증)을 끈 채 만들어졌습니다. 공개 배포본이 아닙니다.</div>}
     <header class="masthead">
       <div class="shell">
         <div class="masthead-row">

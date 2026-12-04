@@ -283,6 +283,8 @@ hr {
 /* 섹션: 왼쪽 여백에 번호·제목(교정쇄의 난외 표기). 넓은 화면에서만 2열 */
 .sheet-section {
   display: grid;
+  /* 암시적 열(auto)은 넓은 표의 최소 너비만큼 늘어나 화면 밖으로 넘친다. 0까지 줄 수 있게 해야 표가 제 상자 안에서 가로 스크롤된다 */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3) var(--space-6);
   padding-block: var(--space-6);
   border-top: 1px solid var(--rule);
@@ -676,6 +678,8 @@ label {
 
 /* 표: 모바일에서 가로 스크롤 + 첫 열 고정 */
 .table-wrap {
+  /* 안쪽의 화면 낭독용 글자(position:absolute)가 이 상자를 기준으로 잘리게 한다. 아니면 페이지 전체가 가로로 넘친다 */
+  position: relative;
   overflow-x: auto;
   border: 1px solid var(--rule);
   -webkit-overflow-scrolling: touch;
@@ -793,6 +797,7 @@ thead th {
   border-bottom: 1px solid var(--rule);
 }
 .toc ol {
+  position: relative;
   display: flex;
   gap: var(--space-4);
   overflow-x: auto;
@@ -1119,4 +1124,14 @@ thead th {
   table.quality td.reason {
     grid-column: 1 / -1;
   }
+}
+
+/* 개발 빌드 표시(실시간 재검증을 끈 빌드) */
+.dev-banner {
+  background: var(--warn-bg, color-mix(in oklch, var(--paper) 70%, oklch(0.85 0.12 85)));
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--step--1);
+  padding: 0.5rem 1rem;
+  text-align: center;
 }

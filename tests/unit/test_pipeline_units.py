@@ -197,3 +197,34 @@ def test_merge_queue_prefers_progressed_status():
     m = publish.merge_queue(ours, theirs)
     assert [r["url"] for r in m["requests"]] == ["https://a", "https://b"]
     assert m["requests"][0]["status"] == "done"
+
+
+def test_page_time_prefers_arc_first_publish_over_created():
+    import fetch
+    html = ('<meta property="article:published_time" content="2026-11-30T04:42:21.344Z"/>'
+            '<script>Fusion.globalContent={"created_date":"2026-11-30T04:42:21.344Z","first_publish_date":"2026-11-30T06:24:54.147Z"}</script>')
+    assert fetch.page_published_time(html) == "2026-11-30T15:24:54+09:00"
+
+
+def test_page_time_ignores_far_first_publish_and_plain_pages():
+    import fetch
+    far = ('<meta property="article:published_time" content="2026-11-30T04:42:21Z"/>'
+           '<script>{"first_publish_date":"2026-12-09T06:24:54Z"}</script>')
+    assert fetch.page_published_time(far) == "2026-11-30T13:42:21+09:00"
+    plain = '<meta property="article:published_time" content="2026-11-30T15:21:00+09:00"/>'
+    assert fetch.page_published_time(plain) == "2026-11-30T15:21:00+09:00"
+
+
+def test_mask_text_latin_names_need_word_boundaries():
+    import fetch
+    assert fetch.mask_text("트럼프 대통령은 APEC 정상회의에서") == "트럼프 대통령은 APEC 정상회의에서"
+    assert "[언론사]" in fetch.mask_text("AP통신에 따르면")
+    assert fetch.mask_text("BBC는 보도했다").startswith("[언론사]")
+
+
+def test_mask_text_removes_name_before_outlet_byline():
+    import fetch
+    out = fetch.mask_text("김형규/뉴스1 기자")
+    assert "김형규" not in out
+    assert "김형규" not in fetch.mask_text("[김형규/기자] 보도")
+    assert fetch.mask_text("KBS 뉴스") == "[언론사] 뉴스"

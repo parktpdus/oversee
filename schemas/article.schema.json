@@ -92,7 +92,9 @@
             "text_access_blocked",
             "low_substance",
             "later_update",
-            "international_outlet"
+            "international_outlet",
+            "pre_event",
+            "not_selected"
           ]
         }
       }

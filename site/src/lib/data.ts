@@ -54,7 +54,7 @@ export type OutletIndexEntry = {
 
 let _events: Ev[] | null = null;
 
-export function manifest(): { publishable: string[]; excluded: Record<string, string[]>; generated_at?: string } {
+export function manifest(): { publishable: string[]; excluded: Record<string, string[]>; generated_at?: string; live?: boolean } {
   return readJSON(path.join(process.cwd(), "src", "generated", "manifest.json"), { publishable: [], excluded: {} });
 }
 

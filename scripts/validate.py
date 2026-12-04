@@ -59,6 +59,29 @@ STRONG_HEADLINE = {"stronger", "weaker", "different", "quote_shield"}
 LETTER = {"fact": "F", "claim": "C", "interpretation": "I", "opinion": "O"}
 REF_RE = re.compile(r"^(F\d+|P\d+(?:#e\d+)?|([a-z][a-z0-9]{1,20}-[0-9a-f]{10})(?:#q(\d)|@s(\d+)|#(h))?)$")
 JOURNALIST_RE = re.compile(r"[가-힣]{2,4}\s?기자(?!단|회|협회|실|들|간|층|석|직)|기자\s[가-힣]{2,4}(?=\s|$|[.,])")
+# '기자'라는 일반 명사를 쓴 문장(기자 해석, 현장 기자, 문장들과 기자)을 이름으로 보지 않기 위한 예외
+_NOT_NAME_BEFORE = {"언론사", "현장", "취재", "출입", "사진", "영상", "담당", "해당", "소속", "여러", "외신", "방송", "신문", "통신사", "전문", "경제", "정치", "사회",
+                    "함께", "자신", "모든", "다른", "일부", "현직", "전직", "같은", "이번", "당시", "국내", "해외", "기사"}
+_NOT_NAME_AFTER = re.compile(r"^(자신|개인|본인|해석|판단|이름|실명|평가|견해|의견|전망|추정|문장|스스로|입장|시각|관점|표현|설명|서술)")
+_PARTICLE_END = re.compile(r"(과|와|의|을|를|에|로|는|며|면|도|서|께)$")
+
+
+_NAME_BEFORE_RE = re.compile(r"([가-힣]{2,4})\s?기자(?!단|회|협회|실|들|간|층|석|직)")
+_NAME_AFTER_RE = re.compile(r"기자\s([가-힣]{2,4})(?=\s|$|[.,])")
+
+
+def journalist_name_hit(text: str) -> str | None:
+    """분석 본문에서 기자 이름으로 보이는 첫 표현('홍길동 기자', '기자 홍길동').
+    '기자 해석', '현장 기자', '문장들과 기자'처럼 일반 명사로 쓴 것은 건너뛴다. 두 형태를 따로 찾아 겹친 경우도 놓치지 않는다."""
+    for m in _NAME_BEFORE_RE.finditer(text):
+        before, after = m.group(1), text[m.end():].lstrip()
+        if before in _NOT_NAME_BEFORE or _PARTICLE_END.search(before) or _NOT_NAME_AFTER.match(after):
+            continue
+        return m.group(0)
+    for m in _NAME_AFTER_RE.finditer(text):
+        if not _NOT_NAME_AFTER.match(m.group(1)):
+            return m.group(0)
+    return None
 HEDGE_RE = re.compile(r"추정|추측|가능성이\s?있|가능성도\s?있|가능성을|보인다|보일\s?수|짐작|아닐까|일\s?수\s?있|수도\s?있|것으로\s?보")
 CERTAIN_RE = re.compile(r"확실|분명히|틀림없|다른\s?가능성(?:은|이)\s?없|명백|단정할\s?수\s?있|의심의\s?여지")
 
@@ -201,6 +224,20 @@ def index_titles() -> dict[str, str]:
     return out
 
 
+def index_times() -> dict[str, str]:
+    """기사 ID → 수집 인덱스(피드)의 발행 시각"""
+    out = {}
+    for f in sorted(ARTICLE_INDEX_DIR.glob("*.json")):
+        idx = load_json(f, {})
+        cols = idx.get("cols") or []
+        if "published_at" not in cols:
+            continue
+        k = cols.index("published_at")
+        for row in idx.get("rows", []):
+            out[row[0]] = row[k]
+    return out
+
+
 def is_news_url(url: str) -> bool:
     from source import is_news_domain
 
@@ -261,6 +298,14 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         elif not ok_titles and not ci:
             recent = parse_dt(event["created_at"]) >= now_kst() - timedelta(days=40)
             (errs if recent else warns).append(f"{a['id']}: 제목을 대조할 수집 메타데이터(인덱스·캐시)가 없다 — 수집한 기사만 넣는다")
+
+    # 발행 시각: 페이지 시각이 피드 시각보다 30분 넘게 이르면 작성 시작 시각(Arc CMS created_date 등)을 읽었을 수 있다.
+    # 이 값이 틀리면 not_yet·타임라인 판정이 기사에 유리하게 틀어진다.
+    itimes = index_times()
+    for a in event["articles"]:
+        t = itimes.get(a["id"])
+        if t and parse_dt(a["published_at"]) < parse_dt(t) - timedelta(minutes=30):
+            warns.append(f"{a['id']}: published_at({a['published_at']})이 피드 시각({t})보다 30분 넘게 이르다 — 페이지의 작성 시작 시각을 읽었을 수 있다. 기사 내용이 다루는 사건 시각과 대조하라")
 
     # 기사 원문(캐시)과 인용·문장 수
     sentence_count: dict[str, int | None] = {}
@@ -401,6 +446,30 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         if re.search(r"(^|/)(evidence|basis|first_known_evidence)/\d+$", p) or p.endswith("/origin") or p.endswith("article_ref") or p.endswith("source_ref"):
             check_ref(s, p)
 
+    # 통신 받아쓰기(wire_rewrite)는 받아쓴 통신 기사가 다룬 사실에서는 독립 출처가 아니다.
+    # 그 통신 기사에 없는 사실(자체 취재분)에서만 센다. 근거 통신 기사를 특정할 수 없으면 세지 않는다.
+    def wire_bases(a: dict) -> set[str]:
+        return set(re.findall(r"[a-z][a-z0-9]{1,20}-[0-9a-f]{10}", a.get("wire_basis") or "")) - {a["id"]}
+
+    for a in event["articles"]:
+        if a.get("genre") == "wire_rewrite":
+            if not a.get("wire_basis"):
+                errs.append(f"{a['id']}: wire_rewrite면 wire_basis(받아쓴 통신 기사 ID와 근거)가 필요하다(PLAYBOOK 3.2)")
+            elif not (wire_bases(a) & set(arts)):
+                warns.append(f"{a['id']}: wire_basis에 심층 분석한 통신 기사 ID가 없다 — 이 기사는 어떤 사실에서도 독립 출처로 세지 않는다")
+
+    def counts_independent(a: dict, fid: str) -> bool:
+        if a.get("genre") != "wire_rewrite":
+            return True
+        bases = wire_bases(a) & set(arts)
+        if not bases:
+            return False
+        for b in bases:
+            st = next((c["status"] for c in arts[b]["coverage"] if c["fact_id"] == fid), None)
+            if st in ("reported", "different"):
+                return False
+        return True
+
     # 사실
     retrieved_with_excerpt = {pid for pid, p in psrc.items() if p["status"] == "retrieved" and p.get("excerpts")}
     for f in event["facts"]:
@@ -416,7 +485,7 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
                 errs.append(f"{w}: traced=true면 origin은 직접 확인한 1차 자료(P#, 발췌 포함)여야 한다(기사는 원 출처가 아니다)")
         if f["status"] == "confirmed":
             prim = any(rf.startswith("P") and rf.split("#")[0] in retrieved_with_excerpt for rf in f["evidence"])
-            outlets_ok = {arts[a]["outlet_id"] for a in ref_articles(f["evidence"]) if a in arts and arts[a].get("genre") != "wire_rewrite"}
+            outlets_ok = {arts[a]["outlet_id"] for a in ref_articles(f["evidence"]) if a in arts and counts_independent(arts[a], f["id"])}
             if not prim and (len(outlets_ok) < 2 or (f.get("independent_sources") or 0) < 2):
                 errs.append(f"{w}: confirmed는 직접 확인한 1차 자료(P#, 발췌 포함) 근거, 또는 서로 다른 언론사(통신 전재 제외) 기사 2곳 이상의 근거와 independent_sources≥2가 필요하다")
         if f.get("first_known_at") and not f.get("first_known_evidence"):
@@ -525,7 +594,7 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         for j in av["media_take"][key]:
             if j["article_id"] not in arts:
                 errs.append(f"ai_view.media_take.{key}: 심층 분석한 기사가 아니다 {j['article_id']}")
-    n_sent = len(re.findall(r"[.!?。]", av["summary"]))
+    n_sent = len(re.findall(r"(?<!\d)[.!?。](?!\d)", av["summary"]))
     if n_sent < 2 or n_sent > 7:
         warns.append(f"ai_view.summary 문장 수 {n_sent}(3~5문장 권장)")
     for i, sp in enumerate(av.get("intent_speculation") or []):
@@ -567,9 +636,9 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
             errs.append(f"금지 표현 [{p}]: {bad} → 관찰 가능한 표현으로(PLAYBOOK 3.16). 누군가의 말이면 따옴표로 묶고 '~라고 주장' 처럼 주체를 밝혀라")
         if warn:
             warns.append(f"강한 평가 표현 [{p}]: {warn}")
-        m = JOURNALIST_RE.search(_QUOTED.sub(" ", s))
+        m = journalist_name_hit(_QUOTED.sub(" ", s))
         if m:
-            warns.append(f"기자 이름으로 보이는 표현 [{p}]: «{m.group(0)}» — 기자 개인을 분석 본문에 쓰지 않는다")
+            warns.append(f"기자 이름으로 보이는 표현 [{p}]: «{m}» — 기자 개인을 분석 본문에 쓰지 않는다")
 
     # 전문 유출: 실행 중 캐시의 모든 기사 원문과 대조
     texts = {} if ci else all_cached_texts()

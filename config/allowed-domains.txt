@@ -14,6 +14,7 @@ chosun.com
 dailian.co.kr
 dart.fss.or.kr
 data.go.kr
+data.kbland.kr
 *.donga.com
 donga.com
 ecos.bok.or.kr
@@ -41,6 +42,8 @@ joongang.co.kr
 jtbc.co.kr
 justice21.org
 kantei.go.jp
+kbfg.com
+kbland.kr
 kci.go.kr
 kdi.re.kr
 *.khan.co.kr
@@ -62,6 +65,7 @@ mbn.co.kr
 *.mk.co.kr
 mk.co.kr
 mofa.go.jp
+molit.go.kr
 *.munhwa.com
 munhwa.com
 nars.go.kr
@@ -89,9 +93,12 @@ portal.scourt.go.kr
 press.un.org
 *.pressian.com
 pressian.com
+r-one.co.kr
+reb.or.kr
 rebuildingkoreaparty.kr
 record.assembly.go.kr
 reformparty.kr
+rt.molit.go.kr
 *.sbs.co.kr
 sbs.co.kr
 scourt.go.kr
@@ -123,6 +130,7 @@ www.imf.org
 www.jinboparty.com
 www.justice21.org
 www.kantei.go.jp
+www.kbfg.com
 www.kci.go.kr
 www.kdi.re.kr
 www.kiep.go.kr
@@ -140,6 +148,8 @@ www.nec.go.kr
 www.nesdc.go.kr
 www.oecd.org
 www.peoplepowerparty.kr
+www.r-one.co.kr
+www.reb.or.kr
 www.rebuildingkoreaparty.kr
 www.reformparty.kr
 www.scourt.go.kr

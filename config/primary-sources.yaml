@@ -61,6 +61,24 @@ sources:
     domains: [kosis.kr, www.kosis.kr]
     how_to_find: "통계표 원자료. 기준 시점·단위·계절조정 여부를 반드시 확인한다."
 
+  - id: reb
+    name: 한국부동산원(주간·월간 주택가격동향, 국가승인통계)
+    type: statistics
+    domains: [www.reb.or.kr, reb.or.kr, www.r-one.co.kr]
+    how_to_find: "보도자료 게시판(알림마당 > 보도자료)의 '주간아파트가격동향(YYYYMMDD기준)'. 첨부 PDF가 자동 수집기에 막히면 status: inaccessible."
+
+  - id: kb_land
+    name: KB부동산 주택가격동향(KB국민은행)
+    type: statistics
+    domains: [kbland.kr, data.kbland.kr, www.kbfg.com]
+    how_to_find: "월간·주간 KB주택가격동향. 데이터 포털이 스크립트 기반이라 자동 확인이 어려울 수 있다."
+
+  - id: molit_rt
+    name: 국토교통부 실거래가 공개시스템
+    type: statistics
+    domains: [rt.molit.go.kr]
+    how_to_find: "단지별 실거래가. '수십억 하락' 같은 개별 거래 주장을 확인한다."
+
   - id: bok
     name: 한국은행·ECOS
     type: statistics

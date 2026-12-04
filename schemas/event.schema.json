@@ -760,10 +760,11 @@
             },
             "most_distorted": {
               "type": "array",
-              "minItems": 1,
+              "minItems": 0,
               "items": {
                 "$ref": "#/$defs/ArticleJudgement"
-              }
+              },
+              "description": "크게 벗어난 보도가 없으면 빈 배열로 두고 overall에 그렇게 쓴다(PLAYBOOK 5)"
             }
           }
         },
@@ -906,12 +907,13 @@
               "target": {
                 "type": "string",
                 "minLength": 1,
-                "maxLength": 120
+                "maxLength": 200
               },
               "issue": {
                 "type": "string",
                 "minLength": 6,
-                "maxLength": 600
+                "maxLength": 1200,
+                "description": "비평가 원본 지적을 그대로 옮긴다(글자 수 제한은 원본을 자르지 않도록 넉넉히 둔다)"
               },
               "resolution": {
                 "type": "string",

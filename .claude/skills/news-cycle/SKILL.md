@@ -81,6 +81,8 @@ python scripts/validate.py --write
 
 실패한 사건은 자동으로 `needs_review`가 된다. 고칠 수 있으면 고치고 다시 돌린다. 못 고치면 `pending.json`에 남는다.
 
+검증을 통과한 사건이 생겼으면 `python scripts/aggregate.py`를 한 번 더 돌린다. 집계는 검증 스탬프가 있는 사건만 공개 인덱스와 언론사 관측에 넣기 때문이다(`publish.py`도 푸시 직전에 다시 집계한다).
+
 ## 8. 실행 기록과 푸시
 
 `.cache/run-notes.json`을 쓴다. 형식은 `python scripts/runlog.py --help`에 있다. 다음 항목을 적는다.

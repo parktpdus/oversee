@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130-1723",
+  "started_at": "2026-11-30T17:23:57+09:00",
+  "finished_at": "2026-12-04T22:58:41+09:00",
+  "trigger": "rehearsal",
+  "mode": "normal",
+  "agent": {
+    "model": "claude-opus-5-5",
+    "environment": "local"
+  },
+  "doctor": {
+    "ok": true,
+    "reachable_outlets": 31,
+    "blocked": []
+  },
+  "collected": {
+    "new_articles": 150,
+    "by_outlet": {
+      "chosun": 14,
+      "joongang": 1,
+      "donga": 2,
+      "hani": 2,
+      "khan": 1,
+      "hankookilbo": 7,
+      "kmib": 6,
+      "seoul": 2,
+      "segye": 6,
+      "munhwa": 0,
+      "mk": 36,
+      "hankyung": 19,
+      "sedaily": 12,
+      "sbs": 1,
+      "jtbc": 4,
+      "ytn": 0,
+      "tvchosun": 2,
+      "ichannela": 0,
+      "mbn": 0,
+      "yna": 14,
+      "newsis": 9,
+      "news1": 9,
+      "ohmynews": 2,
+      "pressian": 0,
+      "nocutnews": 0,
+      "dailian": 0,
+      "newstapa": 0,
+      "bbc": 0,
+      "nyt": 0,
+      "japantimes": 1,
+      "guardian": 0
+    }
+  },
+  "processed": [
+    {
+      "kind": "new_event",
+      "event_id": "20261129-president-housing-remarks",
+      "result": "published",
+      "notes": "리허설. 비평가 지적 21건(blocker 5) 반영 후 게시"
+    },
+    {
+      "kind": "new_event",
+      "event_id": "20261130-han-duck-soo-justice-appointment-verdict",
+      "result": "published",
+      "notes": "리허설. 비평가 지적 21건(blocker 3) 반영. 조선일보 페이지 시각 수집 버그 수정"
+    },
+    {
+      "kind": "new_event",
+      "event_id": "20261130-kim-jong-un-china-state-visit",
+      "result": "published",
+      "notes": "리허설. 비평가 지적 22건(blocker 3) 반영. 1차 자료 3건·기사 2건 추가"
+    }
+  ],
+  "skipped": [
+    {
+      "what": "그 밖의 11월 29~30일 사건 후보",
+      "reason": "리허설 실행이라 공공성 높은 3건만 처리"
+    }
+  ],
+  "pending_next": [],
+  "validation": {
+    "passed": 3,
+    "failed": 0,
+    "failed_events": []
+  },
+  "review": {
+    "mode": "subagent",
+    "blockers_found": 11,
+    "blockers_resolved": 11
+  },
+  "push": {
+    "branch": "main",
+    "ok": true,
+    "note": "publish.py가 실제 푸시 경로로 갱신한다"
+  },
+  "notes": [
+    "본문 자동 접근 불가: 한겨레·한국일보·MBN·BBC·NYT·가디언·재팬타임스(제목만 비교)",
+    "1차 자료 접근 불가: 한국부동산원 첨부 PDF(HTTP 400), KB부동산 데이터 포털(스크립트), 조선중앙통신, 청와대 브리핑 목록(스크립트)",
+    "수집기 버그 수정: Arc CMS 페이지의 article:published_time은 작성 시각이라 first_publish_date를 먼저 쓴다",
+    "방법론 보정: PLAYBOOK 3.2·3.3·3.10·3.11·3.13·3.15·5·6.2·6.3, DECISIONS D-015"
+  ]
+}

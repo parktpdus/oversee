@@ -1,0 +1,4262 @@
+{
+  "schema_version": 1,
+  "id": "20261129-president-housing-remarks",
+  "status": "published",
+  "title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
+  "topic": "economy",
+  "tags": [
+    "부동산",
+    "집값",
+    "통계",
+    "공공매입"
+  ],
+  "scope": "domestic",
+  "created_at": "2026-12-04T19:30:00+09:00",
+  "updated_at": "2026-12-04T22:58:07+09:00",
+  "event_period": {
+    "start": "2026-11-29"
+  },
+  "summary": {
+    "ten_sec": "이재명 대통령이 '핵심 지역' 집값이 '놀라울 정도로 많이' 떨어지고 있다고 말하고, 집값이 크게 떨어지면 공공이 주택을 사들이는 방안을 내부적으로 검토하게 했다고 밝혔다.",
+    "two_min": "이 대통령은 11월 29일 출입기자단과의 산행 행사 중 질의응답에서 핵심 지역 집값이 '놀라울 정도로 많이' 떨어지고 있고 '쉬쉬하고 있을 뿐 수십억씩 떨어진다'고 말했다. 매물 증가·거래 감소·연체·경매 지표를 근거로 들었고, 집값이 크게 떨어지면 공공이 주택을 사들여 매입 임대를 늘리는 방안을 내부적으로 검토하게 했다고 했다. 주 단위·호가 반영 통계가 상승 쪽으로 기운다는 문제도 제기했다. 서울신문이 전한 같은 날 KB 통계(원자료 미확인)에 따르면 시가총액 상위 50개 단지 지수는 1.06% 내려 2023년 1월 이후 가장 크게 떨어졌고 강남 3구도 내렸지만, 서울 전체 아파트값은 0.68% 올랐다. 문화일보 보도에 따르면 장동혁 국민의힘 대표는 강남 하락은 '일부 반납하는 수준'이라며 대통령을 비판했다.",
+    "deep": "대통령의 발언은 질의응답 형식이었고, 여러 언론사가 현장에서 전해 발언 자체는 확인된다(인용 문구가 글자까지 같은 기사는 하나로 셌다).\n대통령은 매물 증가·거래 감소·연체·경매 지표를 하락 근거로 들었지만, '수십억씩' 하락의 근거가 된 단지나 거래는 분석한 기사 어디에도 없다.\n가격 수치는 이 앱이 원자료(KB·한국부동산원)를 직접 확인하지 못해 서울신문 보도 수치를 미확인으로 표시했다. 그 보도에서 고가 단지 지표는 크게 내렸지만(선도아파트 50지수 -1.06%, 2023년 1월 이후 최대 낙폭) 서울 전체는 0.68% 올랐다. 어느 쪽을 기준으로 보느냐에 따라 발언의 강도에 대한 평가가 갈린다.\n통계 방식 문제 제기에 통계 기관의 반론을 실은 기사는 없었다. 한국경제는 국토부가 공표 주기 조정을 논의하는 것으로 알려졌다고 전했다(출처를 밝히지 않음). 대통령은 이 요구가 사회대개혁위원회에서 나왔다고 했는데, 11월 27일 위원회 간담회의 공개 서면브리핑에는 통계 이야기가 없다(비공개 토론은 확인 불가. '27일 간담회'라는 날짜는 한국경제가 덧붙인 것이다).\n제목은 대체로 발언을 그대로 옮겼으나, 조선일보 제목은 '폭락'을, 경향신문 부제는 '늘릴 것'을 따옴표 안에 넣어 발언보다 강하게 전했다."
+  },
+  "controversy": {
+    "score": 0.5,
+    "reason": "같은 시장을 두고 '하락'(대통령)과 '일부 반납·비강남 상승'(야당)으로 진단이 갈리고, 통계 방식도 쟁점이다."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "text": "이재명 대통령은 11월 29일 청와대 출입기자단과의 북악산 산행 행사 중 질의응답에서 부동산·증시·공공기관 이전 등에 대해 말했다.",
+      "kind": "event",
+      "status": "confirmed",
+      "basis": "현장에 있던 여러 언론사가 서로 다른 문장으로 전했다. 질의응답 장소·시점은 기사마다 다르게 적었다(연합뉴스 '등산한 뒤 춘추관 즉석 간담회', 조선일보 '산행을 마친 뒤 쉼터 간담회', 경향신문 '산행하던 중').",
+      "evidence": [
+        "yna-ed721f0991@s5",
+        "chosun-a4044b5d08@s1",
+        "khan-621323e794@s7",
+        "pressian-767ce43ffe@s1"
+      ],
+      "independent_sources": 4,
+      "materiality": "core"
+    },
+    {
+      "id": "F2",
+      "text": "이 대통령은 '핵심 지역'이라 불리는 지역의 집값이 '놀라울 정도로 많이' 떨어지고 있다고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·서울, 프레시안·한경이 각각 같은 범위로 인용했고 경향은 범위가 달라 3으로 셌다.",
+      "evidence": [
+        "yna-ed721f0991#q1",
+        "khan-621323e794#q1",
+        "pressian-767ce43ffe@s2",
+        "seoul-9e5cb4f586@s19",
+        "hankyung-4bf302ecf1@s21"
+      ],
+      "independent_sources": 3,
+      "materiality": "core"
+    },
+    {
+      "id": "F3",
+      "text": "이 대통령은 '쉬쉬하고 있을 뿐 수십억씩 떨어진다'고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·경향·서울·문화가 같은 문구이고, 프레시안·한경·조선은 받아 적은 말이 서로 달라 4로 셌다.",
+      "evidence": [
+        "yna-ed721f0991#q2",
+        "khan-621323e794@s7",
+        "seoul-9e5cb4f586@s20",
+        "pressian-767ce43ffe@s2",
+        "hankyung-4bf302ecf1@s22",
+        "chosun-a4044b5d08@s0"
+      ],
+      "independent_sources": 4,
+      "materiality": "core"
+    },
+    {
+      "id": "F4",
+      "text": "이 대통령은 집값이 크게 떨어지면 공공이 주택을 사들여 매입임대를 늘리는 방안을 내부적으로 검토하게 했다고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·서울이 같은 문구이고 조선·경향은 문구가 달라 3으로 셌다.",
+      "evidence": [
+        "yna-ed721f0991@s15",
+        "seoul-9e5cb4f586@s25",
+        "chosun-a4044b5d08@s7",
+        "khan-621323e794@s11"
+      ],
+      "independent_sources": 3,
+      "materiality": "core"
+    },
+    {
+      "id": "F5",
+      "text": "이 대통령은 한국 부동산이 고평가돼 '위험한 폭탄 돌리기'라는 생각이 변함없고, 폭탄이 터질 때 피해를 줄이는 것이 자기 사명이라고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·서울이 같은 문구이고 조선·프레시안·한경은 문구가 달라 4로 셌다.",
+      "evidence": [
+        "yna-ed721f0991@s11",
+        "seoul-9e5cb4f586@s24",
+        "chosun-a4044b5d08@s4",
+        "pressian-767ce43ffe@s0",
+        "hankyung-4bf302ecf1@s23"
+      ],
+      "independent_sources": 4,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F6",
+      "text": "이 대통령은 주 단위 발표·호가 반영 같은 부동산 통계 방식을 바꿔야 한다는 주장을 전하며, 가격이 오르기를 바라는 쪽의 영향으로 '오르는 쪽으로 자료가 나온다'는 취지로 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 프레시안·한경이 비슷한 문구이고 연합·조선은 문구가 달라 3으로 셌다. 통계 기관의 반론은 분석한 기사 어디에도 없다.",
+      "evidence": [
+        "yna-ed721f0991#q3",
+        "chosun-a4044b5d08@s11",
+        "chosun-a4044b5d08@s12",
+        "pressian-767ce43ffe@s7",
+        "pressian-767ce43ffe@s9",
+        "hankyung-4bf302ecf1@s14"
+      ],
+      "independent_sources": 3,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F7",
+      "text": "이 대통령은 주간 발표를 월간으로 바꾸고 호가 기준을 손봐야 한다는 요구가 사회대개혁위원회에서 나왔다고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "두 언론사가 서로 다른 문구로 전했다. '(지난 27일 열린)'이라는 날짜는 한국경제가 괄호로 덧붙인 것이다. 11월 27일 위원회 간담회의 공개 서면브리핑(P3)에는 통계 관련 요구가 없고 간담회 대부분이 비공개라(P3#e2), 그런 요구가 실제로 있었는지는 공개 자료로 확인할 수 없다.",
+      "evidence": [
+        "chosun-a4044b5d08@s11",
+        "hankyung-4bf302ecf1@s10"
+      ],
+      "independent_sources": 2,
+      "materiality": "context"
+    },
+    {
+      "id": "F8",
+      "text": "이 대통령은 전월세 물량이 늘고 있고 실무 부처에 대책을 만들어 보라고 했으며 장기적으로는 안정될 것이라고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·경향·프레시안·서울이 같은 문구이고, 조선·한경은 '전세의 월세화는 시대적 추세'라는 다른 대목을 전해 2로 셌다.",
+      "evidence": [
+        "yna-ed721f0991@s17",
+        "khan-621323e794@s13",
+        "pressian-767ce43ffe@s16",
+        "seoul-9e5cb4f586@s26",
+        "chosun-a4044b5d08@s15",
+        "hankyung-4bf302ecf1@s30"
+      ],
+      "independent_sources": 2,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F9",
+      "text": "이 대통령은 공공주택 비중이 약 8%이고 20% 정도는 돼야 한다고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "프레시안·한경이 8%와 20%를 모두 전했고 받아 적은 말이 서로 달라 2로 셌다(조선일보는 8%만).",
+      "evidence": [
+        "pressian-767ce43ffe@s13",
+        "hankyung-4bf302ecf1@s28",
+        "chosun-a4044b5d08@s7"
+      ],
+      "independent_sources": 2,
+      "materiality": "context"
+    },
+    {
+      "id": "F10",
+      "text": "KB부동산 11월 월간 통계에서 전국 선도아파트 50지수는 전월보다 1.06% 내려 2023년 1월(-2.17%) 이후 가장 큰 폭으로 떨어졌고, 강남구(-0.60%)·서초구(-0.28%)·송파구(-0.32%) 아파트값도 내렸다.",
+      "kind": "number",
+      "status": "unverified",
+      "basis": "서울신문 한 곳의 보도다. KB 원자료를 직접 확인하지 못했다(P4 접근 불가).",
+      "evidence": [
+        "seoul-9e5cb4f586#q3",
+        "seoul-9e5cb4f586@s9",
+        "seoul-9e5cb4f586#q1"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting",
+      "number_trace": {
+        "value": "-1.06%(2023년 1월 이후 최대), 강남 3구 -0.28~-0.60%",
+        "traced": false,
+        "note": "KB부동산 데이터 포털이 스크립트 기반이라 자동으로 원표를 확인하지 못했다. 서울신문 보도 수치를 그대로 옮긴다."
+      }
+    },
+    {
+      "id": "F11",
+      "text": "같은 통계에서 서울 전체 아파트 매매가격은 강북권 상승으로 전월보다 0.68% 올랐다.",
+      "kind": "number",
+      "status": "unverified",
+      "basis": "서울신문 한 곳의 보도다. 원자료 확인 불가(P4).",
+      "evidence": [
+        "seoul-9e5cb4f586#q2",
+        "seoul-9e5cb4f586@s27"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting",
+      "number_trace": {
+        "value": "+0.68%",
+        "traced": false,
+        "note": "KB 원자료를 확인하지 못해 서울신문 보도 수치를 옮긴다."
+      }
+    },
+    {
+      "id": "F12",
+      "text": "한국부동산원은 주간 아파트가격동향을 매주 발표한다.",
+      "kind": "background",
+      "status": "confirmed",
+      "basis": "한국부동산원 보도자료 게시판에서 주간 아파트가격동향이 매주 게시되는 것을 직접 확인했다(P1). KB부동산도 매주 발표하고 한국부동산원 통계가 국가승인통계라는 설명은 한국경제(s16)에만 있다.",
+      "evidence": [
+        "P1#e1",
+        "P1#e2",
+        "hankyung-4bf302ecf1#q2"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F13",
+      "text": "장동혁 국민의힘 대표는 페이스북에서 강남 집값은 정권이 올려놓은 것을 '일부 반납하는 수준'이고 '강남 빼면 모두 ‘황당할 정도’로 계속 폭등'이라며 대통령을 '부동산 폭락 호소인'이라고 비판했다.",
+      "kind": "statement",
+      "status": "unverified",
+      "basis": "분석한 기사 중 문화일보만 전했다. 중앙일보도 11월 29일 20시 55분 제목으로 전했지만 본문은 분석하지 않았다. 페이스북 원문은 확인하지 못했다(소셜 미디어는 수집하지 않는다).",
+      "evidence": [
+        "munhwa-658e29cdd9@s2",
+        "munhwa-658e29cdd9#q1",
+        "joongang-31b18a8bb5#h"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting",
+      "first_known_at": "2026-11-29T20:55:10+09:00",
+      "first_known_evidence": [
+        "joongang-31b18a8bb5#h"
+      ]
+    },
+    {
+      "id": "F14",
+      "text": "이 대통령은 '집값이 폭락하면 공공이 집을 사야 한다'는 자신의 말을 두고 윤희숙 의원이 '제정신이 아니다'라는 식으로 비난했다고 말했다.",
+      "kind": "statement",
+      "status": "unverified",
+      "basis": "분석한 기사 중 연합뉴스만 전했다(대통령이 요약한 상대방 반응이다).",
+      "evidence": [
+        "yna-ed721f0991@s15"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F15",
+      "text": "이 대통령은 하락의 근거로 매물 증가, 거래량 감소, 대출 연체 증가, 경매 증가·낙찰률 하락 등을 들었다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "인용 문구가 글자·범위까지 같은 기사는 공동 녹취나 통신 기사를 썼을 수 있어 1개로 셌다. 연합·경향·서울이 같은 문구이고, 조선·프레시안·한경은 문구가 달라 4로 셌다.",
+      "evidence": [
+        "yna-ed721f0991@s8",
+        "khan-621323e794@s9",
+        "seoul-9e5cb4f586@s20",
+        "chosun-a4044b5d08@s6",
+        "pressian-767ce43ffe@s3",
+        "pressian-767ce43ffe@s4",
+        "hankyung-4bf302ecf1@s25"
+      ],
+      "independent_sources": 4,
+      "materiality": "supporting"
+    },
+    {
+      "id": "F16",
+      "text": "이 대통령은 하락이 예측되는데도 그 얘기를 했더니 '대통령이 미쳤다'고 하더라고 말했다.",
+      "kind": "statement",
+      "status": "confirmed",
+      "basis": "프레시안·한경이 서로 다른 문구로 전했다(F14의 공공 매입 발언에 대한 비난과는 다른 대목이다).",
+      "evidence": [
+        "pressian-767ce43ffe@s4",
+        "hankyung-4bf302ecf1@s26"
+      ],
+      "independent_sources": 2,
+      "materiality": "context"
+    },
+    {
+      "id": "F17",
+      "text": "장동혁 대표는 '황당할 정도로 떨어졌다면서 종부세는 왜 올렸나'라고 지적했다.",
+      "kind": "statement",
+      "status": "unverified",
+      "basis": "분석한 기사 중 문화일보만 전했다. F13과 같은 페이스북 글로 보도됐다.",
+      "evidence": [
+        "munhwa-658e29cdd9@s6"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting",
+      "first_known_at": "2026-11-29T20:55:10+09:00",
+      "first_known_evidence": [
+        "joongang-31b18a8bb5#h"
+      ]
+    },
+    {
+      "id": "F18",
+      "text": "국토교통부는 매주 조사하되 공표 주기를 격주로 바꾸거나 대체 지표를 마련하는 방안을 논의하는 것으로 알려졌다.",
+      "kind": "statement",
+      "status": "unverified",
+      "basis": "한국경제가 출처를 밝히지 않고 '알려졌다'로 전했다. 국토부 발표는 찾지 못했다.",
+      "evidence": [
+        "hankyung-4bf302ecf1@s19"
+      ],
+      "independent_sources": 1,
+      "materiality": "context"
+    },
+    {
+      "id": "F19",
+      "text": "같은 KB 통계에서 서울 매매가격 전망지수는 97.0으로 한 달 새 15.8포인트 떨어져, 하락 전망이 1년 4개월 만에 우세해졌다.",
+      "kind": "number",
+      "status": "unverified",
+      "basis": "서울신문 한 곳의 보도다. 원자료 확인 불가(P4).",
+      "evidence": [
+        "seoul-9e5cb4f586@s15",
+        "seoul-9e5cb4f586@s17"
+      ],
+      "independent_sources": 1,
+      "materiality": "supporting",
+      "number_trace": {
+        "value": "97.0(-15.8p)",
+        "traced": false,
+        "note": "KB 원자료를 확인하지 못해 서울신문 보도 수치를 옮긴다."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "id": "yna-ed721f0991",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261129041351001",
+      "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+      "published_at": "2026-11-29T17:53:16+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실",
+          "sentence_index": 4,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "정말 황당할 정도로 떨어지고 있다. 쉬쉬하고 있을 뿐 수십억씩 떨어진다",
+          "sentence_index": 7,
+          "label": "claim"
+        },
+        {
+          "id": "q3",
+          "text": "부동산 가격이 오르기를 바라는 사람들이 힘이 세기도 하다. 그러다 보니 오르는 쪽으로 자료가 나오고 불안감을 조성하며 매수를 자극하는 것",
+          "sentence_index": 10,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "CFC-CFICCFCCCFCCCCCCCCCCCCII",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목의 두 발언(핵심지 하락, 전월세 대책 준비)이 본문에 그대로 있다.",
+        "evidence": [
+          "yna-ed721f0991@s4",
+          "yna-ed721f0991@s17"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 20
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s5"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991#q1"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991#q2"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s15"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s11"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991#q3"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s17"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F14",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s15"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "yna-ed721f0991@s8"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 보도 기사라 정부 부처의 논의 상황은 다루지 않았을 수 있다",
+            "출처를 밝히지 않은 전언이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "다른 언론사가 전한 발언과 내용이 일치한다."
+        },
+        "context": {
+          "score": 3,
+          "reason": "실제 가격 통계와 통계 기관의 입장은 전하지 않았다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "대통령 발언만 실었다(발언 보도 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문 발언을 그대로 요약한다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "e8f9eeb843c866fbc635c935a7d9eb4e88094cdde6ba4463ae6239d613f40d9c",
+        "quotes_sha256": "af2a2cf719eac09b21c4c0b5d03a9ea445feb34de55188d6b588fde8bf669f4a",
+        "sentence_count": 28,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "chosun-a4044b5d08",
+      "outlet_id": "chosun",
+      "url": "https://www.chosun.com/politics/politics_general/2026/11/29/U56UVGEPGZA5XIXT7C2D6I25LM/",
+      "title": "李 “핵심지 집값 수십억 폭락... 공공이 사들여 임대 검토”",
+      "published_at": "2026-11-29T17:02:24+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "이어 “핵심 지역들이 정말 황당할 정도로 떨어지고 있는데 쉬쉬하고 있는 것”이라고 했다.",
+          "sentence_index": 5,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "◇“연체·경매 늘고 매물 사상 최고”",
+          "sentence_index": 2,
+          "label": "claim",
+          "label_reason": "소제목. '사상 최고'는 분석한 다른 기사의 같은 발언 보도에는 없어 확인하지 못했다"
+        }
+      ],
+      "sentence_labels": "CFCFCCCCCCCCCCCCCCCCCCCCIC",
+      "headline": {
+        "verdict": "stronger",
+        "explanation": "제목은 따옴표 안에 '수십억 폭락'을 넣었다. 대통령은 '황당할 정도로', '수십억 원씩 떨어지고 있다'고 했고(s0), '폭락'은 '집값이 폭락하면 공공이 집을 사야 한다'는 가정에서 썼다(연합뉴스 s15). 강도는 비슷하지만 따옴표 속 '폭락'은 현재 시세를 대통령이 폭락이라고 단정한 것처럼 읽힌다. 다른 언론사 제목은 '폭락'을 가정형('폭락 대비')으로만 썼다. 부제의 '매물 사상 최고'는 다른 보도로 확인하지 못했다(감점하지 않음).",
+        "evidence": [
+          "chosun-a4044b5d08#h",
+          "chosun-a4044b5d08@s0",
+          "yna-ed721f0991@s15"
+        ],
+        "mirror_check": {
+          "answer": "same",
+          "reasoning": "같은 사건 안에서 대응 사례를 찾았다. 경향신문 부제(khan@s3)도 '검토를 시켜 놓은 상태'라는 발언을 따옴표 속 '늘릴 것'으로 강화했다. 주 제목의 강화는 판정과 점수(3)에, 부제의 강화는 점수(4)와 설명에 반영하는 같은 기준을 두 기사에 적용했다. 한국경제 제목의 '수십억 떨어져도 쉬쉬'는 발언을 줄였지만 뜻을 바꾸지 않아 해당하지 않는다.",
+          "counterpart": "경향신문 부제 '정부가 매입해 공공임대 늘릴 것'(khan@s3)"
+        }
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 17
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s1"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s0"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s0"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s7"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s4"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s11",
+            "chosun-a4044b5d08@s12"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s11"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s14",
+            "chosun-a4044b5d08@s15"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "different",
+          "evidence": [
+            "chosun-a4044b5d08@s7"
+          ],
+          "note": "8%만 전하고 '20% 정도는 돼야 한다'는 부분은 없다."
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "chosun-a4044b5d08@s6"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 보도 기사라 정부 부처의 논의 상황은 다루지 않았을 수 있다",
+            "출처를 밝히지 않은 전언이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "발언을 다른 보도와 맞게 전했다. 부제의 '매물 사상 최고'는 대통령 발언으로 전했고 다른 보도로 확인하지 못했다(분석 쪽 확인 한계라 감점하지 않음)."
+        },
+        "context": {
+          "score": 3,
+          "reason": "실제 가격 통계와 통계 기관의 입장은 전하지 않았다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "대통령 발언만 실었다(발언 보도 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 3,
+          "reason": "주 제목 따옴표 속 '폭락'이 가정형으로 쓰인 발언을 현재 상황처럼 전해 본문보다 다소 강하다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "2afa93aae45bc079ae5be71ca03c00e18c499da7988320e28522e2be5f2bd318",
+        "quotes_sha256": "943b5329d6741c3623b6798ee9bc98d39a0f015becbec18bad4f5089956bff74",
+        "sentence_count": 26,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "khan-621323e794",
+      "outlet_id": "khan",
+      "url": "https://www.khan.co.kr/article/202611292126035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "title": "이 대통령 “핵심지 집값 정말 황당할 정도로 떨어져”",
+      "published_at": "2026-11-29T21:26:00+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "대한민국의 핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실",
+          "sentence_index": 5,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "“정부가 매입해 공공임대 늘릴 것”",
+          "sentence_index": 3,
+          "label": "claim",
+          "label_reason": "부제. 원 발언(s11)은 '늘리면 되지 않느냐'와 '검토를 시켜 놓은 상태'다"
+        }
+      ],
+      "sentence_labels": "FCFCCCCCICCCCCCCCCCCCCCCC",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "주 제목의 '정말 황당할 정도로 떨어져'는 대통령 발언을 그대로 옮겼다. 다만 부제(s3)는 따옴표 안에 '늘릴 것'을 넣어, 원 발언(s11)의 조건부 제안('늘리면 되지 않느냐')과 '검토를 시켜 놓은 상태'보다 강하다(바로 위 부제 s2는 '방안 검토'라고 썼다).",
+        "evidence": [
+          "khan-621323e794@s7",
+          "khan-621323e794#q2",
+          "khan-621323e794@s11"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 19
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794@s7"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794#q1"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794@s7"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794@s11"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공공기관 이전·호남 반도체 발언에 비중을 뒀을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "공공기관 이전·호남 반도체 발언에 비중을 뒀을 수 있다",
+            "통계 쟁점은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794@s12",
+            "khan-621323e794@s13"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "장 대표 비판은 기사 발행 31분 전(20시 55분)에야 처음 보도됐다",
+            "반응은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "khan-621323e794@s9"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "장 대표 비판은 기사 발행 31분 전(20시 55분)에야 처음 보도됐다",
+            "반응은 별도 기사로 다뤘을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 보도 기사라 정부 부처의 논의 상황은 다루지 않았을 수 있다",
+            "출처를 밝히지 않은 전언이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "다른 언론사가 전한 발언과 내용이 일치한다."
+        },
+        "context": {
+          "score": 3,
+          "reason": "가격 통계, 통계 방식 쟁점, 고평가 진단을 다루지 않았다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "대통령 발언만 실었다(발언 보도 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 4,
+          "reason": "주 제목은 발언 그대로지만, 부제 하나(s3)가 따옴표 안에서 '검토'를 '늘릴 것'으로 강화했다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "b1809c311f33b1b33a5febb073579dd5cc8c2bd28e08462333b7ad9ad9218890",
+        "quotes_sha256": "6cbfb34a26acbe6f38b2d68186e50f58bf8518d26ad8172620b1f824e9bf8f7e",
+        "sentence_count": 25,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "pressian-767ce43ffe",
+      "outlet_id": "pressian",
+      "url": "https://www.pressian.com/pages/articles/2026112917314528647&ref=rss",
+      "title": "李대통령 \"부동산 폭탄 터질 때 피해 줄이는 게 내 사명\"",
+      "published_at": "2026-11-29T18:06:13+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "그거 다 통계적으로 있다. 내가 거짓말을 한 것이 아니다",
+          "sentence_index": 3,
+          "label": "claim"
+        },
+        {
+          "id": "q2",
+          "text": "통계 발표 기간이 주당(매주)인 게 세상에 어디 있나. 무슨 투기 하나",
+          "sentence_index": 7,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "CCCCCCCCCCCCCCCCCCCCCCC-",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목은 '피해 총량을 줄이는 게 내 사명'이라는 발언을 줄여 옮겼다.",
+        "evidence": [
+          "pressian-767ce43ffe@s0"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 23
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s1"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s2"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s2"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "omitted",
+          "significance": "high",
+          "alternative_explanations": [
+            "발언을 주제별로 골라 정리하면서 공공 매입 부분을 싣지 않았을 수 있다",
+            "같은 언론사의 다른 기사에서 다뤘을 수 있다(확인하지 못함)"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s0",
+            "pressian-767ce43ffe@s12"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe#q2",
+            "pressian-767ce43ffe@s9"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s16"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s13"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe#q1",
+            "pressian-767ce43ffe@s4"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "reported",
+          "evidence": [
+            "pressian-767ce43ffe@s4"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 보도 기사라 정부 부처의 논의 상황은 다루지 않았을 수 있다",
+            "출처를 밝히지 않은 전언이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "다른 언론사가 전한 발언과 내용이 일치한다."
+        },
+        "context": {
+          "score": 3,
+          "reason": "공공 매입 검토 발언과 실제 가격 통계가 빠졌다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "대통령 발언만 실었다(발언 보도 기사라는 점은 감안)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문 발언을 정확히 줄였다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "a322b50b8855d42af8173de1fad53cf10cbac270340cb17349835e000fcfd26f",
+        "quotes_sha256": "fb7a9ee49c0417c0f0f630a2cb92e06ed29dbd62f6ef60b214463d3064df7185",
+        "sentence_count": 24,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "seoul-9e5cb4f586",
+      "outlet_id": "seoul",
+      "url": "https://www.seoul.co.kr/news/economy/estate/2026/11/29/20261129500088",
+      "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
+      "published_at": "2026-11-29T17:43:53+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "반면 강남구(-0.60%)와 서초구(-0.28%)는 하락폭이 확대됐고 송파구(-0.32%)도 하락세로 돌아섰다.",
+          "sentence_index": 30,
+          "label": "fact"
+        },
+        {
+          "id": "q2",
+          "text": "이달 서울 아파트 매매가격은 전월보다 0.68% 상승했다.",
+          "sentence_index": 28,
+          "label": "fact"
+        },
+        {
+          "id": "q3",
+          "text": "29일 KB부동산이 발표한 11월 월간 주택가격 동향에 따르면 전국 선도아파트 50지수는 97.8로 전월보다 1.06% 하락했다.",
+          "sentence_index": 8,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FFC--FFCCFFFFIIFFFFCC---CCCFFFFFFFF-FFF-------",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "강남 3구 하락은 본문의 통계로, '폭락 대비 공공매입 검토'는 대통령 발언(가정형 '폭락하면')으로 뒷받침된다.",
+        "evidence": [
+          "seoul-9e5cb4f586#q1",
+          "seoul-9e5cb4f586@s25"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "KB부동산 월간 통계",
+          "type": "document",
+          "named": true,
+          "stance": "neutral",
+          "sentences": 2
+        },
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 6
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s19"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s19"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s20"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s25"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s24"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "가격 통계와 발언을 함께 보도하는 데 초점을 뒀을 수 있다",
+            "분량 한계"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s26"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586#q3",
+            "seoul-9e5cb4f586@s9",
+            "seoul-9e5cb4f586#q1"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586#q2"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s20"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 보도 기사라 정부 부처의 논의 상황은 다루지 않았을 수 있다",
+            "출처를 밝히지 않은 전언이라 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "reported",
+          "evidence": [
+            "seoul-9e5cb4f586@s15",
+            "seoul-9e5cb4f586@s17"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "통계와 발언을 정확히 전했다(KB 원자료는 분석 쪽에서 확인하지 못했다 — 감점하지 않음)."
+        },
+        "context": {
+          "score": 5,
+          "reason": "고가 단지 하락과 서울 전체 상승, 전망지수 변화를 함께 실어 발언을 수치와 나란히 놓았다."
+        },
+        "source_balance": {
+          "score": 4,
+          "reason": "통계와 대통령 발언을 함께 실었다. 통계 기관·반대 의견은 없다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목 앞부분(강남 3구 하락)은 통계로, 뒷부분은 발언으로 뒷받침된다."
+        }
+      },
+      "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 본문 끝(바이라인 뒤) '세줄 요약' 상자에 숨겨진 리드 문단이고, 기사 본문은 빠짐없다.",
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "0b20bf60c573d28ae2aedcf1f439a83b14d051941b864ec69738bafa69f1ed04",
+        "quotes_sha256": "cb17d6f4edcb7648e1d90d3c5de902fe3ae247bb1abf6d4e197df37a8122c90e",
+        "sentence_count": 46,
+        "extraction_suspect": [
+          "본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «KB부동산 11월 조사에서 전국 선도아파트 50지수는 …») — 원문 확인 필요"
+        ]
+      }
+    },
+    {
+      "id": "hankyung-4bf302ecf1",
+      "outlet_id": "hankyung",
+      "url": "https://www.hankyung.com/article/2026112972881",
+      "title": "李 \"핵심지 수십억 떨어져도 쉬쉬…부동산 통계 월 단위로 바꿔야\"",
+      "published_at": "2026-11-29T17:50:10+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "투명하게 정보를 알려준다는 장점이 있지만, 통계를 작성할 만큼 아파트 거래가 매주 충분하게 발생하지 않는다는 구조적인 한계가 있다.",
+          "sentence_index": 17,
+          "label": "interpretation"
+        },
+        {
+          "id": "q2",
+          "text": "아파트 가격 추이는 국가승인통계를 내는 한국부동산원, 금융권 대출 기준을 가르는 KB부동산 등 두 곳이 매주 발표한다.",
+          "sentence_index": 16,
+          "label": "fact"
+        }
+      ],
+      "sentence_labels": "CFCCCCCCICCCCCCCFIFCCCCCICCCCCCC-",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목은 본문의 두 발언(수십억 하락을 쉬쉬함, 통계를 월 단위로)을 줄여 옮겼고 뜻을 바꾸지 않았다.",
+        "evidence": [
+          "hankyung-4bf302ecf1@s22",
+          "hankyung-4bf302ecf1@s11"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 17
+        },
+        {
+          "label": "국토교통부(전언)",
+          "type": "government",
+          "named": false,
+          "stance": "neutral",
+          "sentences": 1
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s10"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s21"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s22"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "different",
+          "evidence": [
+            "hankyung-4bf302ecf1@s27"
+          ],
+          "note": "'내부 검토' 단계를 빼고 '매입 임대를 늘려야 한다고 강조했다'(s27)로 썼다."
+        },
+        {
+          "fact_id": "F5",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s23"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s10",
+            "hankyung-4bf302ecf1@s14"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s10"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s30"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s28"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1#q2"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "발언 전체를 다 싣지 않은 요약 기사일 수 있다",
+            "기사의 초점이 다른 발언에 있었을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s25"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s26"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "not_yet"
+        },
+        {
+          "fact_id": "F18",
+          "status": "reported",
+          "evidence": [
+            "hankyung-4bf302ecf1@s19"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "발언 보도 기사라 통계는 별도 기사로 다뤘을 수 있다",
+            "같은 날 나온 통계를 보도 시점에 반영하지 못했을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "발언과 통계 작성 방식 설명이 다른 보도·1차 자료와 맞는다."
+        },
+        "context": {
+          "score": 4,
+          "reason": "통계 방식의 장단점을 설명했지만 실제 가격 통계는 싣지 않았다."
+        },
+        "source_balance": {
+          "score": 3,
+          "reason": "대통령 발언 외에는 출처를 밝히지 않은 국토부 전언(s19)과 해석 문장의 시장 서술(s24, '한강벨트로 하락세가 번지고')뿐이다."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 본문 발언을 뜻을 바꾸지 않고 줄였다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "f823ffbab6046b84c155eff297fccf2a6d2f552b0ef3f7a6fe38b9cebaa02e5a",
+        "quotes_sha256": "cef9b35a3607095c7bad79b9ee9a53e1403b04d5cfb2d97c9f1556ee144a5fc0",
+        "sentence_count": 33,
+        "extraction_suspect": []
+      }
+    },
+    {
+      "id": "munhwa-658e29cdd9",
+      "outlet_id": "munhwa",
+      "url": "https://www.munhwa.com/article/11634956",
+      "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인”",
+      "published_at": "2026-11-30T07:40:09+09:00",
+      "genre": "straight",
+      "text_source": "fetched",
+      "quotes": [
+        {
+          "id": "q1",
+          "text": "강남 빼면 모두 ‘황당할 정도’로 계속 폭등",
+          "sentence_index": 3,
+          "label": "claim"
+        }
+      ],
+      "sentence_labels": "FCCCCICI-",
+      "headline": {
+        "verdict": "consistent",
+        "explanation": "제목은 장동혁 대표의 비판을 그대로 옮겼다.",
+        "evidence": [
+          "munhwa-658e29cdd9@s2"
+        ]
+      },
+      "framing": [],
+      "sources_cited": [
+        {
+          "label": "장동혁 국민의힘 대표",
+          "type": "opposition_party",
+          "named": true,
+          "stance": "V2",
+          "sentences": 4
+        },
+        {
+          "label": "이재명 대통령",
+          "type": "presidential_office",
+          "named": true,
+          "stance": "V1",
+          "sentences": 2
+        }
+      ],
+      "coverage": [
+        {
+          "fact_id": "F1",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s4"
+          ]
+        },
+        {
+          "fact_id": "F2",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s2"
+          ]
+        },
+        {
+          "fact_id": "F3",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s4"
+          ]
+        },
+        {
+          "fact_id": "F4",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F5",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F6",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F7",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F8",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s7"
+          ]
+        },
+        {
+          "fact_id": "F9",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F10",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "반응 기사라 통계를 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F11",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "반응 기사라 통계를 싣지 않았을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F12",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F13",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s2",
+            "munhwa-658e29cdd9#q1"
+          ]
+        },
+        {
+          "fact_id": "F14",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F15",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F16",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F17",
+          "status": "reported",
+          "evidence": [
+            "munhwa-658e29cdd9@s6"
+          ]
+        },
+        {
+          "fact_id": "F18",
+          "status": "omitted",
+          "significance": "low",
+          "alternative_explanations": [
+            "야당 반응을 다룬 기사라 원 발언은 일부만 인용했을 수 있다"
+          ]
+        },
+        {
+          "fact_id": "F19",
+          "status": "omitted",
+          "significance": "medium",
+          "alternative_explanations": [
+            "반응 기사라 통계를 싣지 않았을 수 있다"
+          ]
+        }
+      ],
+      "lean_signals": [],
+      "quality": {
+        "factual_accuracy": {
+          "score": 5,
+          "reason": "장 대표의 비판과 대통령 발언을 정확히 전했다."
+        },
+        "context": {
+          "score": 3,
+          "reason": "장 대표 주장과 대통령 발언 모두 실제 가격 통계와 대조하지 않았다."
+        },
+        "source_balance": {
+          "score": 4,
+          "reason": "장 대표 비판과 대통령의 원 발언(s4)을 함께 실었다(반응 기사)."
+        },
+        "headline_honesty": {
+          "score": 5,
+          "reason": "제목이 비판 발언을 그대로 옮겼다."
+        }
+      },
+      "quote_check": {
+        "verified_at": "2026-12-04T22:58:12+09:00",
+        "text_sha256": "4fa81abc7ea9607fa69a1926a176509992ab917d5c48fdf5420c8e15c1fcf33b",
+        "quotes_sha256": "ec0e41044e6e00fe731f7953dcc769296bc3f9d12f31e7791cdd324865eab0f5",
+        "sentence_count": 9,
+        "extraction_suspect": []
+      }
+    }
+  ],
+  "related_articles": [
+    {
+      "id": "yna-eca071ca10",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261129041400001",
+      "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T16:35:11+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "newsis-7a0bf652e8",
+      "outlet_id": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887749",
+      "title": "[속보]이 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 안정될 것\"",
+      "published_at": "2026-11-29T16:35:15+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "yna-627e940208",
+      "outlet_id": "yna",
+      "url": "https://www.yna.co.kr/view/AKR20261129041300001",
+      "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T16:36:40+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "sedaily-e640822a0b",
+      "outlet_id": "sedaily",
+      "url": "https://www.sedaily.com/article/20120298",
+      "title": "李대통령 “부동산 핵심지역, 놀라울 정도로 가격 많이 하락”",
+      "published_at": "2026-11-29T16:36:52+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hankyung-71f0b397dd",
+      "outlet_id": "hankyung",
+      "url": "https://www.hankyung.com/article/2026112971197",
+      "title": "李 대통령 \"핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T16:41:18+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "newsis-8a8b66ab18",
+      "outlet_id": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887739",
+      "title": "이 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \"",
+      "published_at": "2026-11-29T16:41:59+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ichannela-7585e133df",
+      "outlet_id": "ichannela",
+      "url": "https://ichannela.com/news/detail/000000562141.do",
+      "title": "이 대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+      "published_at": "2026-11-29T16:44:15+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mbn-b98d50c869",
+      "outlet_id": "mbn",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233543",
+      "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T16:49:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "joongang-45c44ce8e8",
+      "outlet_id": "joongang",
+      "url": "https://www.joongang.co.kr/article/25482901",
+      "title": "李 “핵심지 집값 수십억씩 떨어져…폭락 땐 공공이 매입 검토”",
+      "published_at": "2026-11-29T16:51:16+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "jtbc-2b02aa9562",
+      "outlet_id": "jtbc",
+      "url": "https://news.jtbc.co.kr/article/NB12330382",
+      "title": "이 대통령 \"핵심 지역 집값 수십억씩 떨어져\"…폭락 대비 공공 매입 검토",
+      "published_at": "2026-11-29T16:52:12+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "dailian-bf99836115",
+      "outlet_id": "dailian",
+      "url": "https://www.dailian.co.kr/news/view/1720987/%EC%86%8D%EB%B3%B4-%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9-%E2%80%9C%ED%95%B5%EC%8B%AC%EC%A7%80-%EB%B6%80%EB%8F%99%EC%82%B0-%EB%86%80%EB%9E%84%EC%A0%95-2026",
+      "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정”",
+      "published_at": "2026-11-29T16:56:22+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mbn-d70034bab7",
+      "outlet_id": "mbn",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233546",
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도로 하락…폭락 땐 공공매입 검토\"",
+      "published_at": "2026-11-29T16:58:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "ichannela-0d8a0e06c8",
+      "outlet_id": "ichannela",
+      "url": "https://ichannela.com/news/detail/000000562151.do",
+      "title": "이 대통령 “핵심지역 부동산 놀라울 정도로 떨어져”",
+      "published_at": "2026-11-29T17:05:03+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "seoul-202ce1e6bc",
+      "outlet_id": "seoul",
+      "url": "https://www.seoul.co.kr/news/politics/2026/11/29/20261129500083",
+      "title": "李대통령 “핵심 지역 부동산 놀라울 정도로 떨어져…전·월세 장기적으로는 안정”",
+      "published_at": "2026-11-29T17:08:13+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "segye-2480d28082",
+      "outlet_id": "segye",
+      "url": "https://www.segye.com/newsView/20261129509229",
+      "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+      "published_at": "2026-11-29T17:08:30+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "hankookilbo-cc9df0124b",
+      "outlet_id": "hankookilbo",
+      "url": "https://www.hankookilbo.com/news/article/A2026112916170002256",
+      "title": "이 대통령 \"핵심 지역 집값 놀라울 정도로 떨어져... 과도한 하락 대비해야\"",
+      "published_at": "2026-11-29T17:22:21+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "ohmynews-20720853ee",
+      "outlet_id": "ohmynews",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289525",
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T17:24:36+09:00",
+      "reason_not_analyzed": "duplicate_of_wire"
+    },
+    {
+      "id": "hani-7eebe309f7",
+      "outlet_id": "hani",
+      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1289614.html",
+      "title": "이 대통령 “핵심지 집값 수십억씩 떨어져”…공공매입 검토 지시",
+      "published_at": "2026-11-29T17:27:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "tvchosun-6254befca2",
+      "outlet_id": "tvchosun",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990078.html",
+      "title": "李 \"핵심지 집값 놀랄 정도로 떨어져…쉬쉬하고 있을 뿐\"",
+      "published_at": "2026-11-29T17:31:56+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "dailian-2f632657a5",
+      "outlet_id": "dailian",
+      "url": "https://www.dailian.co.kr/news/view/1720989/%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9-%E2%80%9C%ED%95%B5%EC%8B%AC-%EC%A7%80%EC%97%AD-%EC%A7%91%EA%B0%92-%EB%86%80%EB%9D%BC%EC%9A%B8-%EC%A0%95-2026",
+      "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토”",
+      "published_at": "2026-11-29T17:33:20+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "newsis-f021448d69",
+      "outlet_id": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887765",
+      "title": "이 대통령, \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \" [뉴시스Pic]",
+      "published_at": "2026-11-29T17:46:16+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "sedaily-e343661d17",
+      "outlet_id": "sedaily",
+      "url": "https://www.sedaily.com/article/20120348",
+      "title": "李대통령 “핵심지역 수십억 떨어져도 쉬쉬…매입임대 검토”",
+      "published_at": "2026-11-29T17:53:35+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "seoul-45f6150003",
+      "outlet_id": "seoul",
+      "url": "https://www.seoul.co.kr/news/politics/2026/11/30/20261130001002",
+      "title": "李 “핵심지 집값 놀라울 정도로 많이 떨어져”",
+      "published_at": "2026-11-29T18:32:20+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "sbs-35d262948c",
+      "outlet_id": "sbs",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868794&plink=RSSLINK&cooper=RSSREADER",
+      "title": "이 대통령 \"핵심지 부동산 놀랄 정도 떨어져…전월세 장기적 안정\"",
+      "published_at": "2026-11-29T18:39:36+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "newsis-b9840517f2",
+      "outlet_id": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887793",
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+      "published_at": "2026-11-29T18:45:03+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ichannela-004a2b27e4",
+      "outlet_id": "ichannela",
+      "url": "https://ichannela.com/news/detail/000000562173.do",
+      "title": "이 대통령 “핵심지 부동산 황당할 정도로 떨어져”",
+      "published_at": "2026-11-29T18:53:16+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "munhwa-28aae4ad95",
+      "outlet_id": "munhwa",
+      "url": "https://www.munhwa.com/article/11634900",
+      "title": "李대통령 “핵심 지역 집값 놀랄 정도로 떨어져…폭락 대비해야”",
+      "published_at": "2026-11-29T18:58:36+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "khan-5e47a6a506",
+      "outlet_id": "khan",
+      "url": "https://www.khan.co.kr/article/202611292107005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "title": "기자 120명과 산행 → 청 구내식당서 오찬 → 깜짝 질의응답…이 대통령의 바빴던 주말",
+      "published_at": "2026-11-29T21:07:00+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "nocutnews-3c34527c2b",
+      "outlet_id": "nocutnews",
+      "url": "https://www.nocutnews.co.kr/news/6614224",
+      "title": "李대통령 \"핵심지역 놀랍게 떨어져…과도한 하락 대비해야\"",
+      "published_at": "2026-11-29T20:21:24+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ohmynews-93b9c1ad31",
+      "outlet_id": "ohmynews",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289559",
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
+      "published_at": "2026-11-29T19:22:24+09:00",
+      "reason_not_analyzed": "duplicate_of_wire"
+    },
+    {
+      "id": "kmib-1f6690d599",
+      "outlet_id": "kmib",
+      "url": "https://www.kmib.co.kr/article/20261129501431",
+      "title": "“부동산 폭탄 돌리기⋯ 피해 줄이는 게 내 사명”",
+      "published_at": "2026-11-29T21:40:27+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mk-f05f418c7c",
+      "outlet_id": "mk",
+      "url": "https://www.mk.co.kr/news/politics/12221191",
+      "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+      "published_at": "2026-11-29T18:01:11+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "mk-3ba942d4e2",
+      "outlet_id": "mk",
+      "url": "https://www.mk.co.kr/news/politics/12221212",
+      "title": "李 \"부동산 위험한 폭탄 돌리기 … 수십억 떨어져도 쉬쉬\"",
+      "published_at": "2026-11-29T20:12:48+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-2789d454a4",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Politics/article/all/20261129/135110349/2",
+      "title": "李 “핵심 지역들, 수십억 원씩 떨어져…폭락땐 공공매입임대 검토”",
+      "published_at": "2026-11-29T17:00:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-d78f92dfa8",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Politics/article/all/20261129/135111185/1",
+      "title": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
+      "published_at": "2026-11-29T22:59:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "segye-b85dfe6926",
+      "outlet_id": "segye",
+      "url": "https://www.segye.com/newsView/20261129509001",
+      "title": "李 “부동산 고평가… ‘위험한 폭탄 돌리기’란 생각 변함없어”",
+      "published_at": "2026-11-29T18:27:55+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "segye-0d69583445",
+      "outlet_id": "segye",
+      "url": "https://www.segye.com/newsView/20261129510697",
+      "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+      "published_at": "2026-11-30T06:00:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "ytn-6eb2f7f944",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0101_202611291848429926",
+      "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져...전월세 장기적 안정\"",
+      "published_at": "2026-11-29T18:48:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "donga-05babb0c8d",
+      "outlet_id": "donga",
+      "url": "https://www.donga.com/news/Economy/article/all/20261130/135115512/1",
+      "title": "“서울 집값 떨어질 것”…하락 전망 1년4개월 만에 우세",
+      "published_at": "2026-11-30T14:59:08+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "joongang-31b18a8bb5",
+      "outlet_id": "joongang",
+      "url": "https://www.joongang.co.kr/article/25482927",
+      "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인…강남 빼면 폭등”",
+      "published_at": "2026-11-29T20:55:10+09:00",
+      "reason_not_analyzed": "cap_reached"
+    },
+    {
+      "id": "munhwa-e05f20d540",
+      "outlet_id": "munhwa",
+      "url": "https://www.munhwa.com/article/11635168",
+      "title": "윤희숙 “아파트 사들여 가격 안정? 아파트가 정부미냐”",
+      "published_at": "2026-11-30T15:32:59+09:00",
+      "reason_not_analyzed": "same_outlet_covered"
+    },
+    {
+      "id": "ytn-74d459054a",
+      "outlet_id": "ytn",
+      "url": "https://www.ytn.co.kr/_ln/0101_202611301638134095",
+      "title": "\"핵심지 부동산 놀랄 정도 떨어져\" vs \"폭락 호소인\" [정치 ON]",
+      "published_at": "2026-11-30T16:38:00+09:00",
+      "reason_not_analyzed": "cap_reached"
+    }
+  ],
+  "coverage_scope_note": "11월 29~30일 수집 기사 제목 검색('핵심', '부동산', '집값', '공공매입', '장동혁', '윤희숙' 등) 기준이다. 한겨레·한국일보·MBN은 본문 자동 접근이 거부돼 제목만 비교했다. 언론사 평판 성향 프로필(data/outlets)은 아직 없어 이 사건의 판정에는 성향을 쓰지 않았다.",
+  "primary_sources": [
+    {
+      "id": "P1",
+      "type": "statistics",
+      "title": "한국부동산원 보도자료 게시판(주간아파트가격동향 게시 목록)",
+      "publisher": "한국부동산원",
+      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154",
+      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "status": "retrieved",
+      "excerpts": [
+        {
+          "id": "e1",
+          "text": "주간아파트가격동향(20261123기준) | 2026.11.26."
+        },
+        {
+          "id": "e2",
+          "text": "주간아파트가격동향(20261116기준) | 2026.11.19."
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "type": "statistics",
+      "title": "주간아파트가격동향(20261123기준) 보도자료",
+      "publisher": "한국부동산원",
+      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=118395",
+      "published_at": "2026-11-26",
+      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "status": "inaccessible",
+      "search_note": "보도자료 게시물은 찾았으나 첨부 PDF가 자동 수집기에 HTTP 400을 돌려주고 미리보기는 스크립트 뷰어라 본문 표를 확인하지 못했다. 강남 3구 주간 변동률은 대조하지 못했다."
+    },
+    {
+      "id": "P3",
+      "type": "official_statement",
+      "title": "이재명 대통령, 사회대개혁위원회 출범 1주년 간담회 관련 안귀령 부대변인 서면브리핑",
+      "publisher": "청와대",
+      "url": "https://www.president.go.kr/briefings/dqX1mJE3",
+      "published_at": "2026-11-27",
+      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "status": "retrieved",
+      "excerpts": [
+        {
+          "id": "e1",
+          "text": "또한 주거권 보장과 관련해서는 “앞으로도 주택 공급은 계속 늘릴 생각”이라며 참석자들에게 주거 정책에 대한 세부적인 보완책을 제안해 달라고 주문했습니다."
+        },
+        {
+          "id": "e2",
+          "text": "이후 비공개로 진행된 간담회는 참석자 발제와 자유토론으로 진행됐으며"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "type": "statistics",
+      "title": "KB부동산 11월 월간 주택가격동향",
+      "publisher": "KB국민은행",
+      "url": "https://kbland.kr/",
+      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "status": "inaccessible",
+      "search_note": "KB부동산 데이터 포털(kbland.kr)은 스크립트로 표를 불러와 자동으로 확인하지 못했고, KB금융 연구소 보고서 목록에서도 해당 월간 자료를 찾지 못했다. 선도아파트 50지수·구별 변동률·전망지수는 서울신문 보도 수치에 의존한다."
+    }
+  ],
+  "perspectives": [
+    {
+      "id": "V1",
+      "label": "대통령·정부: 고가 지역 하락과 급락 대비",
+      "holders": [
+        "이재명 대통령"
+      ],
+      "steelman": "고가 지역 아파트는 매물 증가·거래 급감·경매 낙찰률 하락·대출 연체 증가가 한꺼번에 나타나고 있어 실제 가격이 내려가는 국면이다. 시가총액 상위 단지 지수도 수년 만에 가장 크게 떨어졌다. 주간·호가 중심 통계는 적은 거래와 기대 가격에 민감해 상승 신호를 키우고 불안 매수를 부를 수 있으니 월간·실거래 중심으로 바꿔야 한다. 한국 집값은 소득에 비해 고평가돼 언젠가 조정을 피하기 어려운데, 공공주택 비중이 8% 정도라 급락할 때 받쳐 줄 장치가 없다. 하락기에 공공이 주택을 사들여 임대로 돌리면 경착륙을 줄이면서 공공주택 비중도 높일 수 있다.",
+      "key_premises": [
+        "거래·매물·경매·연체 지표가 하락 국면을 가리킨다",
+        "주간·호가 통계는 상승 쪽으로 기울 수 있다",
+        "급락 시 완충 장치(공공 매입)가 필요하다"
+      ],
+      "evidence": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F9",
+        "F15",
+        "F10"
+      ],
+      "open_questions": [
+        "'수십억씩' 하락의 근거는 어떤 단지·거래인가(한 건의 거래가 시세가 되는 문제는 하락 쪽에도 있지 않나)",
+        "공공 매입의 가격 기준과 재원은 무엇인가"
+      ]
+    },
+    {
+      "id": "V2",
+      "label": "야당: 일부 반납일 뿐, 보유세·전월세 부담이 더 크다",
+      "holders": [
+        "장동혁 국민의힘 대표",
+        "윤희숙(공공 매입 비판)"
+      ],
+      "steelman": "강남 하락은 그동안 크게 오른 가격의 일부가 조정되는 수준이고, 같은 달 서울 전체 아파트값은 강북권을 중심으로 올라 '놀라울 정도로 떨어진다'는 진단은 시장 전체를 대표하지 않는다. 집값이 떨어졌다면서 종합부동산세는 올려 보유자의 세금 부담은 오히려 커졌으니 정부 설명이 앞뒤가 맞지 않는다. 전월세 시장도 세입자 부담이 커졌는데 대통령은 '장기적으로 안정된다'고만 한다. 하락기에 공공이 아파트를 사들여 가격을 받치겠다는 구상은 시장 가격을 정부가 떠받치는 일로, 아파트를 정부미처럼 다루는 것이라는 비판이 있다.",
+      "key_premises": [
+        "강남 하락폭은 앞선 상승에 비해 작고 비강남은 오르고 있다",
+        "하락을 말하면서 보유세를 올린 것은 앞뒤가 맞지 않는다",
+        "공공 매입은 시장 가격을 정부가 떠받치는 일이다"
+      ],
+      "evidence": [
+        "F13",
+        "F17",
+        "F11",
+        "munhwa-e05f20d540#h"
+      ],
+      "open_questions": [
+        "'강남 빼면 모두 폭등'의 근거 통계는 무엇인가(같은 달 KB 통계에서 강북권은 올랐지만 '폭등'의 기준은 밝히지 않았다)",
+        "보유세·전월세 부담에 대한 대안은 무엇인가"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2026-11-27",
+      "track": "event",
+      "text": "대통령이 사회대개혁위원회 출범 1주년 간담회에 참석했다. 공개 서면브리핑에는 부동산 통계 이야기가 없고, 간담회 대부분은 비공개였다.",
+      "evidence": [
+        "P3#e1",
+        "P3#e2"
+      ]
+    },
+    {
+      "at": "2026-11-29",
+      "track": "event",
+      "text": "대통령이 출입기자단과의 북악산 산행 행사 중 질의응답에서 집값 하락·공공 매입 검토·통계 방식을 언급했다.",
+      "evidence": [
+        "F1"
+      ]
+    },
+    {
+      "at": "2026-11-29T16:35:11+09:00",
+      "track": "coverage",
+      "text": "연합뉴스·뉴시스가 대통령 발언을 첫 속보로 전했다.",
+      "outlet_id": "yna",
+      "article_id": "yna-eca071ca10"
+    },
+    {
+      "at": "2026-11-29T17:02:24+09:00",
+      "track": "coverage",
+      "text": "조선일보가 '수십억 폭락'을 따옴표 안에 넣은 제목으로 보도했다.",
+      "outlet_id": "chosun",
+      "article_id": "chosun-a4044b5d08"
+    },
+    {
+      "at": "2026-11-29T17:43:53+09:00",
+      "track": "coverage",
+      "text": "서울신문이 같은 날 나온 KB 월간 통계(고가 단지·강남 3구 하락, 서울 전체 상승)와 발언을 함께 보도했다.",
+      "outlet_id": "seoul",
+      "article_id": "seoul-9e5cb4f586"
+    },
+    {
+      "at": "2026-11-29T17:50:10+09:00",
+      "track": "coverage",
+      "text": "한국경제가 통계 발표 방식 쟁점과 통계 작성의 한계를 함께 보도했다.",
+      "outlet_id": "hankyung",
+      "article_id": "hankyung-4bf302ecf1"
+    },
+    {
+      "at": "2026-11-29T20:55:10+09:00",
+      "track": "event",
+      "text": "장동혁 국민의힘 대표의 페이스북 비판이 처음 보도됐다(중앙일보 제목).",
+      "evidence": [
+        "joongang-31b18a8bb5#h"
+      ]
+    },
+    {
+      "at": "2026-11-29T21:26:00+09:00",
+      "track": "coverage",
+      "text": "경향신문이 공공 매입 검토를 부제에서 따옴표 속 '늘릴 것'으로 전했다.",
+      "outlet_id": "khan",
+      "article_id": "khan-621323e794"
+    },
+    {
+      "at": "2026-11-30T07:40:09+09:00",
+      "track": "coverage",
+      "text": "문화일보가 장 대표의 비판을 대통령 원 발언과 함께 보도했다.",
+      "outlet_id": "munhwa",
+      "article_id": "munhwa-658e29cdd9"
+    }
+  ],
+  "ai_view": {
+    "written_at": "2026-12-04T22:58:07+09:00",
+    "model": "claude-opus-5-5",
+    "summary": "대통령의 '핵심 지역 집값이 놀라울 정도로 떨어진다'는 진단은 기준점에 따라 평가가 갈린다. 서울신문이 전한 KB 11월 통계(원자료 미확인)에서 시가총액 상위 50개 단지 지수는 1.06% 내려 2023년 1월 이후 가장 크게 떨어졌고, 강남 3구도 내렸으며, 서울 하락 전망도 1년 4개월 만에 우세해졌다. 고가 단지를 기준으로 보면 진단에 근거가 있다. 반면 같은 통계에서 서울 전체 아파트값은 0.68% 올랐고 강남 3구 하락폭은 월 0.3~0.6%여서, 서울 전체를 기준으로 보면 '놀라울 정도로'·'수십억씩'은 공개된 수치보다 강하다. '수십억씩'의 근거가 된 단지·거래는 분석한 기사 어디에도 없다. 언론 대부분은 발언을 그대로 옮겼고 수치와 나란히 놓은 곳은 서울신문뿐이었다. 조선일보 제목과 경향신문 부제는 따옴표 안에서 발언을 강하게 바꿨다.",
+    "reasoning": [
+      {
+        "point": "고가 단지 지표는 크게 내렸다(선도아파트 50지수 -1.06%, 2023년 1월 이후 최대 낙폭, 하락 전망 우세 전환).",
+        "evidence": [
+          "F10",
+          "F19",
+          "seoul-9e5cb4f586#q3"
+        ]
+      },
+      {
+        "point": "서울 전체는 올랐고, 강남 3구 하락폭은 월 1% 미만이다.",
+        "evidence": [
+          "F11",
+          "seoul-9e5cb4f586#q1",
+          "seoul-9e5cb4f586#q2"
+        ]
+      },
+      {
+        "point": "대통령은 매물·거래·연체·경매 지표를 근거로 들었지만, '수십억씩' 하락의 단지·거래는 분석한 기사 어디에도 없다.",
+        "evidence": [
+          "F3",
+          "F15"
+        ]
+      },
+      {
+        "point": "통계가 상승 쪽으로 기운다는 문제 제기에 통계 기관의 반론은 없고, 국토부가 공표 주기 조정을 논의한다는 출처 없는 전언(한국경제)만 있다.",
+        "evidence": [
+          "F6",
+          "F18",
+          "hankyung-4bf302ecf1#q1"
+        ]
+      },
+      {
+        "point": "조선일보 제목은 대통령이 가정형('폭락하면')으로 쓴 '폭락'을 현재 상황 서술처럼 따옴표 안에 넣었고, 경향신문 부제는 '검토를 시켜 놓은 상태'를 따옴표 속 '늘릴 것'으로 바꿨다.",
+        "evidence": [
+          "chosun-a4044b5d08#h",
+          "yna-ed721f0991@s15",
+          "khan-621323e794#q2",
+          "khan-621323e794@s11"
+        ]
+      }
+    ],
+    "confidence": {
+      "value": 0.45,
+      "explanation": "발언 내용은 여러 언론사가 같게 전해 확신이 높다. 그러나 '표현이 수치보다 강한가'에 대한 평가는 기준점(고가 단지냐 서울 전체냐)에 따라 갈리고, 수치도 한 언론사 보도에 기대고 있어 확신이 낮다."
+    },
+    "what_would_change_my_mind": [
+      "KB·한국부동산원 원자료에서 고가 단지 하락폭이 보도보다 크거나, 국토부 실거래가 공개시스템에서 수십억 원 하락 거래가 다수 확인되면 '서울 전체 기준으로 강하다'는 평가를 거둔다.",
+      "청와대가 '수십억씩' 발언의 근거 자료를 공개하면 그 자료로 다시 판단한다."
+    ],
+    "strongest_counterargument": "대통령이 말한 '핵심 지역'은 서울 전체가 아니라 고가 단지다. 그 기준으로는 같은 서울신문 보도에서 시가총액 상위 50개 단지 지수가 2023년 1월 이후 가장 크게 떨어졌고 서울 하락 전망도 우세로 돌아섰다. 지수는 표본과 평활화 때문에 고가 단지의 급락을 늦고 작게 반영하므로, 실거래가에서 수십억 원 하락 사례가 이어진다면 '놀라울 정도'는 지수보다 앞선 진단일 수 있다.",
+    "my_possible_biases": [
+      {
+        "bias": "기준점 선택",
+        "how_it_applies_here": "서울 전체(+0.68%)를 기준으로 삼으면 표현이 과해 보이고, 고가 단지 지수(-1.06%, 최대 낙폭)를 기준으로 삼으면 표현이 맞아 보인다. 첫 분석은 서울 전체 쪽으로 기울었다가 비평가 지적으로 두 기준을 함께 적었다."
+      },
+      {
+        "bias": "수치 지표 선호",
+        "how_it_applies_here": "월 1% 미만이라는 지수 하락폭을 무겁게 봤을 수 있다. 수십억 원대 주택의 절대 금액 하락은 지수로는 작게 보인다."
+      },
+      {
+        "bias": "수집 범위 편중",
+        "how_it_applies_here": "한겨레·한국일보·MBN은 본문을 볼 수 없어(언론사가 자동 접근 거부) 그 처리 방식은 판단에 넣지 못했다."
+      }
+    ],
+    "media_take": {
+      "overall": "대부분은 기자단 질의응답 발언을 그대로 옮긴 발언 기사였다. 서울신문은 같은 날 KB 통계와 나란히 놓아 독자가 발언을 수치로 가늠하게 했고, 한국경제는 통계 작성 방식의 장단점을 설명했다. 조선일보 제목은 '폭락'을, 경향신문 부제는 '늘릴 것'을 따옴표 안에 넣어 발언보다 강하게 전했다. 프레시안은 공공 매입 검토 발언을 싣지 않았다. 통계 기관을 향한 문제 제기에 그 기관의 답을 실은 곳은 없었다.",
+      "most_faithful": [
+        {
+          "article_id": "seoul-9e5cb4f586",
+          "why": "발언과 같은 날 통계(고가 단지 하락, 서울 전체 상승, 전망지수 변화)를 함께 실었다.",
+          "evidence": [
+            "seoul-9e5cb4f586#q1",
+            "seoul-9e5cb4f586#q2",
+            "seoul-9e5cb4f586#q3"
+          ]
+        },
+        {
+          "article_id": "hankyung-4bf302ecf1",
+          "why": "통계 방식 쟁점을 설명하며 장점과 한계를 함께 적었다.",
+          "evidence": [
+            "hankyung-4bf302ecf1#q1"
+          ]
+        }
+      ],
+      "most_distorted": [
+        {
+          "article_id": "chosun-a4044b5d08",
+          "why": "주 제목 따옴표 안에 대통령이 가정형으로만 쓴 '폭락'을 현재 상황처럼 넣었다.",
+          "evidence": [
+            "chosun-a4044b5d08#h",
+            "yna-ed721f0991@s15"
+          ]
+        },
+        {
+          "article_id": "khan-621323e794",
+          "why": "부제 따옴표 안에서 '검토를 시켜 놓은 상태'를 '늘릴 것'으로 바꿨다(주 제목은 발언 그대로).",
+          "evidence": [
+            "khan-621323e794#q2",
+            "khan-621323e794@s11"
+          ]
+        }
+      ]
+    },
+    "unasked_questions": [
+      "대통령이 말한 '수십억씩' 하락은 어떤 단지·거래를 근거로 했나(국토부 실거래가 공개시스템에서 확인 가능).",
+      "한국부동산원·KB는 '오르는 쪽으로 자료를 낸다'는 문제 제기에 어떻게 답하나(통계 작성 방법 공개 자료).",
+      "공공 매입임대의 매입 가격 기준은 무엇이며, 하락기 매입이 결과적으로 고가 주택 소유자의 손실을 세금으로 메우는 것은 아닌가."
+    ],
+    "reading_path": [
+      {
+        "order": 1,
+        "article_id": "seoul-9e5cb4f586",
+        "why": "발언과 같은 날 통계를 함께 보고 시장 상황부터 가늠한다."
+      },
+      {
+        "order": 2,
+        "article_id": "yna-ed721f0991",
+        "why": "통신 기사로 발언을 가장 넓게 옮겼다(공공 매입 검토와 상대방 비난에 대한 언급 포함)."
+      },
+      {
+        "order": 3,
+        "article_id": "munhwa-658e29cdd9",
+        "why": "야당의 반박을 읽고 그 주장도 통계와 대조해 본다."
+      }
+    ]
+  },
+  "review": {
+    "mode": "subagent",
+    "reviewed_at": "2026-12-04T22:02:01+09:00",
+    "summary": "비평가 서브에이전트 검토(blocker 5, major 9, minor 7). 가장 큰 지적은 같은 잣대였다(문화일보만 감점·신호, 조선 제목만 판정하고 경향 부제는 보지 않음, AI 견해의 사실 오류). 모두 고쳤고, 고치면서 '주 제목은 판정·부제는 점수', '분석자 확인 한계는 감점하지 않음', '인용 문구가 같은 기사는 독립 출처 1개' 기준을 PLAYBOOK에 넣었다.",
+    "findings": [
+      {
+        "severity": "blocker",
+        "target": "munhwa-658e29cdd9 lean_signals[0], quality.factual_accuracy, quality.headline_honesty",
+        "issue": "문화일보만 '대통령 측 반론·수치 검증 없이 끝남'을 이유로 government −1 신호를 받고, 사실 정확성 4('검증하지 않았다')와 헤드라인 4('사실 여부 검증 안 함')로 감점됐다. 그런데 대통령 발언만 옮기고 '수십억씩' 주장을 수치로 검증하지 않은 연합·경향·프레시안(대통령 발언 23문장)·한경은 lean 신호가 없고 사실 정확성·헤드라인 모두 5점이다. 한쪽 발언만 전하고 수치 검증이 없는 같은 처리에 한쪽만 방향 신호와 감점이 붙은 이중 잣대다. 또 문화일보는 장 대표 비판과 함께 대통령의 원 발언도 실었다(munhwa@s4, @s7. sources_cited에도 대통령 2문장). 대통령 발언만 실은 기사들보다 출처 구성이 오히려 양쪽에 걸쳐 있다. PLAYBOOK 3.14는 주제가 아니라 처리 방식을 보고, 사실 보도는 0으로 매기라고 한다.",
+        "resolution": "문화일보 lean 신호를 뺐다. 반응 기사이고 대통령 원 발언(s4)도 실었으므로 출처 균형 4, 사실 정확성 5, 헤드라인 5로 고쳤다. 검증 부재는 다른 발언 기사와 같게 맥락 점수(3)에만 반영했다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "khan-621323e794 부제(@s3) ↔ chosun-a4044b5d08 framing[0], headline, quality.headline_honesty, mirror_check",
+        "issue": "조선 제목의 따옴표 속 '폭락'에는 value_laden_language 태그, stronger, 헤드라인 2점, media_take 최하위 지목이 붙었다. 경향 부제(khan@s3)도 따옴표 안에 '정부가 매입해 공공임대 늘릴 것'을 넣었다. 그러나 원 발언(khan@s11)은 조건부 '늘리면 되지 않느냐'와 '검토를 시켜 놓은 상태'다. 이는 PLAYBOOK 3.10의 대표 예('검토 중'→'추진')와 같은 강화다. 분석자가 조선 미러 체크에 직접 쓴 규칙(따옴표 안 말을 발언보다 강하게 바꾸면 같은 태그)에도 해당한다. 분석은 조선 부제(q2)를 사실 정확성에 반영했지만 경향 부제는 보지 않았다. 미러 체크 2단계(같은 사건 안에서 대응 표현 찾기)가 실제로는 수행되지 않았다.",
+        "resolution": "같은 기준을 세워 두 기사에 적용했다: 주 제목의 강화는 판정(stronger)과 점수에, 부제의 강화는 점수(4)와 설명에 반영한다. 경향 부제(s3)를 인용(q2)으로 남기고 헤드라인 정직성 4점과 설명에 반영했다. 조선 미러 체크에 khan@s3를 대응 사례로 적고 결론을 썼다. media_take 지목에 경향도 같은 이유로 넣었다. 이 기준을 PLAYBOOK 3.10·3.15에 넣었다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "ai_view.reasoning[3], ai_view.media_take.most_distorted[0]",
+        "issue": "'대통령이 쓰지 않은 폭락'이라고 단정했지만, 대통령은 '제가 집값이 폭락하면'이라고 직접 말했다(yna@s15). 캐시된 중앙·JTBC·SBS·오마이뉴스 기사에도 같은 발언이 있다. 분석 자신의 헤드라인 설명도 가정형으로 썼다고 인정한다. 특정 언론사를 최하위로 지목한 근거 문장이 사실과 다르다. 이대로면 독자는 조선이 대통령이 하지 않은 말을 만들어 넣었다고 받아들이게 된다.",
+        "resolution": "'대통령이 가정형(폭락하면)으로만 쓴 말을 현재 상황 서술처럼 따옴표에 넣었다'로 고치고 근거에 yna@s15를 달았다. 최하위 지목은 경향 부제와 함께 같은 이유로 다시 썼다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "summary.ten_sec, summary.two_min",
+        "issue": "10초 요약은 '강남 3구가 소폭 내렸고 서울 전체는 올랐다'를 출처 없이 단정한다. 이 수치는 F10·F11에서 unverified 상태다(서울신문 단독, KB 원자료 미확인). '소폭'은 원문에 없는 분석자의 평가어이고, 원문은 강남·서초를 '하락폭이 확대'(seoul@s30)로 썼다. 같은 기사에는 대통령 주장 쪽 수치도 있다. 선도아파트 50지수 낙폭이 2023년 1월 이후 가장 컸다는 서술(seoul@s6, @s9)과 서울 매매가격 전망지수의 하락 우세 전환(seoul@s15~s17)이다. 그러나 이 수치들은 10초·2분 요약 어디에도 없다. 결국 핵심 쟁점(발언이 수치보다 강한가)에서 한쪽 수치만 골라 단정한 요약이 되어, 통계가 보여 주는 바에 대해 잘못된 인상을 준다.",
+        "resolution": "10초 요약에서 수치를 뺐다. 2분 요약은 '서울신문이 전한 KB 통계(원자료 미확인)'로 출처·상태를 밝히고 '소폭'을 지웠으며, 선도아파트 50지수 최대 낙폭(F10)과 서울 전체 상승(F11)을 함께 적었다. 전망지수 하락 우세 전환은 F19로 세웠다.",
+        "resolved": true
+      },
+      {
+        "severity": "blocker",
+        "target": "F2, F3, F4, F5, F8 independent_sources, F1.basis",
+        "issue": "서울신문의 대통령 발언 인용 12개 중 9개가 연합뉴스와 문구가 같다(seoul@s19·s20·s24·s25·s26 ↔ yna@s4·s7·s8·s11·s12·s15·s17). 같은 통신 기사나 같은 기자단 녹취에 기댄 것으로 보이므로 PLAYBOOK 3.3에 따라 연합과 하나로 세야 한다. 그런데 F2(5), F3(4), F4(4), F5(5), F8(6)에서 따로 셌다. 경향도 F3·F8 근거 문장(khan@s7, @s13)이 연합과 거의 같다. 사이트는 '독립 출처 N곳'을 그대로 보여 준다. 조선·프레시안·한경은 따로 받아 적은 문구라서 confirmed 상태 자체는 유지된다. F1 basis의 '각자 보도했다'도 이 사실과 맞지 않는다.",
+        "resolution": "인용 문구가 글자·범위까지 같은 기사는 1개로 다시 셌다(F2 3, F3 4, F4 3, F5 4, F6 3, F8 2, F9 2, 새 F15 4). basis마다 묶은 기사를 적었다. F1 basis의 '각자 보도'는 장소·시점 엇갈림 설명으로 바꿨다. 이 셈 방식을 PLAYBOOK 3.3에 넣었다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "chosun-a4044b5d08 headline.explanation, quality.headline_honesty, framing[0]",
+        "issue": "헤드라인 설명에는 본문이 '수십억 원씩 떨어지고 있다'고 전한다는 내용만 있다. 그러나 chosun@s0의 같은 따옴표 안에서 대통령은 '황당할 정도로'라고 말했다. 이를 넣으면 제목과 본문의 차이는 강도 차이 정도다. 3.15 눈금에서 2점은 '본문이 지지하지 않는 인상'이고, '다소 강함'은 3점이다. 또 '폭락'은 가치어라기보다 크기 표현이다. 그래서 value_laden_language 태그는 같은 문제를 헤드라인 판정과 이중으로 센다. 참고로 관련 기사 제목(중앙·동아·세계·MBN)은 '폭락'을 가정형으로만 썼다. 따라서 stronger 판정 자체에는 근거가 있다.",
+        "resolution": "설명에 '황당할 정도로'를 넣어 다시 쓰고 헤드라인 정직성을 3으로 고쳤다. value_laden_language 태그는 헤드라인 판정과 같은 문제를 두 번 세므로 뗐다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "F3, facts(빠진 사실), perspectives V1.key_premises[0]",
+        "issue": "F3는 '수십억씩' 발언과 '어떤 자료·거래를 근거로 했는지 밝히지 않았다'를 한 사실로 묶어 confirmed로 두었다. 원자 단위가 아니고, 발언 사실과 부재 주장을 섞었다. 실제로 대통령은 매물 증가, 거래 감소, 연체 증가, 경매 낙찰률 하락을 근거로 들었다(yna@s8, chosun@s6, pressian@s3~s4, seoul@s20, hankyung@s25). '다 통계적으로 있다'(pressian@s3)는 말도 했다. 밝히지 않은 것은 '수십억' 하락의 구체 단지·거래뿐이다. 그런데 이 근거 지표 발언이 사실 목록에 없다. 그래서 보도 매트릭스에 잡히지 않고, V1 핵심 전제 1번에도 근거 사실이 없다.",
+        "resolution": "F3를 '수십억씩 떨어진다고 말했다'로 줄이고, 근거 지표 발언을 F15로 새로 세워 매트릭스에 넣었다(V1 전제 1의 근거). '구체 단지·거래 미제시'는 사건 사실이 아니라 분석 기사 전체에 대한 관찰이라 AI 견해 근거(reasoning[2])로 옮겼다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "F7, P3.comparisons[0], summary.deep, timeline[0]",
+        "issue": "F7은 대통령이 통계 요구가 '11월 27일 간담회'에서 나왔다고 말했다고 적었다. 그러나 날짜와 자리는 한경의 괄호 삽입 '(지난 27일 열린)'(hankyung@s10)에만 있다. 조선은 '사회대개혁위원회에서도'(chosun@s11)라고만 전했다. 분석은 이 삽입을 전제로 P3(27일 공개 서면브리핑)와 대조해 한경 기사에 unsupported를 붙였다. 한경은 대통령 발언을 그대로 옮겼다. 위원회 요구가 실제로 있었는지는 비공개 부분이라 확인할 수 없다(분석도 반증이 아니라고 적었다). 결국 발언 사실과 발언 내용을 섞어 한 언론사 기사에 '1차 자료에 없음'을 단 셈이다. 같은 내용을 전한 조선과도 다르게 다뤘다.",
+        "resolution": "F7을 '요구가 사회대개혁위원회에서 나왔다고 말했다'로 고치고, '27일 간담회'는 한국경제가 괄호로 덧붙인 날짜라고 basis에 적었다. P3 대조에서 한경 기사에 붙인 unsupported를 뺐고, 공개 자료로 확인할 수 없다는 점을 F7 basis와 summary.deep에 적었다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "F14 (및 이를 근거로 쓴 perspectives V2)",
+        "issue": "F14는 서로 다른 두 발언을 하나로 묶었다. 그러고는 '비난의 주체·표현은 서로 다르게 전했다'고 적어 언론사끼리 엇갈린 것처럼 보이게 한다. 연합이 전한 윤희숙 의원의 '제정신이 아니다'는 공공 매입 발언을 겨냥한 것이다(yna@s15. 캐시된 TV조선 기사도 같은 맥락이다). 프레시안·한경이 전한 '대통령이 미쳤다'는 하락 예측 발언을 겨냥한 것이다(pressian@s4, hankyung@s26). 같은 발언을 다르게 전한 것이 아니다.",
+        "resolution": "F14(윤희숙 의원의 '제정신이 아니다', 공공 매입 발언 대상)와 F16('대통령이 미쳤다', 하락 예측 대상)으로 나눴다. '서로 다르게 전했다'는 basis를 지웠다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "coverage F13 (yna·chosun·khan·pressian·seoul·hankyung)",
+        "issue": "F13(장 대표 페이스북 비판)을 6개 기사에서 omitted로 두었다. 그러면서 다른 설명에는 '야당 대표의 반응은 발언 보도 이후에 나왔다'고 단정했다. 분석 스스로 보도 뒤에 나왔다고 본다면 3.3·3.4에 따라 not_yet이어야 한다. 그런데 게시 시각은 문화일보의 '전날'(munhwa@s3)뿐이라 확인되지 않았다. 첫 속보(16:35) 뒤 약 30분~5시간 사이에 나온 기사들을 '다루지 않음'으로 표시할 근거가 약하다.",
+        "resolution": "장 대표 비판의 첫 보도(중앙일보 11월 29일 20시 55분 제목)를 first_known_at 근거로 달았다. 그 전에 나온 연합·조선·프레시안·서울·한경은 not_yet으로, 그 뒤에 나온 경향(21시 26분)만 omitted(낮음)로 고쳤다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "perspectives V2",
+        "issue": "V1은 지표에서 하락 국면, 통계 편향, 완충 장치로 이어지는 논리 사슬을 갖췄다. 반면 V2는 수치 대비, '체감과 어긋남', '비판이 있다'에 그친다. V2의 가장 강한 논거는 '떨어졌다면서 종부세는 왜 올렸나'(munhwa@s6), 곧 하락 주장과 보유세 부담 증가가 맞지 않는다는 논리다. 그런데 스틸맨에는 '보유세 고지서는 무거워졌고'만 남았고 근거 사실 ID도 없다. 서울신문의 8월 세제개편 이후 하락·보유세 급매물 서술(seoul@s12~s13)도 활용할 수 있었다. 공공 매입 비판은 F14, 즉 상대인 대통령이 요약한 반응을 근거로 삼아 3.7에 어긋난다. '많은 시민의 체감'도 근거가 없다. 분석자가 unasked_questions[2]에 적은 공공 매입 재정 부담 논점도 V2에는 없다.",
+        "resolution": "종부세 논리(munhwa@s6)를 F17로 세워 V2 전제 근거로 달았다. 공공 매입 비판은 대통령의 요약(F14) 대신 당사자 발언(윤희숙, 문화일보 11월 30일 기사 제목)을 근거로 달았다. 근거 없는 '많은 시민의 체감'을 지우고 분량·논리 단계를 V1과 맞췄다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "ai_view.summary, reasoning[0], confidence, strongest_counterargument, my_possible_biases",
+        "issue": "결론('놀라울 정도·수십억씩은 공개 수치보다 강하다')은 강남 3구 평균과 서울 전체만 기준점으로 삼았다. reasoning[0]은 '하락폭은 월 1% 미만'이라고 하면서, 근거로 든 F10 안의 선도아파트 50지수 −1.06%를 다루지 않는다. 같은 기사의 '2023년 1월 이후 최대 낙폭'(seoul@s9)과 전망지수 하락(seoul@s15~s17)도 언급하지 않는다. 근거가 단일 미확인 출처이고 그 안에서도 방향이 엇갈리므로, 확신도 0.6은 눈금(반반 0.5, 엇갈림 0.3 이하)보다 높다. 확신도 설명은 '발언 내용은 확실'과 평가 결론을 섞었다. my_possible_biases에는 이 사건에 바로 해당하는 '숫자 해석의 기준점 선택'이 없다. '원자료 미확인'은 편향이 아니라 한계다. strongest_counterargument도 같은 기사 안의 반대 수치를 쓰지 않아 실제보다 약하다.",
+        "resolution": "선도아파트 50지수 최대 낙폭과 하락 전망 우세 전환을 결론·반론에 함께 다뤘다. 확신도를 0.45로 낮추고 '발언 내용(높음)'과 '표현 강도 평가(낮음)'를 나눠 설명했다. 편향 목록에 '기준점 선택'을 넣고 '원자료 미확인'은 확신도 설명(한계)으로 옮겼다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "ai_view.reading_path[1]",
+        "issue": "reading_path는 프레시안을 '대통령 발언을 가장 자세히 옮긴 기사로 논리 전체를 본다'고 추천한다. 그러나 분석 자체가 프레시안이 F4(공공 매입 검토, core)를 누락했다고 보고 high를 매겼다. 공공 매입은 사건 제목의 절반이다. 한경은 F1~F9·F12·F14를 모두 다뤄 더 포괄적이다.",
+        "resolution": "프레시안 대신 연합뉴스(발언을 가장 넓게 옮긴 통신 기사)를 넣었다.",
+        "resolved": true
+      },
+      {
+        "severity": "major",
+        "target": "seoul-9e5cb4f586·hankyung-4bf302ecf1·chosun-a4044b5d08 quality.factual_accuracy, seoul quality.headline_honesty",
+        "issue": "서울신문은 '원자료를 확인하지 못했지만'을 이유로 사실 정확성 4를 받았다. 이는 기사의 부정확이 아니라 분석자의 확인 한계다. 또 이유에 든 '같은 날 다른 보도의 통계 흐름과 맞는다'를 뒷받침할 기사가 없다(F10·F11은 서울신문 단독이라고 적었다). 반대로 한경에는 출처를 밝히지 않은 본문 서술 '한강벨트로 하락세가 번지고 있다는 점'(hankyung@s24)이 있는데 5점이다. 조선은 대통령 발언으로 귀속된 '매물 사상 최고'(chosun@s6, q2)가 다른 보도로 확인되지 않는다며 4점을 받았다. 확인 안 된 주장에 대한 감점 기준이 기사마다 다르다. 서울신문 헤드라인 4점도 이유(제목 앞뒤 모두 뒷받침됨)와 점수가 맞지 않는다.",
+        "resolution": "분석자의 확인 한계는 감점하지 않는 기준을 세웠다(PLAYBOOK 3.15). 서울신문 사실 정확성 5, 헤드라인 5. 조선 '매물 사상 최고'는 대통령 발언으로 전한 것이라 감점하지 않고 설명에 남겼다. 한경 s24의 출처 없는 시장 서술은 출처 균형 이유에 적었다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "seoul-9e5cb4f586 extraction_check",
+        "issue": "원문 페이지를 다시 받아 대조했다. 추출 의심 문장 2개는 기사 끝 바이라인 뒤 '세줄 요약' 상자에 숨겨진 리드 문단(og:description과 같은 글)이다. 본문 구간 41문장 가운데 캐시에 없는 것은 '구글에서 서울신문 먼저 보기'라는 안내 한 줄뿐이었다. 따라서 '본문은 빠짐없다'는 결론은 맞다. 다만 '페이지 상단 AI 요약 상자'라는 위치 설명은 틀렸다.",
+        "resolution": "위치를 '본문 끝(바이라인 뒤) 세줄 요약 상자의 숨김 리드'로 고쳤다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "hankyung-4bf302ecf1 coverage F4",
+        "issue": "한경은 '내부 검토'를 전하지 않고 '매입 임대를 늘려야 한다고 강조했다'(hankyung@s27)로 썼다. 조선 F9를 8%만 전했다는 이유로 different로 둔 기준을 따르면, 이것도 검토 단계가 빠지고 당위로 강화된 different다.",
+        "resolution": "different로 바꾸고 note('내부 검토' 단계를 빼고 '늘려야 한다고 강조')를 달았다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "F12, F9, F1",
+        "issue": "F12는 P1로 한국부동산원의 주간 발표만 확인됐다. 'KB도 매주 발표한다'와 '국가승인통계'는 한경(hankyung@s16)에만 있다. F9의 independent_sources 3은 8%와 20%를 모두 전한 곳만 세면 2다. F1은 '산행한 뒤 질의응답'이라고 썼지만, 근거로 든 khan@s7은 '산행하던 중'이다. 연합은 춘추관 즉석 간담회(yna@s5), 조선은 쉼터 간담회(chosun@s1)라고 해 장소와 시점이 엇갈린다.",
+        "resolution": "F12를 한국부동산원 주간 발표로 줄이고 KB·국가승인통계 설명은 한경에만 있다고 basis에 적었다. F9 독립 출처를 2로 고쳤다. F1 basis에 장소·시점 엇갈림(연합 춘추관 간담회, 조선 쉼터 간담회, 경향 산행 중)을 적었다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "facts, summary.deep, ai_view.summary",
+        "issue": "분석은 통계 방식 문제 제기가 '통계 기관의 답 없이 전달됐다'고 쓴다. 그런데 한경이 전한 국토부의 격주 공표·대체 지표 논의(hankyung@s19, 익명 전언)는 사실 목록에 없다. 정부 쪽에서도 변경을 논의하고 있다는 맥락이라 해석에 영향을 준다.",
+        "resolution": "국토부 공표 주기 논의(hankyung@s19)를 F18(unverified, 출처 없는 전언)로 넣고 요약·AI 견해(reasoning[3])에 반영했다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "summary.ten_sec, summary.two_min, title",
+        "issue": "요약은 '핵심 지역 집값이 놀라울 정도로 떨어진다', '강남은 일부 반납, 나머지는 폭등'처럼 발언을 바꿔 쓴 문장을 따옴표에 넣었다. 조선 제목에 적용한 '따옴표 안에는 원래 말' 기준을 분석 본문도 지켜야 한다. 제목의 '핵심지'는 대통령의 표현이니 따옴표를 치는 편이 낫다. 2분 요약은 F13(unverified)을 출처 표시 없이 쓴다.",
+        "resolution": "요약 따옴표 안에는 원래 말만 남기고 바꿔 쓴 부분은 따옴표를 뺐다. 사건 제목의 '핵심 지역'에 따옴표를 쳤다. 장 대표 발언에는 '문화일보 보도에 따르면'을 붙였다. F13의 따옴표도 원문 그대로 고쳤다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "timeline",
+        "issue": "보도 전개의 첫 항목이 조선(17:02)이라 조선이 첫 보도처럼 보인다. 실제 첫 보도는 16:35 연합·뉴시스 속보다(related_articles yna-eca071ca10, newsis-7a0bf652e8).",
+        "resolution": "16시 35분 첫 속보(연합·뉴시스) 항목을 추가하고 타임라인을 시간순으로 정렬했다.",
+        "resolved": true
+      },
+      {
+        "severity": "minor",
+        "target": "data/outlets (평판 성향), coverage_scope_note",
+        "issue": "data/outlets/가 비어 있어 평판 성향의 근거가 저장소에 없다. 그래서 같은 잣대 표의 성향 열과 aggregate.py의 일치·이탈 계산에 근거가 없다.",
+        "resolution": "평판 성향 프로필은 다음 단계에서 출처와 함께 만든다. 이 사건의 판정은 성향을 근거로 쓰지 않았고, coverage_scope_note에 프로필이 아직 없다는 점을 적었다.",
+        "resolved": true
+      }
+    ],
+    "raw_sha256": "94e4c577469d07865400bf73a33e5e27beed68d0732d1862c405b1c417b36666"
+  },
+  "changelog": [
+    {
+      "at": "2026-12-04T19:30:00+09:00",
+      "run_id": "20261130-1723",
+      "summary": "사건 분석 초안 작성(리허설 실행)"
+    },
+    {
+      "at": "2026-12-04T22:58:07+09:00",
+      "run_id": "20261130-1723",
+      "summary": "비평가 검토 21건 반영(같은 잣대·독립 출처 셈·요약 수치·AI 견해 사실 오류 수정). 누락 중요도를 materiality 규칙(3.13)으로 다시 계산"
+    }
+  ],
+  "derived": {
+    "computed_at": "2026-12-04T23:02:35+09:00",
+    "outlets_covering": [
+      "chosun",
+      "dailian",
+      "donga",
+      "hani",
+      "hankookilbo",
+      "hankyung",
+      "ichannela",
+      "joongang",
+      "jtbc",
+      "khan",
+      "kmib",
+      "mbn",
+      "mk",
+      "munhwa",
+      "newsis",
+      "nocutnews",
+      "ohmynews",
+      "pressian",
+      "sbs",
+      "sedaily",
+      "segye",
+      "seoul",
+      "tvchosun",
+      "yna",
+      "ytn"
+    ],
+    "coverage_by_outlet": {
+      "F1": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F2": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F3": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F4": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "high"
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "different",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": "'내부 검토' 단계를 빼고 '매입 임대를 늘려야 한다고 강조했다'(s27)로 썼다.",
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F5": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F6": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "medium"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F7": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "low"
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F8": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F9": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "different",
+          "article_id": "chosun-a4044b5d08",
+          "note": "8%만 전하고 '20% 정도는 돼야 한다'는 부분은 없다.",
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F10": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "medium"
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "omitted",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": "medium"
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F11": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "medium"
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "omitted",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": "medium"
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F12": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "low"
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F13": {
+        "yna": {
+          "status": "not_yet",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "not_yet",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "not_yet",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "not_yet",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "not_yet",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F14": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "low"
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "omitted",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": "low"
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F15": {
+        "yna": {
+          "status": "reported",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "reported",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "reported",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": null
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      },
+      "F16": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "reported",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F17": {
+        "yna": {
+          "status": "not_yet",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": null
+        },
+        "chosun": {
+          "status": "not_yet",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": null
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "not_yet",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": null
+        },
+        "seoul": {
+          "status": "not_yet",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "not_yet",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "reported",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": null
+        }
+      },
+      "F18": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "low"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "low"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "low"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "low"
+        },
+        "seoul": {
+          "status": "omitted",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": "low"
+        },
+        "hankyung": {
+          "status": "reported",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": null
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "low"
+        }
+      },
+      "F19": {
+        "yna": {
+          "status": "omitted",
+          "article_id": "yna-ed721f0991",
+          "note": null,
+          "significance": "medium"
+        },
+        "chosun": {
+          "status": "omitted",
+          "article_id": "chosun-a4044b5d08",
+          "note": null,
+          "significance": "medium"
+        },
+        "khan": {
+          "status": "omitted",
+          "article_id": "khan-621323e794",
+          "note": null,
+          "significance": "medium"
+        },
+        "pressian": {
+          "status": "omitted",
+          "article_id": "pressian-767ce43ffe",
+          "note": null,
+          "significance": "medium"
+        },
+        "seoul": {
+          "status": "reported",
+          "article_id": "seoul-9e5cb4f586",
+          "note": null,
+          "significance": null
+        },
+        "hankyung": {
+          "status": "omitted",
+          "article_id": "hankyung-4bf302ecf1",
+          "note": null,
+          "significance": "medium"
+        },
+        "munhwa": {
+          "status": "omitted",
+          "article_id": "munhwa-658e29cdd9",
+          "note": null,
+          "significance": "medium"
+        }
+      }
+    },
+    "blindspot": {
+      "not_covered": [
+        "newstapa"
+      ],
+      "collection_unavailable": [],
+      "collection_gap": [
+        "news1"
+      ],
+      "window": [
+        "2026-11-29T16:35:11+09:00",
+        "2026-11-30T16:35:11+09:00"
+      ],
+      "skew": null,
+      "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
+    },
+    "lean_distribution": {
+      "unknown": 25
+    },
+    "headlines": [
+      {
+        "article_id": "yna-eca071ca10",
+        "outlet_id": "yna",
+        "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T16:35:11+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "newsis-7a0bf652e8",
+        "outlet_id": "newsis",
+        "title": "[속보]이 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 안정될 것\"",
+        "published_at": "2026-11-29T16:35:15+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-627e940208",
+        "outlet_id": "yna",
+        "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T16:36:40+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sedaily-e640822a0b",
+        "outlet_id": "sedaily",
+        "title": "李대통령 “부동산 핵심지역, 놀라울 정도로 가격 많이 하락”",
+        "published_at": "2026-11-29T16:36:52+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankyung-71f0b397dd",
+        "outlet_id": "hankyung",
+        "title": "李 대통령 \"핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T16:41:18+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "newsis-8a8b66ab18",
+        "outlet_id": "newsis",
+        "title": "이 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \"",
+        "published_at": "2026-11-29T16:41:59+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ichannela-7585e133df",
+        "outlet_id": "ichannela",
+        "title": "이 대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+        "published_at": "2026-11-29T16:44:15+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mbn-b98d50c869",
+        "outlet_id": "mbn",
+        "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T16:49:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "joongang-45c44ce8e8",
+        "outlet_id": "joongang",
+        "title": "李 “핵심지 집값 수십억씩 떨어져…폭락 땐 공공이 매입 검토”",
+        "published_at": "2026-11-29T16:51:16+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "jtbc-2b02aa9562",
+        "outlet_id": "jtbc",
+        "title": "이 대통령 \"핵심 지역 집값 수십억씩 떨어져\"…폭락 대비 공공 매입 검토",
+        "published_at": "2026-11-29T16:52:12+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "dailian-bf99836115",
+        "outlet_id": "dailian",
+        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도로 하락…전월세 장기적 안정”",
+        "published_at": "2026-11-29T16:56:22+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mbn-d70034bab7",
+        "outlet_id": "mbn",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도로 하락…폭락 땐 공공매입 검토\"",
+        "published_at": "2026-11-29T16:58:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-2789d454a4",
+        "outlet_id": "donga",
+        "title": "李 “핵심 지역들, 수십억 원씩 떨어져…폭락땐 공공매입임대 검토”",
+        "published_at": "2026-11-29T17:00:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "chosun-a4044b5d08",
+        "outlet_id": "chosun",
+        "title": "李 “핵심지 집값 수십억 폭락... 공공이 사들여 임대 검토”",
+        "published_at": "2026-11-29T17:02:24+09:00",
+        "analyzed": true,
+        "verdict": "stronger",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ichannela-0d8a0e06c8",
+        "outlet_id": "ichannela",
+        "title": "이 대통령 “핵심지역 부동산 놀라울 정도로 떨어져”",
+        "published_at": "2026-11-29T17:05:03+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "seoul-202ce1e6bc",
+        "outlet_id": "seoul",
+        "title": "李대통령 “핵심 지역 부동산 놀라울 정도로 떨어져…전·월세 장기적으로는 안정”",
+        "published_at": "2026-11-29T17:08:13+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "segye-2480d28082",
+        "outlet_id": "segye",
+        "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+        "published_at": "2026-11-29T17:08:30+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankookilbo-cc9df0124b",
+        "outlet_id": "hankookilbo",
+        "title": "이 대통령 \"핵심 지역 집값 놀라울 정도로 떨어져... 과도한 하락 대비해야\"",
+        "published_at": "2026-11-29T17:22:21+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ohmynews-20720853ee",
+        "outlet_id": "ohmynews",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T17:24:36+09:00",
+        "analyzed": false,
+        "reason": "duplicate_of_wire",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hani-7eebe309f7",
+        "outlet_id": "hani",
+        "title": "이 대통령 “핵심지 집값 수십억씩 떨어져”…공공매입 검토 지시",
+        "published_at": "2026-11-29T17:27:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "tvchosun-6254befca2",
+        "outlet_id": "tvchosun",
+        "title": "李 \"핵심지 집값 놀랄 정도로 떨어져…쉬쉬하고 있을 뿐\"",
+        "published_at": "2026-11-29T17:31:56+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "dailian-2f632657a5",
+        "outlet_id": "dailian",
+        "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토”",
+        "published_at": "2026-11-29T17:33:20+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "seoul-9e5cb4f586",
+        "outlet_id": "seoul",
+        "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
+        "published_at": "2026-11-29T17:43:53+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "newsis-f021448d69",
+        "outlet_id": "newsis",
+        "title": "이 대통령, \"핵심지역 부동산 놀라울 정도로 떨어져…전월세 장기적으로 안정될 것 \" [뉴시스Pic]",
+        "published_at": "2026-11-29T17:46:16+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "hankyung-4bf302ecf1",
+        "outlet_id": "hankyung",
+        "title": "李 \"핵심지 수십억 떨어져도 쉬쉬…부동산 통계 월 단위로 바꿔야\"",
+        "published_at": "2026-11-29T17:50:10+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "yna-ed721f0991",
+        "outlet_id": "yna",
+        "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+        "published_at": "2026-11-29T17:53:16+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sedaily-e343661d17",
+        "outlet_id": "sedaily",
+        "title": "李대통령 “핵심지역 수십억 떨어져도 쉬쉬…매입임대 검토”",
+        "published_at": "2026-11-29T17:53:35+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mk-f05f418c7c",
+        "outlet_id": "mk",
+        "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+        "published_at": "2026-11-29T18:01:11+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "pressian-767ce43ffe",
+        "outlet_id": "pressian",
+        "title": "李대통령 \"부동산 폭탄 터질 때 피해 줄이는 게 내 사명\"",
+        "published_at": "2026-11-29T18:06:13+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "segye-b85dfe6926",
+        "outlet_id": "segye",
+        "title": "李 “부동산 고평가… ‘위험한 폭탄 돌리기’란 생각 변함없어”",
+        "published_at": "2026-11-29T18:27:55+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "seoul-45f6150003",
+        "outlet_id": "seoul",
+        "title": "李 “핵심지 집값 놀라울 정도로 많이 떨어져”",
+        "published_at": "2026-11-29T18:32:20+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "sbs-35d262948c",
+        "outlet_id": "sbs",
+        "title": "이 대통령 \"핵심지 부동산 놀랄 정도 떨어져…전월세 장기적 안정\"",
+        "published_at": "2026-11-29T18:39:36+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "newsis-b9840517f2",
+        "outlet_id": "newsis",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+        "published_at": "2026-11-29T18:45:03+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-6eb2f7f944",
+        "outlet_id": "ytn",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져...전월세 장기적 안정\"",
+        "published_at": "2026-11-29T18:48:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ichannela-004a2b27e4",
+        "outlet_id": "ichannela",
+        "title": "이 대통령 “핵심지 부동산 황당할 정도로 떨어져”",
+        "published_at": "2026-11-29T18:53:16+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "munhwa-28aae4ad95",
+        "outlet_id": "munhwa",
+        "title": "李대통령 “핵심 지역 집값 놀랄 정도로 떨어져…폭락 대비해야”",
+        "published_at": "2026-11-29T18:58:36+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ohmynews-93b9c1ad31",
+        "outlet_id": "ohmynews",
+        "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
+        "published_at": "2026-11-29T19:22:24+09:00",
+        "analyzed": false,
+        "reason": "duplicate_of_wire",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "mk-3ba942d4e2",
+        "outlet_id": "mk",
+        "title": "李 \"부동산 위험한 폭탄 돌리기 … 수십억 떨어져도 쉬쉬\"",
+        "published_at": "2026-11-29T20:12:48+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "nocutnews-3c34527c2b",
+        "outlet_id": "nocutnews",
+        "title": "李대통령 \"핵심지역 놀랍게 떨어져…과도한 하락 대비해야\"",
+        "published_at": "2026-11-29T20:21:24+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "joongang-31b18a8bb5",
+        "outlet_id": "joongang",
+        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인…강남 빼면 폭등”",
+        "published_at": "2026-11-29T20:55:10+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "khan-5e47a6a506",
+        "outlet_id": "khan",
+        "title": "기자 120명과 산행 → 청 구내식당서 오찬 → 깜짝 질의응답…이 대통령의 바빴던 주말",
+        "published_at": "2026-11-29T21:07:00+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "khan-621323e794",
+        "outlet_id": "khan",
+        "title": "이 대통령 “핵심지 집값 정말 황당할 정도로 떨어져”",
+        "published_at": "2026-11-29T21:26:00+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "kmib-1f6690d599",
+        "outlet_id": "kmib",
+        "title": "“부동산 폭탄 돌리기⋯ 피해 줄이는 게 내 사명”",
+        "published_at": "2026-11-29T21:40:27+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-d78f92dfa8",
+        "outlet_id": "donga",
+        "title": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
+        "published_at": "2026-11-29T22:59:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "segye-0d69583445",
+        "outlet_id": "segye",
+        "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+        "published_at": "2026-11-30T06:00:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "munhwa-658e29cdd9",
+        "outlet_id": "munhwa",
+        "title": "장동혁 “李대통령, 이 정도면 부동산 폭락 호소인”",
+        "published_at": "2026-11-30T07:40:09+09:00",
+        "analyzed": true,
+        "verdict": "consistent",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "donga-05babb0c8d",
+        "outlet_id": "donga",
+        "title": "“서울 집값 떨어질 것”…하락 전망 1년4개월 만에 우세",
+        "published_at": "2026-11-30T14:59:08+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "munhwa-e05f20d540",
+        "outlet_id": "munhwa",
+        "title": "윤희숙 “아파트 사들여 가격 안정? 아파트가 정부미냐”",
+        "published_at": "2026-11-30T15:32:59+09:00",
+        "analyzed": false,
+        "reason": "same_outlet_covered",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
+        "article_id": "ytn-74d459054a",
+        "outlet_id": "ytn",
+        "title": "\"핵심지 부동산 놀랄 정도 떨어져\" vs \"폭락 호소인\" [정치 ON]",
+        "published_at": "2026-11-30T16:38:00+09:00",
+        "analyzed": false,
+        "reason": "cap_reached",
+        "lean_value": null,
+        "lean_group": "unknown"
+      }
+    ],
+    "articles": {
+      "yna-ed721f0991": {
+        "sentence_stats": {
+          "fact": 4,
+          "claim": 20,
+          "interpretation": 3,
+          "opinion": 0,
+          "other": 1,
+          "body": 27
+        },
+        "source_balance": {
+          "total_sentences": 20,
+          "by_stance": {
+            "V1": 20
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 16
+      },
+      "chosun-a4044b5d08": {
+        "sentence_stats": {
+          "fact": 2,
+          "claim": 23,
+          "interpretation": 1,
+          "opinion": 0,
+          "other": 0,
+          "body": 26
+        },
+        "source_balance": {
+          "total_sentences": 17,
+          "by_stance": {
+            "V1": 17
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 14
+      },
+      "khan-621323e794": {
+        "sentence_stats": {
+          "fact": 2,
+          "claim": 22,
+          "interpretation": 1,
+          "opinion": 0,
+          "other": 0,
+          "body": 25
+        },
+        "source_balance": {
+          "total_sentences": 19,
+          "by_stance": {
+            "V1": 19
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 15
+      },
+      "pressian-767ce43ffe": {
+        "sentence_stats": {
+          "fact": 0,
+          "claim": 23,
+          "interpretation": 0,
+          "opinion": 0,
+          "other": 1,
+          "body": 23
+        },
+        "source_balance": {
+          "total_sentences": 23,
+          "by_stance": {
+            "V1": 23
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 16
+      },
+      "seoul-9e5cb4f586": {
+        "sentence_stats": {
+          "fact": 23,
+          "claim": 8,
+          "interpretation": 2,
+          "opinion": 0,
+          "other": 13,
+          "body": 33
+        },
+        "source_balance": {
+          "total_sentences": 8,
+          "by_stance": {
+            "neutral": 2,
+            "V1": 6
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 19
+      },
+      "hankyung-4bf302ecf1": {
+        "sentence_stats": {
+          "fact": 3,
+          "claim": 26,
+          "interpretation": 3,
+          "opinion": 0,
+          "other": 1,
+          "body": 32
+        },
+        "source_balance": {
+          "total_sentences": 18,
+          "by_stance": {
+            "V1": 17,
+            "neutral": 1
+          },
+          "anonymous_sentences": 1,
+          "anonymous_ratio": 0.056
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      },
+      "munhwa-658e29cdd9": {
+        "sentence_stats": {
+          "fact": 1,
+          "claim": 5,
+          "interpretation": 2,
+          "opinion": 0,
+          "other": 1,
+          "body": 8
+        },
+        "source_balance": {
+          "total_sentences": 6,
+          "by_stance": {
+            "V2": 4,
+            "V1": 2
+          },
+          "anonymous_sentences": 0,
+          "anonymous_ratio": 0.0
+        },
+        "alignment": [],
+        "deviates": false,
+        "quality_total": 17
+      }
+    },
+    "fact_status_counts": {
+      "confirmed": 12,
+      "unverified": 7
+    }
+  },
+  "validation": {
+    "passed": true,
+    "at": "2026-12-04T22:58:12+09:00",
+    "validator_version": "2.0.0",
+    "content_sha256": "87eab09e4c41d031caa447814f30d3601c3e0ea35f8c55f25196b66688b8590b",
+    "errors": [],
+    "warnings": [
+      "yna-ed721f0991#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "yna-ed721f0991#q3: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "pressian-767ce43ffe#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "munhwa-658e29cdd9#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "seoul-9e5cb4f586: 본문 추출 의심(본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «KB부동산 11월)을 분석자가 원문과 대조했다고 기록함 — 비평가 확인 대상: 원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 본문 끝(바이라인 뒤) '세줄 요약' 상자에 숨겨진 리드 문단이고, 기사 본문은 ",
+      "강한 평가 표현 [facts/12/text]: ['황당']",
+      "강한 평가 표현 [articles/1/headline/explanation]: ['황당']",
+      "강한 평가 표현 [articles/2/headline/explanation]: ['황당']",
+      "강한 평가 표현 [review/findings/5/resolution]: ['황당']"
+    ],
+    "stats": {
+      "primary_verified": {
+        "P1": "2844c05d929df58b35298c09d175ac1e2d22e9d05710f2923b956105d8f2db38",
+        "P3": "1b61b3b532875099a6e8dbf7963cb3ace5f6acb801b19ff1a205e9516f0b6a09"
+      },
+      "facts": 19,
+      "articles": 7,
+      "related": 42,
+      "primary_sources": 4,
+      "quotes": 15
+    }
+  }
+}

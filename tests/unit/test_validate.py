@@ -338,3 +338,50 @@ def test_safety_scan_covers_reviews(tmp_path, monkeypatch):
     (tmp_path / "reviews" / "x.json").write_text(_j.dumps({"summary": "이 신문은 의도적으로 조작했다", "findings": []}, ensure_ascii=False), encoding="utf-8")
     out = validate.safety_scan_data()
     assert any("reviews" in k for k in out)
+
+
+def _wire_rewrite_setup(event):
+    """F1을 1차 자료 없이 두 언론사 기사만으로 confirmed로 두고, 조선을 연합 받아쓰기로 표시한다."""
+    f = event["facts"][0]
+    f["evidence"] = ["yna-00000000a1@s0", "chosun-00000000b2@s1"]
+    f["independent_sources"] = 2
+    ch = event["articles"][1]
+    ch["genre"] = "wire_rewrite"
+    ch["wire_basis"] = "yna-00000000a1 — 문장 절반 이상이 같다"
+    return f, ch
+
+
+def test_wire_rewrite_not_independent_for_facts_the_wire_reported(check, event):
+    _wire_rewrite_setup(event)
+    assert "confirmed는" in errors_of(check(event))
+
+
+def test_wire_rewrite_counts_for_facts_absent_from_wire(check, event):
+    _wire_rewrite_setup(event)
+    yna_cov = next(c for c in event["articles"][0]["coverage"] if c["fact_id"] == "F1")
+    yna_cov.clear()
+    yna_cov.update({"fact_id": "F1", "status": "omitted", "significance": "low", "alternative_explanations": ["통신 기사가 다루지 않은 내용"]})
+    assert "confirmed는" not in errors_of(check(event))
+
+
+def test_wire_rewrite_without_identifiable_basis_never_counts(check, event):
+    _, ch = _wire_rewrite_setup(event)
+    ch["wire_basis"] = "어느 통신 기사인지 모름"
+    yna_cov = next(c for c in event["articles"][0]["coverage"] if c["fact_id"] == "F1")
+    yna_cov.clear()
+    yna_cov.update({"fact_id": "F1", "status": "omitted", "significance": "low", "alternative_explanations": ["통신 기사가 다루지 않은 내용"]})
+    assert "confirmed는" in errors_of(check(event))
+
+
+def test_wire_rewrite_requires_basis(check, event):
+    _, ch = _wire_rewrite_setup(event)
+    del ch["wire_basis"]
+    assert "wire_basis" in errors_of(check(event))
+
+
+def test_journalist_name_heuristic_skips_common_noun_uses():
+    import validate
+    for s in ["기사 핵심은 기자 해석이다.", "노컷뉴스의 '~로 보인다'는 기자 자신의 해석이다.", "이 문장들과 기자 해석에 기댄다.", "근거와 함께 기자 판단으로 썼다.", "현장 기자들이 전했다."]:
+        assert validate.journalist_name_hit(s) is None, s
+    for s in ["홍길동 기자는 이렇게 썼다.", "이 기사는 기자 홍길동.", "김지은 기자의 기사"]:
+        assert validate.journalist_name_hit(s), s
