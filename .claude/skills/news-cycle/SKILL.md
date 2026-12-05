@@ -20,7 +20,7 @@ python scripts/runlog.py start
   python scripts/runlog.py finish --notes .cache/run-notes.json
   python scripts/publish.py
   ```
-- 오늘이 일요일이고 KST 21시 이후면 이번 실행은 **주간 대칭성 테스트 실행**이다(9단계).
+- 오늘이 일요일(KST)이고 KST 6시 이후이며 오늘 날짜의 대칭성 테스트 결과(`tests/symmetry/results/{오늘}/`)가 아직 없으면 이번 실행은 **주간 대칭성 테스트 실행**이다(9단계). 실행 시각을 바꿔도 일요일마다 한 번만 돈다.
 
 ## 1. 이어받기 (PLAYBOOK 7.1)
 
@@ -105,7 +105,7 @@ python scripts/publish.py
 
 결과를 끝에 한 줄로 보고한다.
 
-## 9. (일요일 마지막 실행만) 대칭성 테스트 — PLAYBOOK 8절
+## 9. (일요일 첫 대상 실행만) 대칭성 테스트 — PLAYBOOK 8절
 
 ```bash
 python scripts/symmetry_check.py prepare          # 무작위 순서의 가상 기사 목록
