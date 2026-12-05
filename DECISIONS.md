@@ -316,3 +316,24 @@ CRON_TZ=Asia/Seoul 7 7,12,18,22 * * *
 
 **한계**
 - 평판 성향은 2차 자료 중심이라 확신도가 낮다. 판정에는 쓰지 않고(블라인드 판독), 사건별 '어떤 성향 언론이 다뤘나'와 관측 성향과의 비교에만 쓴다.
+
+## D-014 배포·자동화는 GitHub Actions, 분석만 Claude 예약 작업 (2026-12-05 기록)
+
+D-013에서 정한 매시간 메타데이터 수집과 CI 재검증을 워크플로로 구현했다(`.github/workflows/`).
+
+| 워크플로 | 언제 | 하는 일 |
+|---|---|---|
+| `deploy.yml` | main에 data·site·scripts·schemas·config가 바뀌면, 수동 | pytest → 집계 → `validate.py --ci --live`(원문 재검증, CI 전용 장부는 Actions 캐시) → Astro 빌드·Pagefind → Pages 배포 |
+| `collect.yml` | 매시간 37분 | `collect.py`로 메타데이터(제목·URL·언론사·시각)만 수집해 커밋. 본문은 받지 않는다. LLM을 부르지 않는다 |
+| `merge-news-data.yml` | `claude/news-data`에 푸시되면 | pytest·`validate.py --ci`·`--safety` 통과 시에만 main 위로 rebase(JSON 단위 충돌 병합)해 합치고, main 기준 배포를 요청 |
+| `issue-to-queue.yml` | '분석 요청' 이슈가 열리면 | 첫 URL만 뽑아 검사(포털 거부, 중복 제거)한 뒤 `data/queue.json`에 넣고 이슈에 답한다 |
+
+**이렇게 나눈 이유**
+- LLM이 필요한 일(사건 확정·분석·비평)만 Claude 예약 작업이 한다. 나머지(수집·검증·배포)는 결정적인 코드라 Actions가 맡는다. 예약 작업이 하루 4번뿐이라 그 사이 수집 공백이 생기는 문제도 매시간 수집으로 줄인다.
+- 검증은 두 번이다. 예약 작업 안에서 `validate.py --write`로 스탬프를 찍고, 배포 때 CI가 스탬프를 믿지 않고 원문을 다시 받아 확인한다(위조 스탬프 방지, D-013 B1).
+- GITHUB_TOKEN으로 한 푸시는 다른 워크플로를 깨우지 않는다. 그래서 수집 커밋은 배포를 일으키지 않고(매시간 재배포 방지), 폴백 병합은 `workflow_dispatch`로 배포를 직접 요청한다(Pages 환경은 main 배포만 받는다).
+- 이슈 본문은 누구나 쓸 수 있으므로 셸에 끼워 넣지 않고 환경 변수로만 넘긴다.
+
+**한계**
+- 언론사가 GitHub Actions IP를 막으면 CI 재검증이 실패하고 그 사건은 게시되지 않는다(fail-closed). 장부에 이미 통과 기록이 있는 사건은 다시 받지 않는다.
+- 매시간 수집 커밋 때문에 저장소 커밋 수가 많아진다.

@@ -228,3 +228,23 @@ def test_mask_text_removes_name_before_outlet_byline():
     assert "김형규" not in out
     assert "김형규" not in fetch.mask_text("[김형규/기자] 보도")
     assert fetch.mask_text("KBS 뉴스") == "[언론사] 뉴스"
+
+
+def test_issue_to_queue_parses_form_body_and_rejects_portals():
+    import issue_to_queue as iq
+    body = "분석을 요청할 기사 URL:\nhttps://www.hani.co.kr/arti/politics/1.html\n\n메모(선택):\n제목이 과장 같다\n\n---\n안내"
+    url, note, why = iq.parse_issue("분석 요청: www.hani.co.kr", body)
+    assert url == "https://www.hani.co.kr/arti/politics/1.html" and note == "제목이 과장 같다" and why == ""
+    url, _, why = iq.parse_issue("분석 요청", "분석을 요청할 기사 URL:\nhttps://n.news.naver.com/article/001/1\n")
+    assert url is None and "포털" in why
+    assert iq.parse_issue("x", "URL 없음")[0] is None
+
+
+def test_issue_to_queue_dedupes_and_ignores_shell_like_text():
+    import issue_to_queue as iq
+    q = {"requests": []}
+    body = "분석을 요청할 기사 URL:\nhttps://www.khan.co.kr/a?utm_source=x $(rm -rf /)\n"
+    q, res, _ = iq.enqueue(7, "분석 요청", body, q)
+    assert res == "queued" and q["requests"][0]["url"].startswith("https://www.khan.co.kr/a") and "$(" not in q["requests"][0]["url"]
+    q, res, _ = iq.enqueue(8, "분석 요청", "https://www.khan.co.kr/a", q)
+    assert res == "duplicate"

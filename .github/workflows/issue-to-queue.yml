@@ -1,0 +1,69 @@
+# 사이트의 '분석 요청' 양식이 연 이슈를 data/queue.json 요청으로 옮긴다. 다음 정기 실행이 처리한다.
+# 이슈 제목·본문은 누구나 쓸 수 있는 입력이라 셸 명령에 끼워 넣지 않고 환경 변수로만 넘긴다.
+name: issue to queue
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  enqueue:
+    if: startsWith(github.event.issue.title, '분석 요청') || contains(github.event.issue.labels.*.name, 'analysis-request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Python 의존성
+        run: pip install -r requirements.txt
+
+      - name: 큐에 넣기
+        id: q
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          out="$(python scripts/issue_to_queue.py | tail -n 1)"
+          echo "result=$(echo "$out" | python -c 'import json,sys; print(json.load(sys.stdin)["result"])')" >> "$GITHUB_OUTPUT"
+          echo "$out" > "$RUNNER_TEMP/queue-result.json"
+
+      - name: 커밋·푸시
+        if: steps.q.outputs.result == 'queued'
+        env:
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/publish.py --message "data: 분석 요청 큐 추가(이슈 #$NUM)"
+
+      - name: 이슈에 답하기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          python - "$RUNNER_TEMP/queue-result.json" > "$RUNNER_TEMP/comment.md" <<'PY'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          msg = {
+              "queued": "요청을 분석 대기열(data/queue.json)에 넣었습니다. 다음 정기 실행 때 처리하고, 결과는 사이트와 이 저장소에 남습니다.",
+              "duplicate": "이미 대기열에 있는 요청입니다.",
+          }.get(r["result"], "요청을 받지 못했습니다: " + r.get("reason", ""))
+          print(msg)
+          PY
+          gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"

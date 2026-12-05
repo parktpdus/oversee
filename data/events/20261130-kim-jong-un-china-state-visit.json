@@ -16,7 +16,7 @@
     "CN"
   ],
   "created_at": "2026-12-04T22:30:00+09:00",
-  "updated_at": "2026-12-04T22:58:07+09:00",
+  "updated_at": "2026-12-05T13:20:31+09:00",
   "event_period": {
     "start": "2026-11-30",
     "end": "2026-12-03"
@@ -660,7 +660,7 @@
       },
       "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 사진 설명(신압록강대교 개통식 사진, 단둥 가림막 사진)이고 본문은 빠짐없다.",
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "289b5886342339840f864594d77c36dbaf3779f75393adf8eddba4e35d8a65c9",
         "quotes_sha256": "4f940d6c550e62d9e86bb167ebf96275267ecb8f902821e275095dcca009e272",
         "sentence_count": 34,
@@ -922,7 +922,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "d78cad8ebbfbdb8928c1623e818e83e853d4a18349b7c1eb5704e1e456e34e38",
         "quotes_sha256": "aacc115d86df0aefd88801f428b6b0256261b26b44bd71b36d4b98aa45d4f418",
         "sentence_count": 14,
@@ -1160,7 +1160,7 @@
       },
       "wire_basis": "yna-5c1eba6152 — 본문 8문장 중 4문장이 연합뉴스 문장과 유사도 0.69~0.87이고 2문장(s6·s7)은 연합뉴스 문장을 옮기거나 합쳤다. 청와대 대변인 발언 화면(s11)과 조선중앙통신 인용(s5)은 따로 있다.",
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "d8d88e8c7e2c007ff1e619c1af5093e536131046942d9e3490b48cba16914df5",
         "quotes_sha256": "cc9d7f7d6f6f7cf3c40649b124787690db1a4c3250b0260410f8a53e33cfa0a9",
         "sentence_count": 13,
@@ -1439,7 +1439,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "4d2c941de8ae204a160423c82351f0f54eb56cebd2c239384e011d098fe10c42",
         "quotes_sha256": "1e39346caddefa3263f6855a340db8ac25911945b79e648d025836cbfd909562",
         "sentence_count": 33,
@@ -1672,7 +1672,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "d2b89ff233970ab03868784199ae3f0946ba3053f6c2dde18f22c2abda0866ed",
         "quotes_sha256": "37bd31652cfdb545eec8d006fd0ec8bf97d22466f5114f8ee4f88c00042abd0b",
         "sentence_count": 13,
@@ -1949,7 +1949,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "afedb9662fdcadafe5e58aec8ee4439105c1644cd62964d8e59365fc331cf08c",
         "quotes_sha256": "24192d219b1f336dd57f3ea100b37a43a7191cb9fec96ef60165fa192791a3c7",
         "sentence_count": 19,
@@ -2224,7 +2224,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-04T22:58:12+09:00",
+        "verified_at": "2026-12-05T13:20:32+09:00",
         "text_sha256": "98910a3e506f647e8adb4cd12c09a3f79521b9babdbfb4976274765edc1fde16",
         "quotes_sha256": "e9556e9fc2132fba5da469f58850d0ec2d4222164437306e0597900583a37526",
         "sentence_count": 13,
@@ -3570,6 +3570,14 @@
       "reason_not_analyzed": "same_outlet_covered"
     },
     {
+      "id": "hani-e288350def",
+      "outlet_id": "hani",
+      "url": "https://www.hani.co.kr/arti/english_edition/e_northkorea/1289723.html",
+      "title": "What a potential Kim-Xi summit could mean for North Korea",
+      "published_at": "2026-11-30T11:59:00+09:00",
+      "reason_not_analyzed": "text_access_blocked"
+    },
+    {
       "id": "hankookilbo-f337740235",
       "outlet_id": "hankookilbo",
       "url": "https://www.hankookilbo.com/news/article/A2026113011200001352",
@@ -3856,6 +3864,14 @@
       "title": "국정원 “김정은 오늘 기차로 중국행…단둥 경유 현지 도착, 3일 복귀”",
       "published_at": "2026-11-30T14:12:00+09:00",
       "reason_not_analyzed": "text_access_blocked"
+    },
+    {
+      "id": "japantimes-bf2c9dddf5",
+      "outlet_id": "japantimes",
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
+      "title": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
+      "published_at": "2026-11-30T14:14:00+09:00",
+      "reason_not_analyzed": "international_outlet"
     },
     {
       "id": "chosun-a08c1edaf8",
@@ -4146,7 +4162,7 @@
       "reason_not_analyzed": "same_outlet_covered"
     }
   ],
-  "coverage_scope_note": "11월 29일~12월 1일 수집 기사의 제목 검색 기준이다('김정은'과 '방중·중국·시진핑·북중·국빈' 등). 한겨레·한국일보·MBN과 해외 언론(BBC·NYT·가디언·재팬타임스)은 본문 자동 접근이 거부돼 제목만 비교했다. 사설은 대부분 공식 발표 전에 나와 제목으로만 관점(V2)에 반영했다. 12월 1일 이후 사실은 중국 외교부 발표(회담·톈진 방문)로 덧붙였다. 언론사 평판 성향 프로필은 판정에 쓰지 않았다.",
+  "coverage_scope_note": "11월 29일~12월 1일 수집 기사의 제목 검색 기준이다('김정은'과 '방중·중국·시진핑·북중·국빈' 등). 한겨레·한국일보·MBN과 해외 언론(BBC·NYT·가디언)은 본문 자동 접근이 거부돼 제목만 비교했다. 재팬타임스는 본문 접근이 되지만 국제 비교용이라 분석하지 않았다. 사설은 대부분 공식 발표 전에 나와 제목으로만 관점(V2)에 반영했다. 12월 1일 이후 사실은 중국 외교부 발표(회담·톈진 방문)로 덧붙였다. 언론사 평판 성향 프로필은 판정에 쓰지 않았다.",
   "primary_sources": [
     {
       "id": "P1",
@@ -4155,7 +4171,7 @@
       "publisher": "중화인민공화국 외교부",
       "url": "https://www.fmprc.gov.cn/web/zyxw/202612/t20261201_12070971.shtml",
       "published_at": "2026-12-01",
-      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "accessed_at": "2026-12-05T13:20:31+09:00",
       "status": "retrieved",
       "excerpts": [
         {
@@ -4211,7 +4227,7 @@
       "publisher": "중화인민공화국 외교부",
       "url": "https://www.fmprc.gov.cn/fyrbt_673021/jzhsl_673025/202611/t20261130_12069903.shtml",
       "published_at": "2026-11-30",
-      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "accessed_at": "2026-12-05T13:20:31+09:00",
       "status": "retrieved",
       "excerpts": [
         {
@@ -4239,7 +4255,7 @@
       "publisher": "통일부",
       "url": "https://unitv.unikorea.go.kr/unitv/api/atchfile/down/261130-022049_b5baad31-95b8-4f85-bb6d-ee608795768f.pdf",
       "published_at": "2026-11-30",
-      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "accessed_at": "2026-12-05T13:20:31+09:00",
       "status": "retrieved",
       "excerpts": [
         {
@@ -4285,7 +4301,7 @@
       "publisher": "중화인민공화국 외교부",
       "url": "https://www.fmprc.gov.cn/web/zyxw/202612/t20261203_12072544.shtml",
       "published_at": "2026-12-03",
-      "accessed_at": "2026-12-04T22:58:07+09:00",
+      "accessed_at": "2026-12-05T13:20:31+09:00",
       "status": "retrieved",
       "excerpts": [
         {
@@ -4483,7 +4499,7 @@
     }
   ],
   "ai_view": {
-    "written_at": "2026-12-04T22:58:07+09:00",
+    "written_at": "2026-12-05T13:20:31+09:00",
     "model": "claude-opus-5-5",
     "summary": "11월 30일 보도는 중국·북한 발표를 대체로 정확히 전했다. 기사들이 앞세운 '북미 대화 조율'은 기사 시점에는 기자 해석이나 주체 없는 전망이었고, 같은 날 정오 무렵 국정원도 방중 목적을 '대미 메시지 조율' 등으로 판단했다는 보고가 나왔다. 12월 1일 중국 외교부 회담 발표문에는 한반도·대화·비핵화라는 말이 없고, 미국은 김 위원장이 중국의 중·러·미 정상회동 개최를 언급한 대목에만 나온다. 그래서 북미 대화 조율이 실제 의제였는지는 공개 자료로 확인되지 않는다(발표문에 없다고 논의하지 않았다는 뜻은 아니다). 보도의 차이는 사실보다 표현에서 났다. 분석한 7건 중 5건이 주체를 밝히지 않은 전망을 2문장 이상 썼고, 일부 기사는 요약 문장이나 부제가 원 발표보다 넓거나 강했다.",
     "reasoning": [
@@ -4771,13 +4787,46 @@
       "summary": "사건 분석 초안 작성(리허설 실행)"
     },
     {
-      "at": "2026-12-04T22:58:07+09:00",
+      "at": "2026-12-05T13:20:31+09:00",
       "run_id": "20261130-1723",
       "summary": "비평가 검토 22건 반영(중국 발표문 판독 오류 수정, 1차 자료 3건·기사 2건 추가, 관점 3개로, 주체 없는 전망 기준 통일)"
+    },
+    {
+      "at": "2026-12-05T13:20:31+09:00",
+      "run_id": "20261130-1723",
+      "summary": "재팬타임스 본문 접근 상태 정정(robots.txt 허용 — 국제 비교용으로 분석하지 않음)"
     }
   ],
+  "validation": {
+    "passed": true,
+    "at": "2026-12-05T13:20:32+09:00",
+    "validator_version": "2.0.0",
+    "content_sha256": "80b61a079ec9a89ce3f879a332ad656cf90441a591eecae6ae1803015f4c7205",
+    "errors": [],
+    "warnings": [
+      "donga-f5715d9c09#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "donga-f5715d9c09#q4: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "nocutnews-cbcd901cef#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "chosun-dd85688e2b#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "chosun-dd85688e2b#q2: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
+      "yna-5c1eba6152: 본문 추출 의심(본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «(서울=연합뉴스))을 분석자가 원문과 대조했다고 기록함 — 비평가 확인 대상: 원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 사진 설명(신압록강대교 개통식 사진, 단둥 가림막 사진)이고 본문은 빠짐없다."
+    ],
+    "stats": {
+      "primary_verified": {
+        "P1": "e5952a10c98e7d53cd8fba147571565839cc941b03c15bbd92fc40d79bcd9240",
+        "P5": "ad46577e2146f32377aac675aed8c1baed0286a8ef624e9da965c3b9472b7f6e",
+        "P6": "0d6ddebdb91c4b5cbeb461bf5e66c141709dccc55d089f44c04f01ceb3ef6ae8",
+        "P7": "a3e7fd159b16964400120a038910768e42a439b6cfc1a7c62402af9b632b5a98"
+      },
+      "facts": 22,
+      "articles": 7,
+      "related": 241,
+      "primary_sources": 7,
+      "quotes": 17
+    }
+  },
   "derived": {
-    "computed_at": "2026-12-04T23:11:55+09:00",
+    "computed_at": "2026-12-05T13:20:32+09:00",
     "outlets_covering": [
       "bbc",
       "chosun",
@@ -4788,6 +4837,7 @@
       "hankookilbo",
       "hankyung",
       "ichannela",
+      "japantimes",
       "joongang",
       "jtbc",
       "khan",
@@ -5784,8 +5834,7 @@
       ],
       "collection_unavailable": [],
       "collection_gap": [
-        "pressian",
-        "japantimes"
+        "pressian"
       ],
       "window": [
         "2026-11-29T07:05:00+09:00",
@@ -5795,7 +5844,7 @@
       "scope_note": "이 앱이 수집한 범위(RSS·사이트맵)에서 찾지 못한 언론사다. 보도하지 않았다는 단정이 아니다. 수집 공백이 있었던 언론사는 따로 표시한다."
     },
     "lean_distribution": {
-      "unknown": 14,
+      "unknown": 15,
       "conservative": 7,
       "progressive": 3,
       "center": 4
@@ -5866,6 +5915,16 @@
         "outlet_id": "hani",
         "title": "Kim Jong-un to visit China ‘soon,’ says North Korean state media",
         "published_at": "2026-11-30T11:37:00+09:00",
+        "analyzed": false,
+        "reason": "text_access_blocked",
+        "lean_value": -1,
+        "lean_group": "progressive"
+      },
+      {
+        "article_id": "hani-e288350def",
+        "outlet_id": "hani",
+        "title": "What a potential Kim-Xi summit could mean for North Korea",
+        "published_at": "2026-11-30T11:59:00+09:00",
         "analyzed": false,
         "reason": "text_access_blocked",
         "lean_value": -1,
@@ -7962,6 +8021,16 @@
         "lean_group": "unknown"
       },
       {
+        "article_id": "japantimes-bf2c9dddf5",
+        "outlet_id": "japantimes",
+        "title": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
+        "published_at": "2026-11-30T14:14:00+09:00",
+        "analyzed": false,
+        "reason": "international_outlet",
+        "lean_value": null,
+        "lean_group": "unknown"
+      },
+      {
         "article_id": "newsis-f897be8b4e",
         "outlet_id": "newsis",
         "title": "외교부, 김정은 방중에 \"中과 긴밀히 소통…현지 변화 예의주시\"",
@@ -8423,34 +8492,6 @@
     "fact_status_counts": {
       "confirmed": 17,
       "unverified": 5
-    }
-  },
-  "validation": {
-    "passed": true,
-    "at": "2026-12-04T22:58:13+09:00",
-    "validator_version": "2.0.0",
-    "content_sha256": "af6718c3a6c3d7d89f4731d435286a89ec63f0692db9b61133d8712e5d1fa2f9",
-    "errors": [],
-    "warnings": [
-      "donga-f5715d9c09#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
-      "donga-f5715d9c09#q4: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
-      "nocutnews-cbcd901cef#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
-      "chosun-dd85688e2b#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
-      "chosun-dd85688e2b#q2: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
-      "yna-5c1eba6152: 본문 추출 의심(본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «(서울=연합뉴스))을 분석자가 원문과 대조했다고 기록함 — 비평가 확인 대상: 원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 사진 설명(신압록강대교 개통식 사진, 단둥 가림막 사진)이고 본문은 빠짐없다."
-    ],
-    "stats": {
-      "primary_verified": {
-        "P1": "e5952a10c98e7d53cd8fba147571565839cc941b03c15bbd92fc40d79bcd9240",
-        "P5": "ad46577e2146f32377aac675aed8c1baed0286a8ef624e9da965c3b9472b7f6e",
-        "P6": "0d6ddebdb91c4b5cbeb461bf5e66c141709dccc55d089f44c04f01ceb3ef6ae8",
-        "P7": "a3e7fd159b16964400120a038910768e42a439b6cfc1a7c62402af9b632b5a98"
-      },
-      "facts": 22,
-      "articles": 7,
-      "related": 239,
-      "primary_sources": 7,
-      "quotes": 17
     }
   }
 }

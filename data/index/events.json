@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-12-04T23:11:55+09:00",
+  "generated_at": "2026-12-05T13:20:32+09:00",
   "events": [
+    {
+      "id": "20261130-kim-jong-un-china-state-visit",
+      "title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
+      "status": "published",
+      "synthetic": false,
+      "topic": "north_korea_diplomacy",
+      "tags": [
+        "김정은",
+        "시진핑",
+        "북중 정상회담",
+        "국빈 방문"
+      ],
+      "scope": "international",
+      "created_at": "2026-12-04T22:30:00+09:00",
+      "updated_at": "2026-12-05T13:20:31+09:00",
+      "ten_sec": "중국은 11월 30일 김정은 위원장의 국빈 방문을, 북한은 김 위원장이 곧 중국을 방문한다고 발표했고, 12월 1일 베이징에서 북중 정상회담이 열렸다.",
+      "controversy": 0.3,
+      "n_outlets": 29,
+      "n_analyzed": 7,
+      "lean_distribution": {
+        "unknown": 15,
+        "conservative": 7,
+        "progressive": 3,
+        "center": 4
+      },
+      "blindspot_count": 1,
+      "skew": null,
+      "outlets": [
+        "bbc",
+        "chosun",
+        "dailian",
+        "donga",
+        "guardian",
+        "hani",
+        "hankookilbo",
+        "hankyung",
+        "ichannela",
+        "japantimes",
+        "joongang",
+        "jtbc",
+        "khan",
+        "kmib",
+        "mbn",
+        "mk",
+        "munhwa",
+        "news1",
+        "newsis",
+        "nocutnews",
+        "nyt",
+        "ohmynews",
+        "sbs",
+        "sedaily",
+        "segye",
+        "seoul",
+        "tvchosun",
+        "yna",
+        "ytn"
+      ],
+      "framing": [
+        "agent_deletion"
+      ],
+      "validation_passed": true
+    },
     {
       "id": "20261129-president-housing-remarks",
       "title": "이 대통령, '핵심 지역' 집값 하락 언급하며 급락 시 공공 매입 검토 밝혀",
@@ -111,68 +174,6 @@
         "ytn"
       ],
       "framing": [],
-      "validation_passed": true
-    },
-    {
-      "id": "20261130-kim-jong-un-china-state-visit",
-      "title": "김정은 국무위원장, 시진핑 초청으로 중국 국빈 방문",
-      "status": "published",
-      "synthetic": false,
-      "topic": "north_korea_diplomacy",
-      "tags": [
-        "김정은",
-        "시진핑",
-        "북중 정상회담",
-        "국빈 방문"
-      ],
-      "scope": "international",
-      "created_at": "2026-12-04T22:30:00+09:00",
-      "updated_at": "2026-12-04T22:58:07+09:00",
-      "ten_sec": "중국은 11월 30일 김정은 위원장의 국빈 방문을, 북한은 김 위원장이 곧 중국을 방문한다고 발표했고, 12월 1일 베이징에서 북중 정상회담이 열렸다.",
-      "controversy": 0.3,
-      "n_outlets": 28,
-      "n_analyzed": 7,
-      "lean_distribution": {
-        "unknown": 14,
-        "conservative": 7,
-        "progressive": 3,
-        "center": 4
-      },
-      "blindspot_count": 1,
-      "skew": null,
-      "outlets": [
-        "bbc",
-        "chosun",
-        "dailian",
-        "donga",
-        "guardian",
-        "hani",
-        "hankookilbo",
-        "hankyung",
-        "ichannela",
-        "joongang",
-        "jtbc",
-        "khan",
-        "kmib",
-        "mbn",
-        "mk",
-        "munhwa",
-        "news1",
-        "newsis",
-        "nocutnews",
-        "nyt",
-        "ohmynews",
-        "sbs",
-        "sedaily",
-        "segye",
-        "seoul",
-        "tvchosun",
-        "yna",
-        "ytn"
-      ],
-      "framing": [
-        "agent_deletion"
-      ],
       "validation_passed": true
     }
   ]

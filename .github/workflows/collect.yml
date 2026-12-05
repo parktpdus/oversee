@@ -1,0 +1,42 @@
+# 매시간 기사 메타데이터(제목·URL·언론사·시각)만 모은다. 본문은 받지 않는다(DECISIONS D-014).
+# 정기 분석 실행(하루 4번) 사이에도 수집 창을 이어 두어, '이 언론사는 보도하지 않았다'(블라인드스팟)를 수집 공백과 구분한다.
+# robots.txt를 지키는 scripts/collect.py를 그대로 쓴다. LLM을 부르지 않는다.
+name: collect (metadata)
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Python 의존성
+        run: pip install -r requirements.txt
+
+      - name: 메타데이터 수집
+        run: python scripts/collect.py
+
+      - name: 커밋·푸시(다른 커밋과 겹치면 JSON 단위로 병합)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/publish.py --message "data: collect $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST (메타데이터)"

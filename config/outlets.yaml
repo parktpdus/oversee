@@ -91,10 +91,10 @@ outlets:
     homepage: https://www.hankookilbo.com/
     domains: [www.hankookilbo.com]
     active: true
-    text_access: full
+    text_access: metadata_only
     collection:
       - { type: news_sitemap, url: "https://www.hankookilbo.com/sitemap/latest-articles" }
-    verified: "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용"
+    verified: "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용"
 
   - id: kmib
     name: 국민일보
@@ -284,10 +284,10 @@ outlets:
     homepage: https://www.mbn.co.kr/
     domains: [www.mbn.co.kr]
     active: true
-    text_access: full
+    text_access: metadata_only
     collection:
       - { type: rss, url: "https://www.mbn.co.kr/rss/" }
-    verified: "2026-11-29 RSS 30건 확인"
+    verified: "2026-11-29 RSS 30건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용"
 
   # ── 통신사 ─────────────────────────────────────────────────
   - id: yna
@@ -428,11 +428,11 @@ outlets:
     homepage: https://www.bbc.com/news
     domains: [www.bbc.co.uk, www.bbc.com, feeds.bbci.co.uk]
     active: true
-    text_access: full
+    text_access: metadata_only
     collection:
       - { type: rss, url: "https://feeds.bbci.co.uk/news/world/asia/rss.xml" }
       - { type: rss, url: "https://feeds.bbci.co.uk/korean/rss.xml" }
-    verified: "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인"
+    verified: "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용"
 
   - id: nhk
     name: NHK
@@ -480,7 +480,7 @@ outlets:
     homepage: https://www.theguardian.com/
     domains: [www.theguardian.com]
     active: true
-    text_access: full
+    text_access: metadata_only
     collection:
       - { type: rss, url: "https://www.theguardian.com/world/asia-pacific/rss" }
-    verified: "2026-11-29 RSS 20건 확인"
+    verified: "2026-11-29 RSS 20건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:11:55+09:00",
+  "generated_at": "2026-12-05T13:20:32+09:00",
   "outlets": [
     {
       "id": "chosun",
@@ -99,7 +99,7 @@
       "text_access": "metadata_only",
       "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
       "inactive_reason": null,
-      "verified": "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용",
+      "verified": "2026-11-29 RSS 404/403 → robots.txt 공개 뉴스 사이트맵(제목·시각 포함) 사용. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용",
       "collection": [
         "news_sitemap"
       ],
@@ -347,7 +347,7 @@
       "text_access": "metadata_only",
       "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
       "inactive_reason": null,
-      "verified": "2026-11-29 RSS 30건 확인",
+      "verified": "2026-11-29 RSS 30건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용",
       "collection": [
         "rss"
       ],
@@ -525,7 +525,7 @@
       "text_access": "metadata_only",
       "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
       "inactive_reason": null,
-      "verified": "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인",
+      "verified": "2026-11-29 아시아 RSS 17건·BBC 코리아 RSS 14건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용",
       "collection": [
         "rss",
         "rss"
@@ -588,7 +588,7 @@
       "text_access": "metadata_only",
       "text_access_reason": "robots.txt가 다음 토큰을 거부: Claude-User",
       "inactive_reason": null,
-      "verified": "2026-11-29 RSS 20건 확인",
+      "verified": "2026-11-29 RSS 20건 확인. 2026-12-05 robots.txt가 Claude-User를 거부 → 본문 분석 불가, 제목·시각만 사용",
       "collection": [
         "rss"
       ],
