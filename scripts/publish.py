@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -28,8 +29,13 @@ STAGE_PATHS = ["data", "tests/symmetry/results"]
 STATUS_RANK = {"queued": 0, "processing": 1, "failed": 2, "rejected": 3, "done": 4}
 
 
+# git 메시지를 영어로 고정한다. 푸시 거부 사유('[rejected]'·'[remote rejected]')를 메시지로 가리기 때문에,
+# 한국어 등 다른 로캘에서 번역된 메시지가 나오면 판단이 틀어진다.
+_GIT_ENV = {**os.environ, "LC_ALL": "C", "LANGUAGE": "C"}
+
+
 def git(*args: str, check: bool = False, timeout: int = 120) -> subprocess.CompletedProcess:
-    p = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    p = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout, env=_GIT_ENV, encoding="utf-8", errors="replace")
     if check and p.returncode != 0:
         raise RuntimeError(f"git {' '.join(args)} 실패: {p.stderr.strip()[:400]}")
     return p
@@ -125,7 +131,7 @@ def rebase_onto_main() -> bool:
     while p.returncode != 0:
         conflicted = [f for f in git("diff", "--name-only", "--diff-filter=U").stdout.split() if f]
         if conflicted and all(resolve_conflict(f) for f in conflicted):
-            p = subprocess.run(["git", "-c", "core.editor=true", "rebase", "--continue"], cwd=ROOT, capture_output=True, text=True)
+            p = subprocess.run(["git", "-c", "core.editor=true", "rebase", "--continue"], cwd=ROOT, capture_output=True, text=True, env=_GIT_ENV, encoding="utf-8", errors="replace")
             continue
         git("rebase", "--abort")
         print(f"rebase 충돌(자동 병합 불가): {conflicted}")
