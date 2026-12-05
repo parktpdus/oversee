@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-06",
+  "cols": [
+    "id",
+    "outlet_id",
+    "published_at",
+    "title",
+    "url"
+  ],
+  "rows": [
+    [
+      "chosun-b8d74f1f35",
+      "chosun",
+      "2026-12-06T00:00:00+09:00",
+      "「大金より永久欠番」LGレジェンド、ク・ジャウク308億ウォン移籍に「私でも決断難しい」",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/LMCFNRSFXFCGZLYVZE4HA6CEGY/"
+    ],
+    [
+      "chosun-f206330d09",
+      "chosun",
+      "2026-12-06T00:00:00+09:00",
+      "「96年生まれ親友」イ・チャンウォン＆カン・ダニエル、旅行もグルメも一致",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/2KIXLAMBMJFVVPBOBKHXND5RRQ/"
+    ],
+    [
+      "hankookilbo-c0dfd82204",
+      "hankookilbo",
+      "2026-12-06T00:00:00+09:00",
+      "[MBTI 오늘의 운세] 2026년 12월 6일",
+      "https://www.hankookilbo.com/news/article/A2026120409010005880"
+    ],
+    [
+      "hankookilbo-d35b55821c",
+      "hankookilbo",
+      "2026-12-06T00:00:00+09:00",
+      "[백운산 오늘의 운세] 2026년 12월 6일",
+      "https://www.hankookilbo.com/news/article/A2026120409250001170"
+    ],
+    [
+      "newsis-15b2abde83",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"내 차 옆에 대면 돼\" 입간판 치우고 통로에 주차…'공중도덕 실종' 논란",
+      "https://www.newsis.com/view/NISX20261202_0003892917"
+    ],
+    [
+      "newsis-2ec04976fa",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"'7만전자·20만닉스' 비관론 믿지 말라…역대급 저평가 구간 진입\"",
+      "https://www.newsis.com/view/NISX20261202_0003891744"
+    ],
+    [
+      "newsis-2f90ae41db",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"AI로 일 줄여도 반칙 취급\"…AI 인재 평가·보상 시스템부터 바꿔야",
+      "https://www.newsis.com/view/NISX20261203_0003893531"
+    ],
+    [
+      "newsis-47ab389d84",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "“삼전닉스 지금 들어가도 될까”…AI 거품론 속 전문가가 내놓은 해법",
+      "https://www.newsis.com/view/NISX20261202_0003892087"
+    ],
+    [
+      "newsis-4e8cea2803",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"10년 내 직접 운전은 사치가 된다\"…전문가 감탄 자아낸 '테슬라 FSD V15'의 위력",
+      "https://www.newsis.com/view/NISX20261202_0003892171"
+    ],
+    [
+      "newsis-4f10385947",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"민혁이에 비하면 갓난아기\"…서은광, 탄탄한 복근 비결은?",
+      "https://www.newsis.com/view/NISX20261204_0003895480"
+    ],
+    [
+      "newsis-54eb03ad8e",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"남자 하나로 부족한 사주\" 무속인 말에 23년 함께한 아내 의심하고 살해",
+      "https://www.newsis.com/view/NISX20261202_0003891848"
+    ],
+    [
+      "newsis-54fd289328",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금'",
+      "https://www.newsis.com/view/NISX20261204_0003896021"
+    ],
+    [
+      "newsis-60733878af",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"코스피 5000선 방어 다행…진정한 시장 분기점은 내년 3~4월\"",
+      "https://www.newsis.com/view/NISX20261202_0003891785"
+    ],
+    [
+      "newsis-6888c2ffec",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"월세가 청년 월급의 90％\"…스페인 총선 뒤흔든 '주거난'",
+      "https://www.newsis.com/view/NISX20261202_0003892558"
+    ],
+    [
+      "newsis-699e9fbdeb",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "훈련소 앞 군복 입은 불법 장사꾼들…입소자 부모에 10배 바가지",
+      "https://www.newsis.com/view/NISX20261202_0003891759"
+    ],
+    [
+      "newsis-74183121dc",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "[녹유 오늘의 운세] 86년생 혼자만의 비밀 땅으로 묻어요",
+      "https://www.newsis.com/view/NISX20261128_0003887262"
+    ],
+    [
+      "newsis-8507818850",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "가족 경로·장애인 우대카드 '슬쩍' 썼다가…한 번에 부가금 2271만원",
+      "https://www.newsis.com/view/NISX20261203_0003894377"
+    ],
+    [
+      "newsis-87624fe927",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "내년 증시, 낙관도 비관도 아닌 '완만한 절충점' 찾는다",
+      "https://www.newsis.com/view/NISX20261203_0003894699"
+    ],
+    [
+      "newsis-89993e89ed",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "채령, 군살 없는 허리라인…'다이어트 식단·운동'으로 꾸준한 관리",
+      "https://www.newsis.com/view/NISX20261204_0003895383"
+    ],
+    [
+      "newsis-9318da841e",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"세금 더 내느니 팔자\"…세법 개정에 '내년 집값' 어떻게 될까",
+      "https://www.newsis.com/view/NISX20261203_0003893534"
+    ],
+    [
+      "newsis-94a9871b00",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"대출은 내 이름으로, 집은 아내 단독명의?\"…18년 만에 내 집 마련 앞둔 남편 '고민'",
+      "https://www.newsis.com/view/NISX20261204_0003895626"
+    ],
+    [
+      "newsis-9c7850aa92",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "씨스타부터 포미닛까지…이웃이 듣는 노래 줄줄이 적은 '소음' 호소문",
+      "https://www.newsis.com/view/NISX20261202_0003892177"
+    ],
+    [
+      "newsis-ac8ea25284",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "송해나, 건물주 아버지 공개…\"아빠가 만든 것\"",
+      "https://www.newsis.com/view/NISX20261205_0003897153"
+    ],
+    [
+      "newsis-af34f822bc",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"삼성전자 주가, 단기 반등 후 내년 봄 다시 하락할 수도\"…김영익 교수",
+      "https://www.newsis.com/view/NISX20261202_0003891745"
+    ],
+    [
+      "newsis-b0e6fd9177",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "황혜영, 코 수술 의혹에 발끈 \"살 빼니 성형했다고…\"",
+      "https://www.newsis.com/view/NISX20261205_0003897168"
+    ],
+    [
+      "newsis-b11e66ece5",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "백지영 딸 하임, 엄마 따라 패션 화보 도전",
+      "https://www.newsis.com/view/NISX20261205_0003897086"
+    ],
+    [
+      "newsis-b6f929f5be",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "초저금리 시대의 종말…부자들이 자산 70%를 미국채에 넣는 이유",
+      "https://www.newsis.com/view/NISX20261204_0003896097"
+    ],
+    [
+      "newsis-b779545e10",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"이번 하락은 2022년과 다르다\"…강남 집값 빠져도 대세 하락 아닌 이유",
+      "https://www.newsis.com/view/NISX20261204_0003895435"
+    ],
+    [
+      "newsis-beb5fb6710",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "'920억 빌딩' 비·김태희, 왜 4년짜리 전셋집 택했나",
+      "https://www.newsis.com/view/NISX20261205_0003897136"
+    ],
+    [
+      "newsis-bfa826faa7",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "정시아, 183㎝ 농구선수 아들 공개…훤칠한 이목구비 눈길",
+      "https://www.newsis.com/view/NISX20261205_0003897159"
+    ],
+    [
+      "newsis-c54e23e167",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "'17kg 감량' 김민하, 얼굴만 한 빵도 거침없이",
+      "https://www.newsis.com/view/NISX20261202_0003892891"
+    ],
+    [
+      "newsis-d846b10622",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "도경완, 한정판 시계 공개…\"직접 발품 팔아 샀다\"",
+      "https://www.newsis.com/view/NISX20261205_0003897171"
+    ],
+    [
+      "newsis-db5849712b",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "전국 흐리고 강한 비…평년보다 높은 기온 이어져[오늘날씨]",
+      "https://www.newsis.com/view/NISX20261205_0003897183"
+    ],
+    [
+      "newsis-e4b925038d",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "단추 속 남은 실, 진범 가리킬까…'돈암동 살인사건' 21년 만에 재조명",
+      "https://www.newsis.com/view/NISX20261202_0003892425"
+    ],
+    [
+      "newsis-e7fb45d681",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "비틀거리던 음주 의심 차량…결국 논두렁에 '전복'(영상)",
+      "https://www.newsis.com/view/NISX20261202_0003892983"
+    ],
+    [
+      "newsis-eafc20b9ed",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"서울 집값은 주춤하는데 전셋값은 급등\"…내년 전세대란 경고",
+      "https://www.newsis.com/view/NISX20261204_0003895514"
+    ],
+    [
+      "newsis-f67f5ee585",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸",
+      "https://www.newsis.com/view/NISX20261205_0003897170"
+    ],
+    [
+      "newsis-fc36109caf",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "\"명절 선물 보내겠다\"며 본가 주소 알아내더니…연락 끊은 결정사 남친",
+      "https://www.newsis.com/view/NISX20261202_0003891836"
+    ],
+    [
+      "newsis-fdc871f8cf",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "삼전·닉스가 흔들리는 진짜 이유…AI 거품 정말 터진 걸까",
+      "https://www.newsis.com/view/NISX20261204_0003895772"
+    ],
+    [
+      "newsis-fddc2b3a2b",
+      "newsis",
+      "2026-12-06T00:00:00+09:00",
+      "중고거래 중 25만원 더 입금한 구매자…알고 보니 자금세탁 수법?",
+      "https://www.newsis.com/view/NISX20261204_0003895694"
+    ],
+    [
+      "sedaily-8ca1bf041f",
+      "sedaily",
+      "2026-12-06T00:00:05+09:00",
+      "“파멸한 내 모습을 봐” 여친에게 차인 30대…군인 살해 후 총기 탈취에도 ‘사형→징역 15년’ [오늘의 그날]",
+      "https://www.sedaily.com/article/20121894"
+    ],
+    [
+      "yna-1cd405c914",
+      "yna",
+      "2026-12-06T00:00:10+09:00",
+      "전북 장수에 호우주의보…무주에 호우주의보 유지",
+      "https://www.yna.co.kr/view/AKR20261205055100527"
+    ],
+    [
+      "yna-f69ba0e0c1",
+      "yna",
+      "2026-12-06T00:00:31+09:00",
+      "경북 경주중북부에 호우주의보…울릉도·독도에 호우주의보 유지",
+      "https://www.yna.co.kr/view/AKR20261205055200527"
+    ],
+    [
+      "newsis-628fd8cd52",
+      "newsis",
+      "2026-12-06T00:01:00+09:00",
+      "예멘 후티반군, 사우디 리야드·홍해섬 공격 주장…아람코 시설도 위협",
+      "https://www.newsis.com/view/NISX20261206_0003897216"
+    ],
+    [
+      "chosun-dc1e2aa5b7",
+      "chosun",
+      "2026-12-06T00:04:00+09:00",
+      "ヤン・ミンヒョク、監督交代後もメンバー外…日本人FW2人はそろって得点",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/UFGQRQOTVNB7XJ7HKOR2MDYMM4/"
+    ],
+    [
+      "ytn-6fbb45877b",
+      "ytn",
+      "2026-12-06T00:04:00+09:00",
+      "겨울 호우 속 남부 지방 우박도 쏟아져",
+      "https://www.ytn.co.kr/_ln/0103_202612060004222588"
+    ],
+    [
+      "chosun-f14f66c6ee",
+      "chosun",
+      "2026-12-06T00:05:00+09:00",
+      "39得点ビエナ効果、ウリカード2連勝…チョン・ジユン328日ぶり2桁で現代建設完勝",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/NVOGXLVSW5E7XHU5FRGVAKZEIU/"
+    ],
+    [
+      "sedaily-d7aa48a15d",
+      "sedaily",
+      "2026-12-06T00:05:05+09:00",
+      "美 지하철서 중국계 40대 남성 무차별 폭행당해 숨져…용의자들 나이 보니",
+      "https://www.sedaily.com/article/20123169"
+    ],
+    [
+      "chosun-2289fb24c8",
+      "chosun",
+      "2026-12-06T00:06:00+09:00",
+      "「本当に失望、ポンセを早くに失い…」地区最下位転落のトロント投手コーチ吐露",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/MUCRBZZLFVDKNLNKKIMJA27TDI/"
+    ],
+    [
+      "dailian-a269e2ee7b",
+      "dailian",
+      "2026-12-06T00:10:17+09:00",
+      "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
+      "https://www.dailian.co.kr/news/view/1723432/FOMC%EB%AC%BC%EA%B0%80%EC%A7%80%ED%91%9C-%EC%99%B8%EC%9D%B8-%ED%83%88%EC%B6%9C-%EB%AA%85%EB%B6%84%EB%90%A0%EA%B9%8C%EC%BD%94-2026"
+    ],
+    [
+      "nyt-2e3d0d1cdd",
+      "nyt",
+      "2026-12-06T00:10:29+09:00",
+      "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html"
+    ],
+    [
+      "chosun-824100e642",
+      "chosun",
+      "2026-12-06T00:11:00+09:00",
+      "大物助っ人パダック失ったサムスン、沸く千葉ロッテ…「来年のロッテは怖い」",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/XKFXLNOTI5AWFNL7PP25YUBYTM/"
+    ],
+    [
+      "munhwa-6f2c11e543",
+      "munhwa",
+      "2026-12-06T00:15:30+09:00",
+      "美 경기선행지표 12월 소비자 신뢰지수 ‘크게 개선’…“기대 인플레 하락”",
+      "https://www.munhwa.com/article/11636517"
+    ],
+    [
+      "chosun-540f16c868",
+      "chosun",
+      "2026-12-06T00:17:00+09:00",
+      "『新婚旅行後の写真ではない』キム・ナミル夫妻、伝説の入国写真を釈明",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/NFNHG3TXBRFARC7JCIISR5Q4NA/"
+    ],
+    [
+      "yna-1f01d68f47",
+      "yna",
+      "2026-12-06T00:17:40+09:00",
+      "전북 무주에 6일 0시 호우주의보 해제…장수에 호우주의보 유지",
+      "https://www.yna.co.kr/view/AKR20261206000200527"
+    ],
+    [
+      "segye-b401088c2e",
+      "segye",
+      "2026-12-06T00:22:10+09:00",
+      "말 사기 전 ‘유전자’부터 본다… 한국마사회, ‘K-말산업’ 판 키운다",
+      "https://www.segye.com/newsView/20261206500153"
+    ],
+    [
+      "yna-32be618f03",
+      "yna",
+      "2026-12-06T00:23:51+09:00",
+      "원로배우 이호재 별세…60여년 연기 외길 걸은 거목(종합)",
+      "https://www.yna.co.kr/view/AKR20261205054451005"
+    ],
+    [
+      "newsis-e0a860cfc2",
+      "newsis",
+      "2026-12-06T00:25:08+09:00",
+      "별세 전날에도 무대 지킨 원로배우 이호재…향년 85세",
+      "https://www.newsis.com/view/NISX20261206_0003897220"
+    ],
+    [
+      "yna-15e270149b",
+      "yna",
+      "2026-12-06T00:27:10+09:00",
+      "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+      "https://www.yna.co.kr/view/AKR20261206000400071"
+    ],
+    [
+      "yna-e32242c0dc",
+      "yna",
+      "2026-12-06T00:30:18+09:00",
+      "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"",
+      "https://www.yna.co.kr/view/AKR20261206000300085"
+    ],
+    [
+      "segye-6ca1a82ae8",
+      "segye",
+      "2026-12-06T00:30:48+09:00",
+      "이스타항공, 청주서 중국 샤먼 하늘길 연다…주 2회 단독 운항",
+      "https://www.segye.com/newsView/20261204505109"
+    ],
+    [
+      "chosun-ac8182b666",
+      "chosun",
+      "2026-12-06T00:32:00+09:00",
+      "イ・チャンウォン、マネージャー結婚に祝歌と欧州ビジネス席",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/HSGHC4SIPRG7XEJU7UCXJN34QU/"
+    ],
+    [
+      "news1-3db5c2fd90",
+      "news1",
+      "2026-12-06T00:32:06+09:00",
+      "후티 반군, 사우디 수도 랜드마크·아람코 본사 공격 경고",
+      "https://www.news1.kr/world/middleeast-africa/6377300"
+    ],
+    [
+      "chosun-d991989e4b",
+      "chosun",
+      "2026-12-06T00:40:00+09:00",
+      "17歳年上妻ミナと離れ渡米、リュ・フィリップ「寄生虫と何が違う」",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/EURAFRYC3NC7LDOE556FYV5HBA/"
+    ],
+    [
+      "kmib-b936200ea2",
+      "kmib",
+      "2026-12-06T00:43:50+09:00",
+      "‘한국 연극계 거목’ 원로배우 이호재 별세",
+      "https://www.kmib.co.kr/article/20261206500006"
+    ],
+    [
+      "chosun-5a07627435",
+      "chosun",
+      "2026-12-06T00:45:00+09:00",
+      "引退控えるチェ・ミンジョン、女子1000m5連覇逃す…韓国金なし",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/SZMDB2L5HBCX3CIOVSS4AD7BZU/"
+    ],
+    [
+      "chosun-3ac205b488",
+      "chosun",
+      "2026-12-06T00:48:00+09:00",
+      "DAY6のYoung K、一人でチキン3羽「4人家族なら一食8羽」",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/SO46UWV2QZBRJKH4KJUMGBQX7I/"
+    ],
+    [
+      "munhwa-f8ccbeb6dc",
+      "munhwa",
+      "2026-12-06T00:56:54+09:00",
+      "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
+      "https://www.munhwa.com/article/11636518"
+    ],
+    [
+      "chosun-4658685e0f",
+      "chosun",
+      "2026-12-06T00:57:00+09:00",
+      "「私たちは家族のような関係」アユミ、ファン・ジョンウムとの不仲説を全面否定",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/06/7VSMWSEZORFENCCPZNZ2N3EY5Y/"
+    ],
+    [
+      "ytn-7c50c774b0",
+      "ytn",
+      "2026-12-06T00:58:00+09:00",
+      "후티, 사우디 항구 공격...연합군 \"단호한 대응\"",
+      "https://www.ytn.co.kr/_ln/0104_202612060058441970"
+    ],
+    [
+      "newsis-0971df26eb",
+      "newsis",
+      "2026-12-06T00:58:36+09:00",
+      "이란, 종전협상 교착 타개차 영국에 중재 요청…런던은 부인",
+      "https://www.newsis.com/view/NISX20261206_0003897224"
+    ],
+    [
+      "newsis-0ea31d4b7f",
+      "newsis",
+      "2026-12-06T00:59:21+09:00",
+      "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
+      "https://www.newsis.com/view/NISX20261206_0003897218"
+    ],
+    [
+      "newsis-62e122a7c3",
+      "newsis",
+      "2026-12-06T01:00:00+09:00",
+      "\"부산 찾은 외국인 400만 돌파…교통·화장실 정보 개선을\"",
+      "https://www.newsis.com/view/NISX20261204_0003896255"
+    ],
+    [
+      "newsis-dba8d9603c",
+      "newsis",
+      "2026-12-06T01:00:00+09:00",
+      "한·불 수교 140주년 폐막공연 부산서 열린다…오페라 주니어 내한",
+      "https://www.newsis.com/view/NISX20261204_0003896776"
+    ],
+    [
+      "newsis-fc4af68e4a",
+      "newsis",
+      "2026-12-06T01:00:00+09:00",
+      "아이폰에 도전했다 실패한 메타…'AI 스마트폰'으로 재도전하나",
+      "https://www.newsis.com/view/NISX20261204_0003895455"
+    ],
+    [
+      "newsis-552682506a",
+      "newsis",
+      "2026-12-06T01:01:00+09:00",
+      "펄펄끊는 아이…\"해열제, 몇 도에 먹여야 하죠?\"",
+      "https://www.newsis.com/view/NISX20261204_0003896300"
+    ],
+    [
+      "yna-906540cc68",
+      "yna",
+      "2026-12-06T01:01:34+09:00",
+      "거창남부 등 경남 3곳 호우주의보 해제",
+      "https://www.yna.co.kr/view/AKR20261206000600527"
+    ],
+    [
+      "yna-bfdb287366",
+      "yna",
+      "2026-12-06T01:01:47+09:00",
+      "전북 장수에 호우주의보 해제",
+      "https://www.yna.co.kr/view/AKR20261206000700527"
+    ],
+    [
+      "chosun-3491fd2082",
+      "chosun",
+      "2026-12-06T01:09:00+09:00",
+      "ロッテ飯村昇太、元自動車営業マンから20万ドル再契約…勝ちパターン定着なるか",
+      "https://www.chosun.com/jp/sports-jp/2026/12/06/VEJFW6FE75E3VJDPOKBM2OE6RY/"
+    ],
+    [
+      "yna-65a0b9beda",
+      "yna",
+      "2026-12-06T01:13:24+09:00",
+      "프랑스, 내년 러 관광비자 발급 절반으로…대러 압박 강화",
+      "https://www.yna.co.kr/view/AKR20261206000800085"
+    ],
+    [
+      "newsis-5c81d81d9b",
+      "newsis",
+      "2026-12-06T01:17:23+09:00",
+      "차민지, 깜짝 결혼 발표 \"다음 주에 합니다\"",
+      "https://www.newsis.com/view/NISX20261206_0003897225"
+    ],
+    [
+      "newsis-2e31bfa446",
+      "newsis",
+      "2026-12-06T01:22:00+09:00",
+      "8만3000건 쌓인 아파트 매물…보유세 확정되면 싹 사라진다?",
+      "https://www.newsis.com/view/NISX20261205_0003896951"
+    ],
+    [
+      "newsis-06792e73d6",
+      "newsis",
+      "2026-12-06T01:30:14+09:00",
+      "유럽·우크라·나토, 러시아에 종전협상 조속 개시 촉구…\"날짜 정하라\"",
+      "https://www.newsis.com/view/NISX20261206_0003897226"
+    ],
+    [
+      "yna-04bb06a776",
+      "yna",
+      "2026-12-06T01:31:39+09:00",
+      "러 북극항로 운영사 \"인도와 500만t 운송 합의…한국과도 협상\"",
+      "https://www.yna.co.kr/view/AKR20261206000900099"
+    ],
+    [
+      "yna-01838c4e1d",
+      "yna",
+      "2026-12-06T01:33:42+09:00",
+      "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+      "https://www.yna.co.kr/view/AKR20261205054452005"
+    ],
+    [
+      "ohmynews-2790371823",
+      "ohmynews",
+      "2026-12-06T01:34:02+09:00",
+      "경기교육 기록한 249명, 3기에서 4기로… \"당신의 글이 세상을 잇습니다\"",
+      "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291735"
+    ],
+    [
+      "yna-3d042d0b46",
+      "yna",
+      "2026-12-06T01:34:26+09:00",
+      "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+      "https://www.yna.co.kr/view/AKR20261206001000072"
+    ],
+    [
+      "news1-84abff127e",
+      "news1",
+      "2026-12-06T01:44:55+09:00",
+      "\"생화학·자율무기 개발 등 AI발 파멸적 위험 부상\" 영국 MI6 국장",
+      "https://www.news1.kr/world/europe/6377302"
+    ],
+    [
+      "chosun-b4de98d737",
+      "chosun",
+      "2026-12-06T01:55:50+09:00",
+      "이란 “美와 종전 협상 교착에 영국에 중재 요청”",
+      "https://www.chosun.com/international/international_general/2026/12/06/GBSTSZJSHBRTAZTBGI3DSY3BHA/"
+    ],
+    [
+      "newsis-30e772a949",
+      "newsis",
+      "2026-12-06T02:00:00+09:00",
+      "\"최악의 상황에서도 물량 줄면 안 돼\"…투자 전문가의 하락장 대응법",
+      "https://www.newsis.com/view/NISX20261205_0003897098"
+    ],
+    [
+      "yna-16318fe6fc",
+      "yna",
+      "2026-12-06T02:04:49+09:00",
+      "경북 울릉도·독도에 호우주의보 해제",
+      "https://www.yna.co.kr/view/AKR20261206001400527"
+    ],
+    [
+      "bbc-476fac6667",
+      "bbc",
+      "2026-12-06T02:18:22+09:00",
+      "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS"
+    ],
+    [
+      "newsis-ad2359e92b",
+      "newsis",
+      "2026-12-06T02:24:07+09:00",
+      "영국 MI6 수장 \"AI, 잠재적으로 재앙적 위험\"…대규모 사이버 혼란 경고",
+      "https://www.newsis.com/view/NISX20261206_0003897227"
+    ]
+  ]
+}
