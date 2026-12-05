@@ -1,5 +1,6 @@
 ---
-// AI 견해: 근거 섹션 뒤, 다른 종이·테두리로 분리. 반론과 편향 가능성은 기본으로 펼침. '접어두기' 설정 존중.
+// AI 의견: 근거 섹션 뒤, 다른 종이·테두리로 분리. 기본으로 접어 두고, 접힌 상태에서는 의견 내용을 미리 보이지 않는다
+// (근거를 먼저 보고 스스로 판단한 뒤 읽게). 'AI 의견 늘 펼쳐 두기' 설정을 켜면 펼쳐서 보여 준다. 펼치면 반론·편향 가능성도 함께 보인다.
 import type { Ev } from "../lib/data";
 import { outletName } from "../lib/data";
 import Refs from "./Refs.astro";
@@ -11,8 +12,12 @@ const v = ev.ai_view;
 const art = (id: string) => ev.articles.find((a) => a.id === id);
 const conf = Math.round(v.confidence.value * 100);
 ---
-<details class="ai-details" open id="ai-view">
-  <summary style="font-family:var(--font-display); font-weight:600; font-size:var(--step-1); margin-bottom:var(--space-4)">AI 견해 {conf !== undefined && <span class="small muted" style="font-family:var(--font-body); font-weight:400">— 확신도 {conf}%</span>}</summary>
+<details class="ai-details" id="ai-view">
+  <summary class="ai-summary">
+    <span class="ai-tag">AI 의견</span>
+    <span class="ai-open">펼쳐 읽기</span>
+    <span class="ai-hint">근거 분석과 분리한 AI의 의견입니다. 위의 사실과 비교를 먼저 보고 스스로 판단한 뒤 읽기를 권합니다.</span>
+  </summary>
   <div class="ai-memo">
     <p class="notice">AI의 의견입니다. 이것도 비판적으로 읽어주세요. 위의 근거 분석을 먼저 보고 스스로 판단한 뒤 읽기를 권합니다.</p>
     <p style="font-size:var(--step-1); font-family:var(--font-display); line-height:1.6">{v.summary}</p>
@@ -61,6 +66,6 @@ const conf = Math.round(v.confidence.value * 100);
   </div>
 </details>
 <script is:inline>
-  // 'AI 견해 접어두기' 설정이 켜져 있으면 접어서 보여준다(먼저 스스로 판단하고 싶은 사람을 위해)
-  try { if (document.documentElement.dataset.aiCollapsed === "1") document.querySelectorAll("details.ai-details").forEach((d) => (d.open = false)); } catch (e) {}
+  // 'AI 의견 늘 펼쳐 두기' 설정이 켜져 있으면 펼쳐서 보여 준다(기본은 접힘)
+  try { if (document.documentElement.dataset.aiExpanded === "1") document.querySelectorAll("details.ai-details").forEach((d) => (d.open = true)); } catch (e) {}
 </script>

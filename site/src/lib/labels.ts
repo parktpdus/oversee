@@ -9,26 +9,26 @@ export const SENTENCE: Record<string, { ko: string; short: string; desc: string 
 export const LABEL_LETTER: Record<string, string> = { F: "fact", C: "claim", I: "interpretation", O: "opinion" };
 
 export const FACT_STATUS: Record<string, { ko: string; desc: string }> = {
-  confirmed: { ko: "확인됨", desc: "1차 자료로 직접 확인했거나 독립 출처 2곳 이상" },
-  disputed: { ko: "논쟁 중", desc: "출처끼리 충돌" },
-  unverified: { ko: "미확인", desc: "출처가 하나뿐" },
+  confirmed: { ko: "확인됨", desc: "1차 자료로 직접 확인했거나 서로 다른 출처 2곳 이상이 전함" },
+  disputed: { ko: "엇갈림", desc: "출처끼리 내용이 다름" },
+  unverified: { ko: "확인 안 됨", desc: "출처가 하나뿐" },
 };
 export const FACT_KIND: Record<string, string> = { event: "사건", statement: "발언", number: "수치", legal: "법·절차", background: "배경" };
 export const MATERIALITY: Record<string, string> = { core: "핵심", supporting: "보조", context: "배경" };
 
 export const COVERAGE: Record<string, { ko: string; sym: string }> = {
   reported: { ko: "보도함", sym: "●" },
-  different: { ko: "다르게", sym: "◐" },
-  omitted: { ko: "누락", sym: "✕" },
-  not_yet: { ko: "보도 후 확인", sym: "…" },
+  different: { ko: "다르게 보도", sym: "◐" },
+  omitted: { ko: "다루지 않음", sym: "✕" },
+  not_yet: { ko: "보도 뒤에 확인된 사실", sym: "…" },
 };
 
 export const HEADLINE: Record<string, { ko: string; desc: string }> = {
   consistent: { ko: "본문과 일치", desc: "제목이 본문을 정확히 요약" },
   stronger: { ko: "본문보다 강함", desc: "본문이 지지하는 것보다 단정적·자극적" },
   weaker: { ko: "본문보다 약함", desc: "본문의 핵심을 제목이 흐림" },
-  different: { ko: "다른 인상", desc: "본문의 부차적 내용으로 핵심을 바꿈" },
-  quote_shield: { ko: "따옴표 뒤에 숨기", desc: "검증 없는 자극적 주장을 따옴표로 제목에 올림" },
+  different: { ko: "본문과 다른 인상", desc: "본문의 부차적 내용으로 핵심을 바꿈" },
+  quote_shield: { ko: "따옴표 속 주장을 제목에", desc: "검증 없는 자극적 주장을 따옴표로 제목에 올림" },
 };
 
 export const FRAMING: Record<string, { ko: string; desc: string }> = {
@@ -114,7 +114,7 @@ export const ALIGN: Record<string, string> = {
   no_reputation: "평판 성향 정보 없음",
 };
 
-export const LEAN_GROUP: Record<string, string> = { progressive: "진보", center: "중도", conservative: "보수", unknown: "미상" };
+export const LEAN_GROUP: Record<string, string> = { progressive: "진보", center: "중도", conservative: "보수", unknown: "성향 정보 없음" };
 
 export const CONFIDENCE_KO: Record<string, string> = { low: "낮음", medium: "중간", high: "높음" };
 
@@ -146,8 +146,8 @@ export const SOURCE_TYPE: Record<string, string> = {
 };
 
 export function leanWord(v: number | null | undefined): string {
-  if (v === null || v === undefined) return "미상";
-  return { "-2": "진보", "-1": "진보 경향", "0": "중도", "1": "보수 경향", "2": "보수" }[String(v)] || "미상";
+  if (v === null || v === undefined) return "성향 정보 없음";
+  return { "-2": "진보", "-1": "진보 경향", "0": "중도", "1": "보수 경향", "2": "보수" }[String(v)] || "성향 정보 없음";
 }
 
 export function axisWord(axis: string, v: number | null | undefined): string {

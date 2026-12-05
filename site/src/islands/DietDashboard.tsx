@@ -10,7 +10,7 @@ const GROUPS = [
   ["progressive", "진보", "-2"],
   ["center", "중도", "0"],
   ["conservative", "보수", "2"],
-  ["unknown", "미상", "x"],
+  ["unknown", "정보 없음", "x"],
 ] as const;
 
 function group(v: number | null | undefined) {

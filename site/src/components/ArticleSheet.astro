@@ -8,8 +8,9 @@ import Refs from "./Refs.astro";
 import SentenceStrip from "./SentenceStrip.astro";
 import { ALIGN, AXES, COVERAGE, FRAMING, GENRE, HEADLINE, SENTENCE, SOURCE_TYPE, axisWord, fmtDate, pct } from "../lib/labels";
 import { articleAnchor } from "../lib/refs";
-interface Props { ev: Ev; a: ArticleAnalysis }
-const { ev, a } = Astro.props;
+interface Props { ev: Ev; a: ArticleAnalysis; nested?: boolean }
+// nested: 언론사별 비교 카드 안에서 펼칠 때. 카드가 언론사·제목을 이미 보여 주므로 다시 쓰지 않는다.
+const { ev, a, nested = false } = Astro.props;
 const d = ev.derived?.articles?.[a.id];
 // 분석한 판본(본문을 받은 시각)과, CI 재검증에서 그 뒤 원문이 바뀐 것이 확인됐는지
 const fetchedAt = a.quote_check?.text_fetched_at;
@@ -33,8 +34,9 @@ const qRows = [["factual_accuracy", "사실 정확성"], ["context", "맥락 충
 ---
 <article class="article-sheet" id={articleAnchor(a.id)} style="scroll-margin-top:5rem" data-pagefind-ignore>
   <header>
-    <p class="kicker" style="margin:0"><LeanTag outlet={a.outlet_id} /> · {GENRE[a.genre]} · <time datetime={a.published_at}>{fmtDate(a.published_at)}</time>{a.text_source === "user_supplied" && " · 사람이 제공한 본문으로 분석"}</p>
-    <h3><a href={a.url} target="_blank" rel="noopener noreferrer" data-outlet={a.outlet_id} data-article={a.id} data-event={ev.id} data-title={a.title}>{a.title}<span class="visually-hidden"> (원문, 새 창)</span></a></h3>
+    {!nested && <p class="kicker" style="margin:0"><LeanTag outlet={a.outlet_id} /> · {GENRE[a.genre]} · <time datetime={a.published_at}>{fmtDate(a.published_at)}</time>{a.text_source === "user_supplied" && " · 사람이 제공한 본문으로 분석"}</p>}
+    {!nested && <h3><a href={a.url} target="_blank" rel="noopener noreferrer" data-outlet={a.outlet_id} data-article={a.id} data-event={ev.id} data-title={a.title}>{a.title}<span class="visually-hidden"> (원문, 새 창)</span></a></h3>}
+    {nested && a.text_source === "user_supplied" && <p class="small muted" style="margin:0">사람이 제공한 본문으로 분석</p>}
     {a.wire_basis && <p class="small muted">통신 기사 전재로 보임: {a.wire_basis}</p>}
     {fetchedAt && !bodyDrift && <p class="small muted" style="margin:0">분석한 본문: <time datetime={fetchedAt}>{fmtDate(fetchedAt)}</time>에 받은 판본</p>}
     {bodyDrift && (

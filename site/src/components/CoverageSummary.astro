@@ -1,0 +1,81 @@
+---
+// 누가 무엇을 보도했나: 사실마다 분석한 언론사 몇 곳이 보도했는지 한 줄로. 전체 표는 펼쳐 본다.
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import CoverageMatrix from "./CoverageMatrix.astro";
+import { COVERAGE, FACT_STATUS, LEAN_GROUP } from "../lib/labels";
+import { byLean } from "../lib/insights";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const d = ev.derived;
+const cov = d?.coverage_by_outlet || {};
+const outlets = byLean([...new Set(ev.articles.map((a) => a.outlet_id))].map((o) => ({ outlet_id: o }))).map((x) => x.outlet_id);
+const rank = (m: string) => (m === "core" ? 0 : m === "supporting" ? 1 : 2);
+const rows = ev.facts
+  .map((f) => {
+    const st = outlets.map((o) => ({ o, s: cov[f.id]?.[o]?.status || "none", sig: cov[f.id]?.[o]?.significance }));
+    return {
+      f,
+      st,
+      reported: st.filter((x) => x.s === "reported" || x.s === "not_yet").length,
+      omitted: st.filter((x) => x.s === "omitted"),
+      different: st.filter((x) => x.s === "different"),
+    };
+  })
+  .sort((x, y) => rank(x.f.materiality) - rank(y.f.materiality) || y.omitted.length + y.different.length - (x.omitted.length + x.different.length));
+const main = rows.filter((r) => r.f.materiality === "core" || r.omitted.some((x) => x.sig === "high"));
+const rest = rows.filter((r) => !main.includes(r));
+const sym = { reported: "●", not_yet: "●", different: "◐", omitted: "✕", none: "·" } as Record<string, string>;
+---
+<p class="section-lead">분석한 기사 {outlets.length}건이 사건의 사실을 각각 다뤘는지 봤습니다. 점 하나가 언론사 하나입니다(● 보도 · ◐ 다르게 보도 · ✕ 다루지 않음).</p>
+<p class="cov-order"><strong>점 순서(왼쪽부터)</strong> {outlets.map((o) => outletName(o)).join(" · ")}</p>
+
+{[{ title: "핵심 사실", list: main, open: true }, { title: "나머지 사실", list: rest, open: false }].map((g) =>
+  g.list.length === 0 ? null : g.open ? (
+    <ul class="cov-list" aria-label={g.title}>
+      {g.list.map((r) => (
+        <li class="cov-row">
+          <p class="cov-fact"><a href={`#fact-${r.f.id}`}>{r.f.text}</a> <span class={`badge ${r.f.status}`}>{FACT_STATUS[r.f.status].ko}</span></p>
+          <div class="cov-dots" aria-hidden="true">{r.st.map((x) => <span class={`dot ${x.s}`} title={`${outletName(x.o)}: ${COVERAGE[x.s]?.ko || "정보 없음"}`}>{sym[x.s]}</span>)}</div>
+          <p class="cov-sum">
+            <strong>{outlets.length}곳 중 {r.reported}곳 보도</strong>
+            {r.omitted.length > 0 && <> · 다루지 않은 곳: {r.omitted.map((x) => outletName(x.o) + (x.sig === "high" ? "(중요)" : "")).join(", ")}</>}
+            {r.different.length > 0 && <> · 다르게 전한 곳: {r.different.map((x) => outletName(x.o)).join(", ")}</>}
+          </p>
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <details class="more">
+      <summary>{g.title} {g.list.length}개 보기</summary>
+      <ul class="cov-list">
+        {g.list.map((r) => (
+          <li class="cov-row">
+            <p class="cov-fact"><a href={`#fact-${r.f.id}`}>{r.f.text}</a> <span class={`badge ${r.f.status}`}>{FACT_STATUS[r.f.status].ko}</span></p>
+            <div class="cov-dots" aria-hidden="true">{r.st.map((x) => <span class={`dot ${x.s}`} title={`${outletName(x.o)}: ${COVERAGE[x.s]?.ko || "정보 없음"}`}>{sym[x.s]}</span>)}</div>
+            <p class="cov-sum">
+              <strong>{outlets.length}곳 중 {r.reported}곳 보도</strong>
+              {r.omitted.length > 0 && <> · 다루지 않은 곳: {r.omitted.map((x) => outletName(x.o)).join(", ")}</>}
+              {r.different.length > 0 && <> · 다르게 전한 곳: {r.different.map((x) => outletName(x.o)).join(", ")}</>}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+)}
+
+<details class="more">
+  <summary>표로 전체 보기(사실 × 언론사)</summary>
+  <CoverageMatrix ev={ev} />
+</details>
+
+{d && (
+  <details class="more">
+    <summary>이 사건을 보도하지 않은 언론사{d.blindspot.not_covered.length > 0 && ` ${d.blindspot.not_covered.length}곳`}</summary>
+    {d.blindspot.skew && <p class="notice-box warn"><strong>한쪽 성향에 쏠린 보도</strong>: 보도한 언론사의 {Math.round(d.blindspot.skew.share * 100)}%가 {LEAN_GROUP[d.blindspot.skew.side]} 성향이고, 반대 성향 언론사 {d.blindspot.skew.other_side_active}곳 중 {d.blindspot.skew.other_side_covering}곳만 다뤘습니다.</p>}
+    <p>{d.blindspot.not_covered.length > 0 ? `수집 범위에서 보도를 찾지 못한 곳: ${d.blindspot.not_covered.map((o) => outletName(o)).join(", ")}` : "수집 중인 국내 언론사가 모두 이 사건을 다뤘습니다."}</p>
+    {d.blindspot.collection_unavailable.length > 0 && <p class="small muted">수집이 실패해 확인할 수 없는 곳: {d.blindspot.collection_unavailable.map((o) => outletName(o)).join(", ")}</p>}
+    <p class="small muted">{d.blindspot.scope_note}</p>
+  </details>
+)}

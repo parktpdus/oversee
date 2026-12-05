@@ -1,22 +1,22 @@
-// 테마와 'AI 견해 접어두기' 설정. 이 기기의 localStorage에만 저장한다.
+// 테마와 'AI 의견 늘 펼쳐 두기' 설정. 이 기기의 localStorage에만 저장한다. AI 의견은 기본으로 접혀 있다.
 import { useEffect, useState } from "preact/hooks";
 
 type Theme = "system" | "light" | "dark";
 
-function applyAI(collapsed: boolean) {
-  document.documentElement.dataset.aiCollapsed = collapsed ? "1" : "";
-  document.querySelectorAll<HTMLDetailsElement>("details.ai-details").forEach((d) => (d.open = !collapsed));
+function applyAI(expanded: boolean) {
+  document.documentElement.dataset.aiExpanded = expanded ? "1" : "";
+  document.querySelectorAll<HTMLDetailsElement>("details.ai-details").forEach((d) => (d.open = expanded));
 }
 
 export default function Settings() {
   const [theme, setTheme] = useState<Theme>("system");
-  const [aiCollapsed, setAiCollapsed] = useState(false);
+  const [aiExpanded, setAiExpanded] = useState(false);
 
   useEffect(() => {
     try {
       const t = localStorage.getItem("oversee.theme");
       setTheme(t === "dark" || t === "light" ? t : "system");
-      setAiCollapsed(localStorage.getItem("oversee.aiCollapsed") === "1");
+      setAiExpanded(localStorage.getItem("oversee.aiExpanded") === "1");
     } catch {}
   }, []);
 
@@ -33,9 +33,9 @@ export default function Settings() {
     } catch {}
   };
   const onAI = (v: boolean) => {
-    setAiCollapsed(v);
+    setAiExpanded(v);
     try {
-      localStorage.setItem("oversee.aiCollapsed", v ? "1" : "0");
+      localStorage.setItem("oversee.aiExpanded", v ? "1" : "0");
     } catch {}
     applyAI(v);
   };
@@ -51,8 +51,8 @@ export default function Settings() {
         </select>
       </label>
       <label style={{ display: "inline-flex", gap: "0.4rem", alignItems: "center", fontWeight: 400, cursor: "pointer" }}>
-        <input type="checkbox" checked={aiCollapsed} onChange={(e) => onAI((e.target as HTMLInputElement).checked)} style={{ width: "1.1rem", height: "1.1rem" }} />
-        <span>AI 견해 접어두기</span>
+        <input type="checkbox" checked={aiExpanded} onChange={(e) => onAI((e.target as HTMLInputElement).checked)} style={{ width: "1.1rem", height: "1.1rem" }} />
+        <span>AI 의견 늘 펼쳐 두기</span>
       </label>
     </div>
   );

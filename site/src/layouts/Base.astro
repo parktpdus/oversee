@@ -19,15 +19,18 @@ const { title, description = "같은 사건을 여러 언론사가 어떻게 다
 const devBuild = manifest().live === false;
 const base = import.meta.env.BASE_URL;
 const u = (p: string) => `${base}${p}`.replace(/\/{2,}/g, "/");
+// 주 메뉴는 짧게(휴대폰에서 한 줄). 나머지 화면은 아래쪽 '더 보기'에 둔다.
 const nav = [
-  ["", "오늘의 사건"],
-  ["events/", "사건 목록"],
+  ["", "오늘"],
+  ["events/", "사건"],
   ["outlets/", "언론사"],
-  ["diet/", "내 뉴스 식단"],
-  ["training/", "훈련"],
-  ["request/", "분석 요청"],
   ["methodology/", "방법론"],
   ["search/", "검색"],
+];
+const more = [
+  ["diet/", "내 뉴스 식단", "내가 읽은 기사의 성향 균형"],
+  ["training/", "판별 훈련", "사실·주장·해석 구분 연습"],
+  ["request/", "분석 요청", "분석해 볼 기사 보내기"],
 ];
 ---
 <!doctype html>
@@ -44,7 +47,7 @@ const nav = [
       try {
         const t = localStorage.getItem("oversee.theme");
         if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
-        if (localStorage.getItem("oversee.aiCollapsed") === "1") document.documentElement.dataset.aiCollapsed = "1";
+        if (localStorage.getItem("oversee.aiExpanded") === "1") document.documentElement.dataset.aiExpanded = "1";
       } catch (e) {}
     </script>
   </head>
@@ -55,7 +58,6 @@ const nav = [
       <div class="shell">
         <div class="masthead-row">
           <a class="wordmark" href={u("")}>Oversee<span>같은 사건, 다른 기사</span></a>
-          <Settings client:idle />
         </div>
         <nav class="nav" aria-label="주요 메뉴">
           {nav.map(([href, label]) => <a href={u(href)} aria-current={current === href ? "page" : undefined}>{label}</a>)}
@@ -66,6 +68,16 @@ const nav = [
       <slot />
     </main>
     <footer class="site-footer">
+      <div class="shell footer-tools">
+        <nav class="footer-more" aria-label="더 보기">
+          <h2 class="footer-h">더 보기</h2>
+          <ul>{more.map(([href, label, desc]) => <li><a href={u(href)} aria-current={current === href ? "page" : undefined}>{label}</a> <span class="muted">{desc}</span></li>)}</ul>
+        </nav>
+        <div class="footer-settings">
+          <h2 class="footer-h">보기 설정</h2>
+          <Settings client:idle />
+        </div>
+      </div>
       <div class="shell prose">
         <p>
           Oversee는 기사 전문을 저장하지 않습니다. 기사마다 120자 이내 인용 5개까지만 싣고, 나머지 근거는 원문 문장 위치로 가리킵니다. 분석은 정해진 시각에 실행되는 AI 에이전트가 하며, AI도 틀릴 수 있습니다.

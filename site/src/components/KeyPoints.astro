@@ -1,0 +1,48 @@
+---
+// 사건 페이지 맨 위 '한눈에 보기'. 근거와 함께 기록된 판정만 센다(lib/insights). AI 의견은 넣지 않는다.
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import LeanBar from "./LeanBar.astro";
+import { eventInsights, factCounts } from "../lib/insights";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const d = ev.derived;
+const fc = factCounts(ev);
+const insights = eventInsights(ev);
+const nOutlets = d?.outlets_covering.length ?? ev.articles.length;
+const notCovered = d?.blindspot.not_covered || [];
+const icon = { ok: "✓", warn: "!", info: "i" } as const;
+const iconLabel = { ok: "문제 없음", warn: "주의", info: "참고" } as const;
+---
+<section class="keypoints" aria-labelledby="kp-h">
+  <h2 id="kp-h" class="kp-heading">한눈에 보기</h2>
+
+  <ul class="kp-tally" aria-label="사실 확인 현황">
+    <li class="t-ok"><a href="#facts-confirmed"><span class="kp-num">{fc.confirmed}</span><span class="kp-lab"><span aria-hidden="true">✓ </span>확인된 사실</span></a></li>
+    <li class="t-warn"><a href="#facts-disputed"><span class="kp-num">{fc.disputed}</span><span class="kp-lab"><span aria-hidden="true">≠ </span>엇갈리는 사실</span></a></li>
+    <li class="t-unk"><a href="#facts-unverified"><span class="kp-num">{fc.unverified}</span><span class="kp-lab"><span aria-hidden="true">? </span>확인 안 된 사실</span></a></li>
+  </ul>
+
+  <h3 class="kp-sub">언론사들이 갈린 지점</h3>
+  <ul class="kp-list">
+    {insights.map((it) => (
+      <li class={`lv-${it.level}`}>
+        <span class="kp-icon" aria-hidden="true">{icon[it.level]}</span>
+        <div>
+          <span class="visually-hidden">{iconLabel[it.level]}: </span>
+          {it.href ? <a href={it.href} class="kp-title">{it.title}</a> : <span class="kp-title">{it.title}</span>}
+          {it.detail && <span class="kp-detail">{it.detail}</span>}
+        </div>
+      </li>
+    ))}
+  </ul>
+
+  <h3 class="kp-sub">누가 보도했나</h3>
+  <div class="kp-lean"><LeanBar dist={d?.lean_distribution || {}} label="보도한 언론사의 평판 성향" /></div>
+  <p class="kp-note">
+    언론사 {nOutlets}곳이 보도했고, 그중 {ev.articles.length}개 기사를 문장 단위로 읽었습니다.
+    {notCovered.length > 0 && <> 수집 범위에서 보도를 찾지 못한 곳: {notCovered.slice(0, 5).map((o) => outletName(o)).join(", ")}{notCovered.length > 5 && ` 외 ${notCovered.length - 5}곳`}.</>}
+    {d?.blindspot.skew && <strong> 보도가 한쪽 성향에 쏠렸습니다.</strong>}
+  </p>
+  <p class="kp-foot">성향은 평판 자료로 붙인 맥락일 뿐 판정 근거가 아닙니다. AI 의견은 맨 아래에 따로 있습니다.</p>
+</section>

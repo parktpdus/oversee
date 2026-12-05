@@ -1,9 +1,0 @@
----
-interface Props { num: string; title: string; desc?: string; id?: string }
-const { num, title, desc } = Astro.props;
----
-<div class="margin-label">
-  <span class="num" aria-hidden="true">{num}</span>
-  <h2>{title}</h2>
-  {desc && <p>{desc}</p>}
-</div>

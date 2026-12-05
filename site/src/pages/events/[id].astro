@@ -1,18 +1,17 @@
 ---
+// 사건 페이지: 사실 먼저 → 언론사별 차이는 한눈에 → 자세한 근거는 펼쳐서. AI 의견은 맨 아래 따로(기본 접힘).
 import Base from "../../layouts/Base.astro";
-import SectionHead from "../../components/SectionHead.astro";
-import LeanBar from "../../components/LeanBar.astro";
+import KeyPoints from "../../components/KeyPoints.astro";
 import FactList from "../../components/FactList.astro";
-import HeadlineCompare from "../../components/HeadlineCompare.astro";
-import CoverageMatrix from "../../components/CoverageMatrix.astro";
-import ArticleSheet from "../../components/ArticleSheet.astro";
+import OutletCompare from "../../components/OutletCompare.astro";
+import CoverageSummary from "../../components/CoverageSummary.astro";
 import PrimaryCompare from "../../components/PrimaryCompare.astro";
 import Perspectives from "../../components/Perspectives.astro";
 import Timeline from "../../components/Timeline.astro";
 import AIView from "../../components/AIView.astro";
 import ReviewRecord from "../../components/ReviewRecord.astro";
 import { events, outletName, type Ev } from "../../lib/data";
-import { TOPIC, controversyWord, fmtDate, LEAN_GROUP } from "../../lib/labels";
+import { TOPIC, fmtDate } from "../../lib/labels";
 
 export function getStaticPaths() {
   return events().map((ev) => ({ params: { id: ev.id }, props: { ev } }));
@@ -21,10 +20,17 @@ const { ev } = Astro.props as { ev: Ev };
 const d = ev.derived;
 const base = import.meta.env.BASE_URL;
 const framing = [...new Set(ev.articles.flatMap((a) => a.framing.map((t) => t.technique)))];
-const toc = [
-  ["facts", "사실"], ["headlines", "헤드라인"], ["matrix", "보도 매트릭스"], ["blindspot", "블라인드스팟"], ["articles", "기사별 분석"],
-  ["sources", "1차 자료"], ["perspectives", "스틸맨"], ["timeline", "타임라인"], ["ai-view-section", "AI 견해"], ["review", "검토 기록"], ["changes", "변경 이력"],
+const jump = [
+  ["facts", "사실"],
+  ["outlets", "언론사별 비교"],
+  ["coverage", "누가 무엇을 보도했나"],
+  ["perspectives", "입장별 논리"],
+  ["ai-view-section", "AI 의견"],
+  ["evidence", "근거와 검증"],
 ];
+const nPrimary = ev.primary_sources.filter((p) => p.status === "retrieved").length;
+// 제목 위 날짜는 '첫 보도'(분석한 기사·관련 기사 중 가장 이른 발행 시각). 분석 기록을 만든 날이 아니다.
+const firstReport = [...ev.articles, ...ev.related_articles].map((a) => a.published_at).filter(Boolean).sort()[0] || ev.created_at;
 ---
 <Base title={ev.title} description={ev.summary.ten_sec} pagefind>
   <div class="event-page">
@@ -33,120 +39,108 @@ const toc = [
     {framing.map((t) => <span hidden data-pagefind-filter="프레이밍 기법">{t}</span>)}
     <span hidden data-pagefind-filter="기간">{ev.created_at.slice(0, 7)}</span>
 
-    <header style="padding-block:var(--space-6) var(--space-4)">
+    <header class="ev-head">
       {ev.sample && <p class="notice-box warn">개발용 샘플(가상 사건)입니다. 실제 보도가 아닙니다.</p>}
-      <p class="kicker" style="margin:0 0 var(--space-2)">{TOPIC[ev.topic]} · 사건 <span class="mono">{ev.id}</span></p>
+      <p class="kicker">{TOPIC[ev.topic]} · 첫 보도 <time datetime={firstReport}>{fmtDate(firstReport, false)}</time></p>
       <h1 data-pagefind-meta="title">{ev.title}</h1>
-      <p class="muted small" style="margin:0 0 var(--space-4)">
-        언론사 {d?.outlets_covering.length ?? ev.articles.length}곳 보도 · 심층 분석 {ev.articles.length}건 · 논쟁도 {ev.controversy.score.toFixed(1)}({controversyWord(ev.controversy.score)}) · <time datetime={ev.updated_at}>{fmtDate(ev.updated_at)} 갱신</time>
-      </p>
-      <fieldset class="depth-switch" aria-label="읽는 깊이">
-        <legend class="visually-hidden">읽는 깊이</legend>
-        <input type="radio" name="depth" id="depth-10s" value="10s" /><label for="depth-10s">10초</label>
-        <input type="radio" name="depth" id="depth-2m" value="2m" checked /><label for="depth-2m">2분</label>
-        <input type="radio" name="depth" id="depth-deep" value="deep" /><label for="depth-deep">심층</label>
-      </fieldset>
+      <p class="ev-lead">{ev.summary.ten_sec}</p>
+      <p class="ev-meta">언론사 {d?.outlets_covering.length ?? ev.articles.length}곳 보도 · 기사 {ev.articles.length}건을 문장 단위로 분석 · 1차 자료 {nPrimary}건 대조 · <time datetime={ev.updated_at}>{fmtDate(ev.updated_at)}</time> 갱신</p>
+      <details class="more ev-summary-more">
+        <summary>2분 요약 읽기</summary>
+        <p>{ev.summary.two_min}</p>
+        <details class="more">
+          <summary>더 자세한 요약</summary>
+          {ev.summary.deep.split("\n").map((p) => <p>{p}</p>)}
+        </details>
+      </details>
     </header>
 
-    <section class="prose" aria-label="요약">
-      <p style="font-family:var(--font-display); font-size:var(--step-1); line-height:1.6">{ev.summary.ten_sec}</p>
-      <div style="max-width:28rem; margin-bottom:var(--space-4)"><LeanBar dist={d?.lean_distribution || {}} /></div>
-      <p class="d-2m-only">{ev.summary.two_min}</p>
-      <div class="d-deep">{ev.summary.deep.split("\n").map((p) => <p>{p}</p>)}</div>
-      <p class="small muted">논쟁도 판단: {ev.controversy.reason}</p>
-      <p class="d-10s-only small"><a href="#facts" onclick="document.getElementById('depth-2m').click()">2분 핵심 보기 →</a></p>
-    </section>
+    <KeyPoints ev={ev} />
 
-    <nav class="toc d-2m" aria-label="이 사건의 섹션">
-      <ol>{toc.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ol>
+    <nav class="jump" aria-label="이 페이지 안에서 이동">
+      <ul>{jump.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ul>
     </nav>
 
-    <section class="sheet-section d-2m" id="facts">
-      <SectionHead num="01" title="사실 목록" desc="확인됨·논쟁 중·미확인. 근거를 펼쳐 볼 수 있습니다." />
-      <div>
-        <div class="d-2m-only"><FactList ev={ev} limit={6} /><p class="small muted">핵심 사실만 보였습니다. '심층'에서 모두 봅니다.</p></div>
-        <div class="d-deep"><FactList ev={ev} /></div>
-      </div>
+    <section class="ev-section" id="facts" aria-labelledby="facts-h">
+      <h2 id="facts-h">사실</h2>
+      <p class="section-lead">이 사건에서 확인된 것과 확인되지 않은 것을 나눴습니다. 사실 문장마다 어떻게 확인했는지 펼쳐 볼 수 있습니다.</p>
+      <FactList ev={ev} />
     </section>
 
-    <section class="sheet-section d-2m" id="headlines">
-      <SectionHead num="02" title="헤드라인 비교" desc="같은 사건, 다른 제목." />
-      <div>
-        <div class="d-2m-only"><HeadlineCompare ev={ev} limit={6} /></div>
-        <div class="d-deep"><HeadlineCompare ev={ev} /></div>
-      </div>
+    <section class="ev-section" id="outlets" aria-labelledby="outlets-h">
+      <h2 id="outlets-h">언론사별 비교</h2>
+      <OutletCompare ev={ev} />
     </section>
 
-    <section class="sheet-section d-2m" id="matrix">
-      <SectionHead num="03" title="보도 매트릭스" desc="사실 × 언론사. 누락 칸은 ✕와 적색으로 표시합니다." />
-      <div><CoverageMatrix ev={ev} /></div>
+    <section class="ev-section" id="coverage" aria-labelledby="coverage-h">
+      <h2 id="coverage-h">누가 무엇을 보도했나</h2>
+      <CoverageSummary ev={ev} />
     </section>
 
-    <section class="sheet-section d-2m" id="blindspot">
-      <SectionHead num="04" title="블라인드스팟" desc="이 사건을 다루지 않은 언론사와 성향 쏠림." />
-      <div class="prose">
-        {d && d.blindspot.skew && <p class="notice-box warn"><strong>특정 성향만 다룬 사건</strong>: 보도한 언론사의 {Math.round(d.blindspot.skew.share * 100)}%가 {LEAN_GROUP[d.blindspot.skew.side]} 성향이고, 반대 성향 활성 언론사 {d.blindspot.skew.other_side_active}곳 중 {d.blindspot.skew.other_side_covering}곳만 다뤘습니다.</p>}
-        {d && d.blindspot.not_covered.length > 0 ? (
-          <p>수집 범위에서 이 사건 보도를 찾지 못한 언론사 {d.blindspot.not_covered.length}곳: {d.blindspot.not_covered.map((o) => outletName(o)).join(", ")}</p>
-        ) : <p>수집 중인 국내 언론사가 모두 이 사건을 다뤘습니다.</p>}
-        {d && d.blindspot.collection_unavailable.length > 0 && <p class="small muted">수집이 실패해 확인할 수 없는 언론사: {d.blindspot.collection_unavailable.map((o) => outletName(o)).join(", ")}</p>}
-        <p class="small muted">{d?.blindspot.scope_note} {ev.coverage_scope_note}</p>
-      </div>
+    <section class="ev-section" id="perspectives" aria-labelledby="persp-h">
+      <h2 id="persp-h">입장별 가장 강한 논리</h2>
+      <details class="more">
+        <summary>입장 {ev.perspectives.length}개: {ev.perspectives.map((v) => v.label).join(" / ")}</summary>
+        <Perspectives ev={ev} />
+      </details>
     </section>
 
-    <section class="sheet-section d-deep" id="articles">
-      <SectionHead num="05" title="기사별 분석" desc="문장 분류, 프레이밍, 출처 균형, 누락, 성향 일치/이탈." />
-      <div>
-        <ul class="legend" style="margin-bottom:var(--space-4)" aria-label="문장 분류 표시">
-          <li><span class="swatch F" />사실 <span class="mk mk-fact">실선</span></li>
-          <li><span class="swatch C" />주장 <span class="mk mk-claim">점선</span></li>
-          <li><span class="swatch I" />해석 <span class="mk mk-interpretation">물결선</span></li>
-          <li><span class="swatch O" />의견 <span class="mk mk-opinion">형광</span></li>
-        </ul>
-        {ev.articles.map((a) => <ArticleSheet ev={ev} a={a} />)}
-      </div>
+    <section class="ev-section ai-section" id="ai-view-section" aria-labelledby="ai-h">
+      <h2 id="ai-h">AI 의견</h2>
+      <AIView ev={ev} />
     </section>
 
-    <section class="sheet-section d-deep" id="sources">
-      <SectionHead num="06" title="1차 자료 대조" desc="기사가 근거로 삼은 원문과 기사 서술을 나란히." />
-      <div><PrimaryCompare ev={ev} /></div>
-    </section>
-
-    <section class="sheet-section d-deep" id="perspectives">
-      <SectionHead num="07" title="관점별 스틸맨" desc="입장마다 가장 강한 논리." />
-      <div><Perspectives ev={ev} /></div>
-    </section>
-
-    <section class="sheet-section d-deep" id="timeline">
-      <SectionHead num="08" title="타임라인" desc="사건의 전개와 보도의 전개, 정정." />
-      <div><Timeline ev={ev} /></div>
-    </section>
-
-    <section class="sheet-section d-2m" id="ai-view-section">
-      <SectionHead num="09" title="AI 견해" desc="근거 분석과 분리한 AI의 의견. 설정에서 접어둘 수 있습니다." />
-      <div><AIView ev={ev} /></div>
-    </section>
-
-    <section class="sheet-section d-deep" id="review">
-      <SectionHead num="10" title="검토 기록" desc="게시 전 비평가 검토." />
-      <div class="prose"><ReviewRecord ev={ev} /></div>
-    </section>
-
-    <section class="sheet-section d-deep" id="changes">
-      <SectionHead num="11" title="변경 이력" />
-      <div class="prose">
-        <ol class="small" style="padding-left:1.1rem">{[...ev.changelog].reverse().map((c) => <li><time datetime={c.at}>{fmtDate(c.at)}</time> — {c.summary}</li>)}</ol>
-        <p class="small muted">판정을 고친 기록은 <a href={`${base}methodology/#corrections`}>정정 기록</a>에도 남습니다.</p>
-      </div>
+    <section class="ev-section" id="evidence" aria-labelledby="evidence-h">
+      <h2 id="evidence-h">근거와 검증</h2>
+      <p class="section-lead">위의 판정이 무엇에 기대고 있는지, 게시 전에 어떻게 검토했는지 남겨 둡니다.</p>
+      <details class="more" id="sources">
+        <summary>1차 자료와 기사 서술 대조 <span class="small muted">보도자료·판결문·통계 등 {ev.primary_sources.length}건</span></summary>
+        <PrimaryCompare ev={ev} />
+      </details>
+      <details class="more" id="timeline">
+        <summary>사건과 보도의 흐름(타임라인)</summary>
+        <Timeline ev={ev} />
+      </details>
+      <details class="more" id="review">
+        <summary>게시 전 검토 기록 <span class="small muted">독립 검토자가 반박을 시도한 내용과 처리</span></summary>
+        <div class="prose"><ReviewRecord ev={ev} /></div>
+      </details>
+      <details class="more" id="changes">
+        <summary>변경 이력 {ev.changelog.length}건</summary>
+        <div class="prose">
+          <ol class="small" style="padding-left:1.1rem">{[...ev.changelog].reverse().map((c) => <li><time datetime={c.at}>{fmtDate(c.at)}</time> — {c.summary}</li>)}</ol>
+          <p class="small muted">판정을 고친 기록은 <a href={`${base}methodology/#corrections`}>정정 기록</a>에도 남습니다.</p>
+        </div>
+      </details>
+      <details class="more" id="scope">
+        <summary>수집 범위와 한계</summary>
+        <div class="prose small">
+          <p>{d?.blindspot.scope_note}</p>
+          <p>{ev.coverage_scope_note}</p>
+          <p>언론사 간 시각 차이 판단: {ev.controversy.reason}</p>
+        </div>
+      </details>
     </section>
   </div>
   <script is:inline>
-    // 깊이 선택을 기억(이 기기에만)
-    try {
-      const k = "oversee.depth", saved = localStorage.getItem(k);
-      if (saved) { const el = document.getElementById("depth-" + saved); if (el) el.checked = true; }
-      document.querySelectorAll('input[name="depth"]').forEach((el) => el.addEventListener("change", () => localStorage.setItem(k, el.value)));
-      if (location.hash && location.hash !== "#main") { const el = document.getElementById("depth-deep"); if (el) el.checked = true; }
-    } catch (e) {}
+    // 근거 링크(#fact-F3, #art-… 등)를 따라가면 그 대상을 감싼 접힌 칸을 열어 보여 준다.
+    (function () {
+      function openTo(hash) {
+        if (!hash || hash.length < 2) return;
+        var el = document.getElementById(decodeURIComponent(hash.slice(1)));
+        if (!el) return;
+        for (var p = el.parentElement; p; p = p.parentElement) if (p.tagName === "DETAILS") p.open = true;
+        if (el.tagName === "DETAILS") el.open = true;
+        var inner = el.querySelector && el.querySelector(":scope > details");
+        if (inner) inner.open = true; // 예: '확인 안 된 사실' 묶음처럼 칸 자체가 접혀 있는 경우
+        el.scrollIntoView({ block: "start" });
+      }
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest('a[href^="#"]');
+        if (a && a.getAttribute("href").length > 1) setTimeout(function () { openTo(a.getAttribute("href")); }, 0);
+      });
+      window.addEventListener("hashchange", function () { openTo(location.hash); });
+      if (location.hash && location.hash !== "#main") openTo(location.hash);
+    })();
   </script>
 </Base>

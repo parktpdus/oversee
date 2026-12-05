@@ -1,27 +1,25 @@
 ---
+// 첫 화면·사건 목록의 사건 카드. 카드 전체가 링크(제목 링크를 늘려 덮는다). 칩은 근거와 함께 기록된 판정만 센다.
 import type { Ev } from "../lib/data";
 import LeanBar from "./LeanBar.astro";
-import { TOPIC, controversyWord, fmtDate } from "../lib/labels";
+import { TOPIC, fmtDate } from "../lib/labels";
+import { eventChips } from "../lib/insights";
 interface Props { ev: Ev; lead?: boolean }
 const { ev, lead = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const d = ev.derived;
-const nAnalyzed = ev.articles.length;
-const nOutlets = d?.outlets_covering.length ?? nAnalyzed;
+const nOutlets = d?.outlets_covering.length ?? ev.articles.length;
+const chips = eventChips(ev);
 ---
-<li class={`event-item reveal ${lead ? "lead-event" : ""}`}>
-  <div>
-    <p class="kicker" style="margin:0 0 0.3rem">{TOPIC[ev.topic] || ev.topic}{ev.sample && " · 개발용 샘플(가상)"}</p>
-    <h3><a href={`${base}events/${ev.id}/`}>{ev.title}</a></h3>
-    <p style="margin:0.4rem 0 0">{ev.summary.ten_sec}</p>
-  </div>
-  <div>
-    <LeanBar dist={d?.lean_distribution || {}} />
-    <p class="meta" style="margin:0.5rem 0 0">
-      언론사 {nOutlets}곳 보도 · 심층 분석 {nAnalyzed}건<br />
-      논쟁도 <span class="stat-inline">{ev.controversy.score.toFixed(1)}</span>({controversyWord(ev.controversy.score)})
-      {d && d.blindspot.not_covered.length > 0 && <> · 수집 범위에서 미보도 {d.blindspot.not_covered.length}곳</>}<br />
-      <time datetime={ev.updated_at}>{fmtDate(ev.updated_at)} 갱신</time>
-    </p>
+<li class={`event-card reveal ${lead ? "lead-event" : ""}`}>
+  <p class="kicker">{TOPIC[ev.topic] || ev.topic}{ev.sample && " · 개발용 샘플(가상)"} · <time datetime={ev.updated_at}>{fmtDate(ev.updated_at)}</time> 갱신</p>
+  <h3><a class="card-link" href={`${base}events/${ev.id}/`}>{ev.title}</a></h3>
+  <p class="ec-lead">{ev.summary.ten_sec}</p>
+  <ul class="ec-chips" aria-label="판정 요약">
+    {chips.map((c) => <li class={`chip ${c.level}`}><span aria-hidden="true">{c.level === "warn" ? "! " : c.level === "ok" ? "✓ " : "≠ "}</span>{c.text}</li>)}
+  </ul>
+  <div class="ec-lean">
+    <LeanBar dist={d?.lean_distribution || {}} label="보도한 언론사의 평판 성향" />
+    <p class="ec-meta">언론사 {nOutlets}곳 보도 · 기사 {ev.articles.length}건 분석{d && d.blindspot.not_covered.length > 0 && ` · 보도 안 한 곳 ${d.blindspot.not_covered.length}`}</p>
   </div>
 </li>

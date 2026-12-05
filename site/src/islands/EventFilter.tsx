@@ -33,7 +33,7 @@ export default function EventFilter({ rows, outletNames, framingNames, topics, b
         <label>검색어<input type="search" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} placeholder="제목·요약" /></label>
         <label>분야<select value={topic} onChange={(e) => setTopic((e.target as HTMLSelectElement).value)}><option value="">전체</option>{usedTopics.map((t) => <option value={t}>{topics[t] || t}</option>)}</select></label>
         <label>언론사<select value={outlet} onChange={(e) => setOutlet((e.target as HTMLSelectElement).value)}><option value="">전체</option>{usedOutlets.map((o) => <option value={o}>{outletNames[o] || o}</option>)}</select></label>
-        <label>프레이밍 기법<select value={framing} onChange={(e) => setFraming((e.target as HTMLSelectElement).value)}><option value="">전체</option>{usedFraming.map((f) => <option value={f}>{framingNames[f] || f}</option>)}</select></label>
+        <label>표현 방식<select value={framing} onChange={(e) => setFraming((e.target as HTMLSelectElement).value)}><option value="">전체</option>{usedFraming.map((f) => <option value={f}>{framingNames[f] || f}</option>)}</select></label>
         <label>시작일<input type="text" inputMode="numeric" placeholder="2026-11-01" value={from} onInput={(e) => setFrom((e.target as HTMLInputElement).value)} /></label>
         <label>종료일<input type="text" inputMode="numeric" placeholder="2026-11-30" value={to} onInput={(e) => setTo((e.target as HTMLInputElement).value)} /></label>
       </form>
@@ -47,9 +47,8 @@ export default function EventFilter({ rows, outletNames, framingNames, topics, b
               <p style={{ margin: "0.4rem 0 0" }}>{r.ten}</p>
             </div>
             <div class="small muted">
-              언론사 {r.outlets.length}곳 · 논쟁도 {r.controversy.toFixed(1)}
-              <br />
-              {r.framing.slice(0, 4).map((f) => <span class="tag">{framingNames[f] || f}</span>)}
+              언론사 {r.outlets.length}곳 보도
+              {r.framing.length > 0 && <><br />표현 지적: {r.framing.slice(0, 4).map((f) => <span class="tag">{framingNames[f] || f}</span>)}</>}
             </div>
           </li>
         ))}

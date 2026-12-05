@@ -12,7 +12,7 @@ const blocked = [...new Set(ev.related_articles.filter((r) => r.reason_not_analy
 <ul class="legend" aria-label="표 기호">
   {Object.entries(COVERAGE).map(([k, v]) => <li><span class={`cell ${k}`}>{v.sym}</span>{v.ko}</li>)}
 </ul>
-<div class="table-wrap" style="margin-top:var(--space-3)" tabindex="0" role="region" aria-label="보도 매트릭스(가로로 스크롤)">
+<div class="table-wrap" style="margin-top:var(--space-3)" tabindex="0" role="region" aria-label="사실별 보도 표(가로로 스크롤)">
   <table class="matrix">
     <caption class="visually-hidden">사실별 언론사 보도 여부</caption>
     <thead>

@@ -23,8 +23,8 @@ const dateStr = new Intl.DateTimeFormat("ko-KR", { dateStyle: "full", timeZone: 
 <Base title="오늘의 사건" current="" pagefind={false}>
   <section style="padding-block:var(--space-6) var(--space-4); display:grid; gap:var(--space-4)">
     <p class="kicker" style="margin:0">{dateStr}</p>
-    <h1 style="max-width:20ch; margin:0">같은 사건을 언론은 어떻게 다르게 말하는가</h1>
-    <p class="prose" style="margin:0">사실·주장·해석을 가려내고, 언론사마다 빠뜨린 사실과 프레이밍을 원문 근거와 함께 보여줍니다. AI의 견해는 맨 뒤에 따로, 의견이라고 밝혀 붙입니다.</p>
+    <h1 style="max-width:20ch; margin:0">같은 사건, 언론사마다 어떻게 달랐나</h1>
+    <p class="prose" style="margin:0">확인된 사실을 먼저 보여 드리고, 언론사마다 제목·다룬 사실·표현이 어떻게 달랐는지 같은 기준으로 비교합니다. 판정마다 원문 근거가 붙어 있고, AI 의견은 따로 표시합니다.</p>
   </section>
 
   <section aria-labelledby="today-h" style="margin-top:var(--space-4)">
@@ -41,8 +41,8 @@ const dateStr = new Intl.DateTimeFormat("ko-KR", { dateStyle: "full", timeZone: 
 
   <div class="grid-2" style="margin-top:var(--space-7)">
     <section aria-labelledby="blind-h">
-      <h2 id="blind-h">블라인드스팟</h2>
-      <p class="small muted">특정 성향 언론만 다뤘거나, 수집 범위에서 다루지 않은 언론사가 많은 사건입니다. '다루지 않았다'가 아니라 '이 앱이 수집한 범위에서 찾지 못했다'는 뜻입니다.</p>
+      <h2 id="blind-h">한쪽만 다룬 사건</h2>
+      <p class="small muted">한쪽 성향 언론만 다뤘거나, 보도하지 않은 언론사가 많은 사건입니다. 이 앱이 수집한 범위에서 찾지 못했다는 뜻이지, 보도가 전혀 없었다는 단정은 아닙니다.</p>
       {blind.length === 0 && <p class="small">해당하는 사건이 없습니다.</p>}
       <ul style="list-style:none; padding:0; margin:0">
         {blind.map((e) => (

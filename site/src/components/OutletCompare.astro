@@ -1,0 +1,72 @@
+---
+// 언론사별 비교: 분석한 기사마다 같은 네 가지를 같은 모양으로 나란히(같은 잣대).
+// 제목이 본문과 맞는지 · 다루지 않은 사실 · 다르게 전한 사실 · 표현 지적. 자세한 분석은 펼쳐 본다.
+import type { Ev } from "../lib/data";
+import { outletName } from "../lib/data";
+import LeanTag from "./LeanTag.astro";
+import ArticleSheet from "./ArticleSheet.astro";
+import { GENRE, HEADLINE, fmtDate } from "../lib/labels";
+import { articleIssues, byLean } from "../lib/insights";
+interface Props { ev: Ev }
+const { ev } = Astro.props;
+const arts = byLean(ev.articles);
+const others = (ev.derived?.headlines || []).filter((h) => !h.analyzed);
+const seen = new Set<string>();
+const otherHeads = others.filter((h) => (seen.has(h.title) ? false : (seen.add(h.title), true)));
+const relUrl = (id: string) => ev.related_articles.find((r) => r.id === id)?.url;
+---
+<p class="section-lead">기사마다 같은 기준으로 봤습니다. 제목이 본문과 맞는지, 중요한 사실을 다뤘는지, 같은 사실을 다르게 전했는지, 표현 방식에 지적할 점이 있는지입니다. 언론사는 평판 성향 순(진보 → 중도 → 보수)으로 놓았고, 성향은 판정에 쓰지 않았습니다. 짧은 기사는 배경 사실을 덜 다루는 게 자연스러워, 중요하지 않은 사실을 다루지 않은 것은 문제로 표시하지 않습니다.</p>
+<ol class="oc-list">
+  {arts.map((a) => {
+    const i = articleIssues(a);
+    return (
+      <li class="oc-card">
+        <div class="oc-head">
+          <LeanTag outlet={a.outlet_id} />
+          <span class="oc-meta">{GENRE[a.genre]} · <time datetime={a.published_at}>{fmtDate(a.published_at)}</time></span>
+        </div>
+        <a class="oc-title" href={a.url} target="_blank" rel="noopener noreferrer" data-outlet={a.outlet_id} data-article={a.id} data-event={ev.id} data-title={a.title}>{a.title}<span class="visually-hidden"> (원문, 새 창)</span></a>
+        <ul class="oc-chips" aria-label={`${outletName(a.outlet_id)} 판정 요약`}>
+          <li class={`chip ${i.headlineOff ? "warn" : "ok"}`}><span aria-hidden="true">{i.headlineOff ? "! " : "✓ "}</span>제목: {HEADLINE[a.headline.verdict]?.ko || a.headline.verdict}</li>
+          <li class={`chip ${i.omittedHigh.length ? "warn" : "ok"}`}>
+            <span aria-hidden="true">{i.omittedHigh.length ? "! " : "✓ "}</span>
+            {i.omittedHigh.length ? `중요한 사실 ${i.omittedHigh.length}개 다루지 않음` : "중요한 사실은 모두 다룸"}
+          </li>
+          {i.different.length > 0 && <li class="chip note"><span aria-hidden="true">≠ </span>다르게 전한 사실 {i.different.length}개</li>}
+          <li class={`chip ${i.framing.length ? "warn" : "ok"}`}><span aria-hidden="true">{i.framing.length ? "! " : "✓ "}</span>{i.framing.length ? `표현 지적 ${i.framing.length}건` : "표현 지적 없음"}</li>
+        </ul>
+        <details class="more oc-more">
+          <summary>이 기사 자세히 보기{i.omitted.length > 0 && <span class="oc-more-note">덜 중요한 사실 포함, 다루지 않은 사실 {i.omitted.length}개는 여기에</span>}</summary>
+          <ArticleSheet ev={ev} a={a} nested />
+        </details>
+      </li>
+    );
+  })}
+</ol>
+
+<details class="more legend-help">
+  <summary>자세한 분석 읽는 법</summary>
+  <ul class="legend" aria-label="문장 분류 표시">
+    <li><span class="swatch F" />사실 <span class="mk mk-fact">실선</span></li>
+    <li><span class="swatch C" />주장 <span class="mk mk-claim">점선</span></li>
+    <li><span class="swatch I" />해석 <span class="mk mk-interpretation">물결선</span></li>
+    <li><span class="swatch O" />의견 <span class="mk mk-opinion">형광</span></li>
+  </ul>
+  <p class="small">기사 문장을 하나씩 사실(검증 가능한 단정), 주장(누가 한 말), 해석(기자의 평가·전망), 의견(당위·처방)으로 나눴습니다. 판정마다 원문 문장이나 1차 자료가 근거로 붙어 있습니다.</p>
+</details>
+
+{otherHeads.length > 0 && (
+  <details class="more">
+    <summary>분석하지 않은 다른 보도 {otherHeads.length}건의 제목</summary>
+    <p class="small muted">같은 사건을 다룬 기사 가운데 문장 단위로 읽지 않은 것입니다. 제목만 참고로 싣습니다.</p>
+    <ul class="other-heads">
+      {otherHeads.map((h) => (
+        <li>
+          <LeanTag outlet={h.outlet_id} />
+          <a href={relUrl(h.article_id)} target="_blank" rel="noopener noreferrer" data-outlet={h.outlet_id} data-article={h.article_id} data-event={ev.id} data-title={h.title}>{h.title}</a>
+          {h.reason === "text_access_blocked" && <span class="small muted"> (언론사가 본문 자동 접근을 거부해 제목만)</span>}
+        </li>
+      ))}
+    </ul>
+  </details>
+)}
