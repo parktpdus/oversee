@@ -12,7 +12,7 @@
   ],
   "scope": "domestic",
   "created_at": "2026-12-04T19:30:00+09:00",
-  "updated_at": "2026-12-05T13:52:28+09:00",
+  "updated_at": "2026-12-05T14:09:31+09:00",
   "event_period": {
     "start": "2026-11-29"
   },
@@ -209,10 +209,10 @@
       "text": "한국부동산원은 주간 아파트가격동향을 매주 발표한다.",
       "kind": "background",
       "status": "confirmed",
-      "basis": "한국부동산원 보도자료 게시판에서 주간 아파트가격동향이 매주 게시되는 것을 직접 확인했다(P1). KB부동산도 매주 발표하고 한국부동산원 통계가 국가승인통계라는 설명은 한국경제(s16)에만 있다.",
+      "basis": "한국부동산원 보도자료 게시판에서 주간아파트가격동향 보도자료가 11월 19일과 26일에 이어 게시된 것을 직접 확인했다(P2·P1). KB부동산도 매주 발표하고 한국부동산원 통계가 국가승인통계라는 설명은 한국경제(s16)에만 있다.",
       "evidence": [
+        "P2#e1",
         "P1#e1",
-        "P1#e2",
         "hankyung-4bf302ecf1#q2"
       ],
       "independent_sources": 1,
@@ -537,11 +537,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "e8f9eeb843c866fbc635c935a7d9eb4e88094cdde6ba4463ae6239d613f40d9c",
         "quotes_sha256": "af2a2cf719eac09b21c4c0b5d03a9ea445feb34de55188d6b588fde8bf669f4a",
         "sentence_count": 28,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:13+09:00"
       }
     },
     {
@@ -754,11 +755,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "2afa93aae45bc079ae5be71ca03c00e18c499da7988320e28522e2be5f2bd318",
         "quotes_sha256": "943b5329d6741c3623b6798ee9bc98d39a0f015becbec18bad4f5089956bff74",
         "sentence_count": 26,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:12+09:00"
       }
     },
     {
@@ -982,11 +984,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "b1809c311f33b1b33a5febb073579dd5cc8c2bd28e08462333b7ad9ad9218890",
         "quotes_sha256": "6cbfb34a26acbe6f38b2d68186e50f58bf8518d26ad8172620b1f824e9bf8f7e",
         "sentence_count": 25,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:15+09:00"
       }
     },
     {
@@ -1193,11 +1196,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "a322b50b8855d42af8173de1fad53cf10cbac270340cb17349835e000fcfd26f",
         "quotes_sha256": "fb7a9ee49c0417c0f0f630a2cb92e06ed29dbd62f6ef60b214463d3064df7185",
         "sentence_count": 24,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:16+09:00"
       }
     },
     {
@@ -1420,13 +1424,14 @@
       },
       "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 본문 끝(바이라인 뒤) '세줄 요약' 상자에 숨겨진 리드 문단이고, 기사 본문은 빠짐없다.",
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "0b20bf60c573d28ae2aedcf1f439a83b14d051941b864ec69738bafa69f1ed04",
         "quotes_sha256": "cb17d6f4edcb7648e1d90d3c5de902fe3ae247bb1abf6d4e197df37a8122c90e",
         "sentence_count": 46,
         "extraction_suspect": [
           "본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «KB부동산 11월 조사에서 전국 선도아파트 50지수는 …») — 원문 확인 필요"
-        ]
+        ],
+        "text_fetched_at": "2026-11-30T17:57:39+09:00"
       }
     },
     {
@@ -1655,11 +1660,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "f823ffbab6046b84c155eff297fccf2a6d2f552b0ef3f7a6fe38b9cebaa02e5a",
         "quotes_sha256": "bb537c46fa91e464b0857fb83a9c05cacd41ad55c42b7fc8c9b708d6b1b141b5",
         "sentence_count": 33,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:19+09:00"
       }
     },
     {
@@ -1872,11 +1878,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:13+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "4fa81abc7ea9607fa69a1926a176509992ab917d5c48fdf5420c8e15c1fcf33b",
         "quotes_sha256": "ec0e41044e6e00fe731f7953dcc769296bc3f9d12f31e7791cdd324865eab0f5",
         "sentence_count": 9,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T17:57:21+09:00"
       }
     }
   ],
@@ -2247,31 +2254,35 @@
     {
       "id": "P1",
       "type": "statistics",
-      "title": "한국부동산원 보도자료 게시판(주간아파트가격동향 게시 목록)",
+      "title": "주간아파트가격동향(20261123기준)",
       "publisher": "한국부동산원",
-      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154",
-      "accessed_at": "2026-11-30T17:52:24+09:00",
+      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=118395",
+      "published_at": "2026-11-26",
+      "accessed_at": "2026-12-05T14:07:32+09:00",
       "status": "retrieved",
       "excerpts": [
         {
           "id": "e1",
-          "text": "주간아파트가격동향(20261123기준) | 2026.11.26."
-        },
-        {
-          "id": "e2",
-          "text": "주간아파트가격동향(20261116기준) | 2026.11.19."
+          "text": "주간아파트가격동향(20261123기준) 등록일 2026.11.26."
         }
-      ]
+      ],
+      "search_note": "게시물의 제목·등록일은 확인했다. 첨부 PDF는 자동 수집기에 HTTP 400을 돌려주고 미리보기는 스크립트 뷰어라 본문 표는 확인하지 못했다. 강남 3구 주간 변동률은 대조하지 못했다."
     },
     {
       "id": "P2",
       "type": "statistics",
-      "title": "주간아파트가격동향(20261123기준) 보도자료",
+      "title": "주간아파트가격동향(20261116기준)",
       "publisher": "한국부동산원",
-      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=118395",
-      "published_at": "2026-11-26",
-      "status": "inaccessible",
-      "search_note": "보도자료 게시물은 찾았으나 첨부 PDF가 자동 수집기에 HTTP 400을 돌려주고 미리보기는 스크립트 뷰어라 본문 표를 확인하지 못했다. 강남 3구 주간 변동률은 대조하지 못했다."
+      "url": "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=118299",
+      "published_at": "2026-11-19",
+      "accessed_at": "2026-12-05T14:07:33+09:00",
+      "status": "retrieved",
+      "excerpts": [
+        {
+          "id": "e1",
+          "text": "주간아파트가격동향(20261116기준) 등록일 2026.11.19."
+        }
+      ]
     },
     {
       "id": "P3",
@@ -2425,7 +2436,7 @@
     }
   ],
   "ai_view": {
-    "written_at": "2026-12-05T13:52:28+09:00",
+    "written_at": "2026-12-05T14:09:31+09:00",
     "model": "claude-opus-5-5",
     "summary": "대통령의 '핵심 지역' 집값 진단은 발언 대상인 고가 지역 지표로 재야 한다. 서울신문이 전한 KB 11월 통계(원자료 미확인)에서 그 지표는 내렸고, 시가총액 상위 50개 단지 지수는 2023년 1월 이후 가장 크게 떨어졌다. 그러니 고가 지역이 내리고 있다는 진단에는 근거가 있다. 다만 강남 3구 월 낙폭은 0.3~0.6%여서 '놀라울 정도로'가 맞는 표현인지는 판단이 갈리고, '수십억씩'의 근거가 된 단지·거래는 분석한 기사 어디에도 없다. 야당 대표의 반박은 서울 전체 상승(+0.68%)을 들어 발언과 다른 대상을 쟀다. 분석한 기사 중 발언을 수치와 나란히 놓은 곳은 서울신문뿐이었고, 조선일보 제목은 따옴표 안에서 발언을 강하게 바꿨다.",
     "reasoning": [
@@ -2788,16 +2799,26 @@
       "summary": "사건 분석 초안 작성(리허설 실행)"
     },
     {
-      "at": "2026-12-05T13:52:28+09:00",
+      "at": "2026-12-04T23:03:33+09:00",
       "run_id": "20261130-1723",
       "summary": "비평가 검토 21건 반영(같은 잣대·독립 출처 셈·요약 수치·AI 견해 사실 오류 수정). 누락 중요도를 materiality 규칙(3.13)으로 다시 계산"
+    },
+    {
+      "at": "2026-12-05T13:58:55+09:00",
+      "run_id": "20261130-1723",
+      "summary": "2차 비평가 재검토 11건 반영(첫 보도 시각을 YTN 18:48로 정정, 한국경제 주체 없는 전망 태그·사실 정확성 4점, 서울신문 출처 균형 3점, '가장 벗어난 보도' 기준 통일)"
+    },
+    {
+      "at": "2026-12-05T14:09:21+09:00",
+      "run_id": "20261130-1723",
+      "summary": "1차 자료 주소를 게시판 목록에서 개별 게시물(P1·P2)로 바꿈(목록은 새 글이 올라오면 내용이 밀려 다시 확인할 수 없다). 근거 내용은 같다"
     }
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T13:55:13+09:00",
-    "validator_version": "2.0.0",
-    "content_sha256": "33df26d639d666760849fcbc5c42ea0b8ef891019d01d512e0e69b639bf8d973",
+    "at": "2026-12-05T14:13:06+09:00",
+    "validator_version": "2.1.0",
+    "content_sha256": "af59b62e34592174878e5bc3238707fbddd9ffc2133a9ee2f9d038976a3c9648",
     "errors": [],
     "warnings": [
       "yna-ed721f0991#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
@@ -2812,7 +2833,8 @@
     ],
     "stats": {
       "primary_verified": {
-        "P1": "2844c05d929df58b35298c09d175ac1e2d22e9d05710f2923b956105d8f2db38",
+        "P1": "cb3b87667df4b585e9f7de3591dd36ad503bbec98242221c840b722fc8c7e51f",
+        "P2": "97930240fde73639a306cb290473d8b8bffe807213258868a561f1e84dd47f6f",
         "P3": "1b61b3b532875099a6e8dbf7963cb3ace5f6acb801b19ff1a205e9516f0b6a09"
       },
       "facts": 19,
@@ -2823,7 +2845,7 @@
     }
   },
   "derived": {
-    "computed_at": "2026-12-05T13:55:36+09:00",
+    "computed_at": "2026-12-05T14:09:33+09:00",
     "outlets_covering": [
       "chosun",
       "dailian",

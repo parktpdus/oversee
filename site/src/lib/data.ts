@@ -54,7 +54,9 @@ export type OutletIndexEntry = {
 
 let _events: Ev[] | null = null;
 
-export function manifest(): { publishable: string[]; excluded: Record<string, string[]>; generated_at?: string; live?: boolean } {
+/** CI 실시간 재검증이 찾은 '분석 뒤 원문이 바뀐 기사'(validate.py live_ref, DECISIONS D-017) */
+export interface Drift { analyzed_text_fetched_at?: string | null; analyzed_sentences?: number | null; current_sentences: number; rechecked_at?: string; quotes_found: boolean }
+export function manifest(): { publishable: string[]; excluded: Record<string, string[]>; generated_at?: string; live?: boolean; drift?: Record<string, Record<string, Drift>>; ci_verified_at?: Record<string, string> } {
   return readJSON(path.join(process.cwd(), "src", "generated", "manifest.json"), { publishable: [], excluded: {} });
 }
 

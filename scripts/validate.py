@@ -106,6 +106,7 @@ class Result:
     leak: list[str] = field(default_factory=list)
     stats: dict = field(default_factory=dict)
     quote_checks: dict = field(default_factory=dict)
+    drift: dict = field(default_factory=dict)  # 실시간 재검증: 분석 뒤 원문이 바뀐 기사
 
     @property
     def passed(self) -> bool:
@@ -261,7 +262,13 @@ def is_primary_domain(url: str) -> bool:
 
 
 # ---------------------------------------------------------------------------
-def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | None = None) -> Result:
+# 게시판 목록 주소(새 글이 올라오면 내용이 밀린다). 개별 문서 주소(selectNttInfo·View 등)는 해당하지 않는다.
+_LISTING_URL = re.compile(r"(?i)(?:Ntt|Bbs|board|bbs)List\.do|/list\.(?:do|jsp|php|asp|html?)(?:$|[?#])|[?&](?:page|pageIndex|pageNo|currPage|cpage)=\d")
+
+
+def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | None = None, live_ref: dict[str, dict] | None = None) -> Result:
+    """live_ref: 실시간 재검증(--live)에서 스탬프된 quote_check(기사 ID → 기록). 다시 받은 원문의 해시가 기록과 다르면
+    분석 뒤 원문이 바뀐 것으로 보고, 인용이 현재 원문에 있는지만 확인한다(문장 위치는 분석 당시 판본 기준이라 대조하지 않는다)."""
     eid = event.get("id", path.stem)
     r = Result(eid, path)
     errs, warns = r.errors, r.warnings
@@ -317,9 +324,24 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         for q in a["quotes"]:
             if q.get("sentence_index") is None:
                 errs.append(f"{aid}#{q['id']}: sentence_index가 없다(인용이 몇 번째 문장인지 밝혀야 문장 분류와 대조할 수 있다)")
+        ref = (live_ref or {}).get(aid) or {}
         if c:
             norm_text = normalize_ws(c["text"])
             sents = split_sentences(c["text"])
+        drifted = bool(c and ref.get("text_sha256") and ref["text_sha256"] != sha256_text(norm_text))
+        if c and drifted:
+            # 분석 뒤 원문이 바뀌었다(속보 보강·수정). 위조 방지의 핵심인 '인용이 실제 기사에 있는가'는 현재 원문으로 확인하고,
+            # 문장 수·위치는 스탬프된 분석 당시 기록으로 본다(PLAYBOOK 6.1, DECISIONS D-017).
+            sentence_count[aid] = ref.get("sentence_count")
+            suspect[aid] = list(ref.get("extraction_suspect") or [])
+            missing = [q for q in a["quotes"] if normalize_ws(q["text"]) not in norm_text]
+            for q in missing:
+                errs.append(f"{aid}#{q['id']}: 분석 뒤 원문이 바뀌었고 이 인용이 현재 원문에 없다 «{q['text'][:40]}» — 인용을 확인할 수 없어 게시하지 않는다")
+            if ref.get("sentence_count") is not None and len(a["sentence_labels"]) != ref["sentence_count"]:
+                errs.append(f"{aid}: sentence_labels 길이 {len(a['sentence_labels'])} ≠ 검증 당시 문장 수 {ref['sentence_count']}")
+            r.drift[aid] = {"analyzed_text_fetched_at": ref.get("text_fetched_at"), "analyzed_sentences": ref.get("sentence_count"), "current_sentences": len(sents), "rechecked_at": iso(now_kst()), "quotes_found": not missing}
+            warns.append(f"{aid}: 분석 뒤 원문이 바뀌었다(문장 {ref.get('sentence_count')}→{len(sents)}개) — 인용은 현재 원문에서 확인했고, 문장 번호는 분석 당시 판본 기준이다")
+        elif c:
             sentence_count[aid] = len(sents)
             sentence_text[aid] = sents
             suspect[aid] = list(c.get("extraction_suspect") or [])
@@ -339,6 +361,8 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
             if len(a["sentence_labels"]) != len(sents):
                 errs.append(f"{aid}: sentence_labels 길이 {len(a['sentence_labels'])} ≠ 원문 문장 수 {len(sents)} (fetch.py show {aid})")
             r.quote_checks[aid] = {"verified_at": iso(now_kst()), "text_sha256": sha256_text(norm_text), "quotes_sha256": qh, "sentence_count": len(sents), "extraction_suspect": suspect[aid]}
+            if c.get("fetched_at"):
+                r.quote_checks[aid]["text_fetched_at"] = c["fetched_at"]
         else:
             qc = a.get("quote_check")
             if qc and qc.get("quotes_sha256") == qh:
@@ -368,6 +392,8 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
             errs.append(f"{p['id']}: 언론사 기사는 1차 자료가 아니다({p['url'][:60]}) — 기사가 근거로 삼은 원문을 찾는다")
         elif p.get("url") and not is_primary_domain(p["url"]):
             errs.append(f"{p['id']}: 1차 자료 도메인이 config/primary-sources.yaml 목록에 없다({p['url'][:60]}) — 목록 추가를 실행 기록에 제안하고(사람 검토), 그동안은 쓰지 않는다")
+        if p.get("url") and _LISTING_URL.search(p["url"]):
+            errs.append(f"{p['id']}: 게시판 목록 페이지는 새 글이 올라오면 내용이 바뀐다({p['url'][:70]}) — 개별 문서 주소를 쓴다(CI 재검증에서 발췌를 찾지 못해 게시가 막힌다)")
         if p["status"] in ("not_found", "inaccessible") and not p.get("search_note"):
             errs.append(f"{p['id']}: {p['status']}이면 search_note(어디를 어떻게 찾았는지)가 필요하다")
         if p["status"] == "retrieved" and not p.get("url"):
@@ -853,23 +879,29 @@ def main() -> None:
         if args.ci and args.live and ev.get("status") == "published" and not ev.get("synthetic") and res.passed:
             h = content_hash(ev)
             if h in ledger:
-                res.stats["ci_verified_at"] = ledger[h]
+                entry = ledger[h] if isinstance(ledger[h], dict) else {"verified_at": ledger[h]}
+                res.stats["ci_verified_at"] = entry.get("verified_at")
+                if entry.get("drift"):
+                    res.drift = entry["drift"]
             else:
                 probs = live_fetch(ev)
                 if probs:
                     res.errors.extend(["[CI 재검증 불가 — 게시 보류] " + x for x in probs])
                 else:
                     ev_live = copy.deepcopy(ev)
-                    for a in ev_live.get("articles", []):
-                        a.pop("quote_check", None)  # 에이전트 기록을 쓰지 않고 다시 받은 원문으로만 본다
+                    # 에이전트 기록(quote_check)으로 통과시키지 않고 다시 받은 원문으로만 본다.
+                    # 스탬프된 기록은 '분석 뒤 원문이 바뀌었는가'를 가리는 데만 쓴다(해시 대조).
+                    live_ref = {a["id"]: a.pop("quote_check", None) or {} for a in ev_live.get("articles", [])}
                     if isinstance(ev_live.get("validation"), dict):
                         ev_live["validation"]["stats"] = {}
-                    full = check_event(ev_live, p, ci=False, titles=titles)
+                    full = check_event(ev_live, p, ci=False, titles=titles, live_ref=live_ref)
                     if full.errors:
                         res.errors.extend(["[CI 재검증] " + e for e in full.errors])
                     else:
-                        ledger[h] = iso(now_kst())
-                        res.stats["ci_verified_at"] = ledger[h]
+                        ledger[h] = {"verified_at": iso(now_kst()), "drift": full.drift}
+                        res.stats["ci_verified_at"] = ledger[h]["verified_at"]
+                        res.drift = full.drift
+                        res.warnings.extend("[CI 재검증] " + w for w in full.warnings if "분석 뒤 원문이 바뀌었다" in w)
         results.append(res)
         if args.write and not args.ci:
             for a in ev.get("articles", []):
@@ -902,9 +934,24 @@ def main() -> None:
     if not args.ci:
         dump_json(CACHE / "validate.json", summary)
     if args.ledger:
+        if not args.event:
+            # 현재 사건의 내용 해시만 남긴다(사건이 갱신되면 옛 해시는 쓸모가 없다). 장부가 끝없이 커지지 않게.
+            current = {content_hash(load_json(r.path)) for r in results}
+            ledger = {h: v for h, v in ledger.items() if h in current}
         dump_json(args.ledger, ledger)
     if args.manifest:
-        dump_json(args.manifest, {"generated_at": summary["checked_at"], "validator_version": VALIDATOR_VERSION, "publishable": publishable, "excluded": {r.event_id: r.errors[:5] for r in results if not r.passed}})
+        dump_json(
+            args.manifest,
+            {
+                "generated_at": summary["checked_at"],
+                "validator_version": VALIDATOR_VERSION,
+                "publishable": publishable,
+                "excluded": {r.event_id: r.errors[:5] for r in results if not r.passed},
+                # 분석 뒤 원문이 바뀐 기사(사이트가 사건 페이지에 알린다)
+                "drift": {r.event_id: r.drift for r in results if r.passed and r.drift and r.event_id in publishable},
+                "ci_verified_at": {r.event_id: r.stats["ci_verified_at"] for r in results if r.passed and r.stats.get("ci_verified_at")},
+            },
+        )
 
     if args.json:
         print(json.dumps(summary, ensure_ascii=False, indent=1))

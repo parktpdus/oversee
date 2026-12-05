@@ -2,7 +2,7 @@
 // 기사 한 건의 교정지: 문장 분류 띠, 인용(교정 부호), 헤드라인 판정, 프레이밍 태그(+미러 체크), 출처 균형, 누락, 성향 일치/이탈, 품질(AI 견해).
 import type { ArticleAnalysis } from "../generated/types";
 import type { Ev } from "../lib/data";
-import { outletName, politicsLean } from "../lib/data";
+import { manifest, outletName, politicsLean } from "../lib/data";
 import LeanTag from "./LeanTag.astro";
 import Refs from "./Refs.astro";
 import SentenceStrip from "./SentenceStrip.astro";
@@ -11,6 +11,9 @@ import { articleAnchor } from "../lib/refs";
 interface Props { ev: Ev; a: ArticleAnalysis }
 const { ev, a } = Astro.props;
 const d = ev.derived?.articles?.[a.id];
+// 분석한 판본(본문을 받은 시각)과, CI 재검증에서 그 뒤 원문이 바뀐 것이 확인됐는지
+const fetchedAt = a.quote_check?.text_fetched_at;
+const drift = manifest().drift?.[ev.id]?.[a.id];
 const persp = Object.fromEntries(ev.perspectives.map((p) => [p.id, p.label]));
 const omitted = a.coverage.filter((c) => c.status === "omitted").sort((x, y) => ({ high: 0, medium: 1, low: 2 } as any)[x.significance!] - ({ high: 0, medium: 1, low: 2 } as any)[y.significance!]);
 const different = a.coverage.filter((c) => c.status === "different");
@@ -25,6 +28,12 @@ const qRows = [["factual_accuracy", "사실 정확성"], ["context", "맥락 충
     <p class="kicker" style="margin:0"><LeanTag outlet={a.outlet_id} /> · {GENRE[a.genre]} · <time datetime={a.published_at}>{fmtDate(a.published_at)}</time>{a.text_source === "user_supplied" && " · 사람이 제공한 본문으로 분석"}</p>
     <h3><a href={a.url} target="_blank" rel="noopener noreferrer" data-outlet={a.outlet_id} data-article={a.id} data-event={ev.id} data-title={a.title}>{a.title}<span class="visually-hidden"> (원문, 새 창)</span></a></h3>
     {a.wire_basis && <p class="small muted">통신 기사 전재로 보임: {a.wire_basis}</p>}
+    {fetchedAt && !drift && <p class="small muted" style="margin:0">분석한 본문: <time datetime={fetchedAt}>{fmtDate(fetchedAt)}</time>에 받은 판본</p>}
+    {drift && (
+      <p class="notice-box small" style="margin:var(--space-2) 0 0">
+        <strong>분석 뒤 원문이 바뀌었습니다.</strong> 분석은 {drift.analyzed_text_fetched_at ? <><time datetime={drift.analyzed_text_fetched_at}>{fmtDate(drift.analyzed_text_fetched_at)}</time>에 받은 </> : "이전 "}판본{drift.analyzed_sentences ? `(${drift.analyzed_sentences}문장)` : ""} 기준이고, 지금 원문은 {drift.current_sentences}문장입니다{drift.rechecked_at && <>(<time datetime={drift.rechecked_at}>{fmtDate(drift.rechecked_at)}</time> 재확인)</>}. 아래 인용은 바뀐 원문에서도 그대로 확인했습니다. 문장 번호와 문장 분류는 분석 당시 판본을 따릅니다.
+      </p>
+    )}
   </header>
 
   <div class="grid-2">

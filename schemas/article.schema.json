@@ -503,6 +503,10 @@
             "verified_at": {
               "$ref": "common.schema.json#/$defs/DateTime"
             },
+            "text_fetched_at": {
+              "$ref": "common.schema.json#/$defs/DateTime",
+              "description": "대조한 원문(캐시)을 받은 시각. 분석이 어느 판본 기준인지 보여 준다."
+            },
             "text_sha256": {
               "type": "string",
               "pattern": "^[0-9a-f]{64}$"

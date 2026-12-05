@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import json
 
 import validate
 
@@ -385,3 +386,57 @@ def test_journalist_name_heuristic_skips_common_noun_uses():
         assert validate.journalist_name_hit(s) is None, s
     for s in ["홍길동 기자는 이렇게 썼다.", "이 기사는 기자 홍길동.", "김지은 기자의 기사"]:
         assert validate.journalist_name_hit(s), s
+
+
+# ── 실시간 재검증: 분석 뒤 원문이 바뀐 경우(D-017) ─────────────────────────
+def _stamped_refs(check, event):
+    res = check(event)
+    assert res.passed, errors_of(res)
+    return {aid: dict(qc) for aid, qc in res.quote_checks.items()}
+
+
+def _rewrite_cached(tmp_cache, aid, fn):
+    p = tmp_cache / "articles" / f"{aid}.json"
+    rec = json.loads(p.read_text(encoding="utf-8"))
+    rec["text"] = fn(rec["text"])
+    p.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+
+
+def _live(tmp_cache, event, refs):
+    titles = {a["id"]: a["title"] for a in event["related_articles"]}
+    return validate.check_event(copy.deepcopy(event), tmp_cache / f"{event['id']}.json", ci=False, titles=titles, live_ref=refs)
+
+
+def test_live_drift_inserted_sentences_pass_with_disclosure(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    # 속보 보강: 인용 문장 앞에 두 문장이 끼어들어 문장 번호가 밀린다
+    _rewrite_cached(tmp_cache, "yna-00000000a1", lambda t: t.replace("시는 연료비와", "시의회는 2일 추가 논의했다. 노조도 입장을 냈다.\n시는 연료비와", 1))
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    d = res.drift["yna-00000000a1"]
+    assert d["quotes_found"] and d["analyzed_sentences"] == 5 and d["current_sentences"] == 7
+    assert d["analyzed_text_fetched_at"] == "2026-11-01T12:00:00+09:00"
+    assert "chosun-00000000b2" not in res.drift  # 바뀌지 않은 기사는 엄격하게 본다
+
+
+def test_live_drift_missing_quote_blocks(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, "yna-00000000a1", lambda t: t.replace("버스회사 적자가 연간 900억 원에 이른다고", "적자가 늘었다고", 1))
+    res = _live(tmp_cache, event, refs)
+    assert "현재 원문에 없다" in errors_of(res)
+
+
+def test_live_unchanged_text_stays_strict(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    ev = copy.deepcopy(event)
+    ev["articles"][0]["quotes"][0]["sentence_index"] = 3  # 원문은 그대로인데 위치가 틀림 → 드리프트로 넘기지 않는다
+    res = _live(tmp_cache, ev, refs)
+    assert "sentence_index 3의 문장에 이 인용이 없다" in errors_of(res)
+    assert not res.drift
+
+
+def test_listing_page_primary_source_rejected(check, event):
+    event["primary_sources"][0]["url"] = "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154"
+    assert "게시판 목록 페이지" in errors_of(check(event))
+    assert validate._LISTING_URL.search("https://www.example.go.kr/board/list.do?page=2")
+    assert not validate._LISTING_URL.search("https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=1")

@@ -12,7 +12,7 @@
   ],
   "scope": "domestic",
   "created_at": "2026-12-04T19:40:00+09:00",
-  "updated_at": "2026-12-05T13:54:46+09:00",
+  "updated_at": "2026-12-05T14:09:31+09:00",
   "event_period": {
     "start": "2026-11-30"
   },
@@ -628,11 +628,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "d201aa8492db4238dc2db070471a00346e435657644c92fbd4a1bddb215755ef",
         "quotes_sha256": "706bf4e5de7903415b7e80e714bf68cd543688c2897c4ad3afd92c6a9315f236",
         "sentence_count": 31,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:03:48+09:00"
       }
     },
     {
@@ -869,11 +870,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "63c2fcef0a88293c994197f37c6ef285d529312694dc0dddd3b0bd0c0e3e49d6",
         "quotes_sha256": "61c1c0fe4790ae44c95c8f1784a819a3c066b31de4d7af018aaff1d865ce24e8",
         "sentence_count": 23,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:03:49+09:00"
       }
     },
     {
@@ -1124,11 +1126,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "8f8316208ac38540ebd523a9e6681fc45e0c84b0f749800613d10af1b8d086ac",
         "quotes_sha256": "7b85c70fdc7eb7a1257ac774d74a3a92aef599dfc6e8df717c2c4c6350c1dd10",
         "sentence_count": 29,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:04:02+09:00"
       }
     },
     {
@@ -1378,11 +1381,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "431941bf3ed7095438ea37300513f2b350e13dbb60651a44b4e6f807f57029fd",
         "quotes_sha256": "ec17cacf7d76510757bdb79b87d67a390fe010fa9b908b92e03b7a961ec9a48b",
         "sentence_count": 23,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:03:52+09:00"
       }
     },
     {
@@ -1619,11 +1623,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "0a3b93be098d10ec5c0abd60b61b62487a71a252ffe82e92929878b2005e13db",
         "quotes_sha256": "61053ebccade1a472f30c62ab83a8358d74d1e5076b4348a2414019afef45d00",
         "sentence_count": 28,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:03:57+09:00"
       }
     },
     {
@@ -1856,11 +1861,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "a581c5183783abe50d991ac2d20e07ea966886b97a54f49caead82d6201fd2e2",
         "quotes_sha256": "4c10ad61566c0ab2619f647411dfc84ed300e4503ad68608332675d4ccfef9ab",
         "sentence_count": 9,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:03:59+09:00"
       }
     },
     {
@@ -2137,11 +2143,12 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T13:55:14+09:00",
+        "verified_at": "2026-12-05T14:13:06+09:00",
         "text_sha256": "c0e80d515c8617b73845f452e819d587ecf0d948352106eeb8296b2bb4e9dafa",
         "quotes_sha256": "25a3f81dd56e034eebeca412c21ebb413a2ed3652259da1caf23bdede6958c26",
         "sentence_count": 64,
-        "extraction_suspect": []
+        "extraction_suspect": [],
+        "text_fetched_at": "2026-11-30T18:04:15+09:00"
       }
     }
   ],
@@ -2576,7 +2583,7 @@
     }
   ],
   "ai_view": {
-    "written_at": "2026-12-05T13:54:46+09:00",
+    "written_at": "2026-12-05T14:09:31+09:00",
     "model": "claude-opus-5-5",
     "summary": "핵심 쟁점, 곧 해석이 갈리던 권한을 행사하지 않은 것을 형사 처벌할 수 있느냐에 대한 판단은 보류한다. 판결문의 법리 부분을 보지 못해, 재판부가 명문 규정이 없는 권한의 불행사를 어떤 근거로 직무유기의 '직무'에 넣었는지 알 수 없기 때문이다. 판결문에서 그 근거와 목적 인정의 증거 구조(분석한 보도에 나온 근거: 회동 메모, 정족수 사정, 여야 사전 협의 경위(조선일보 보도), 복귀 뒤 지연)가 확인되면 판단하겠다. 보도에 대해서는 판단한다. 선고 당일 보도는 판결 요지를 대체로 충실히 전했다. 차이는 세 곳에서 났다. 양형 이유의 핵심 명사('극복'·'단죄', 원문 미확인), 재판부가 명문 규정·선례가 없었다고 인정한 대목을 실었는지(조선 판결 기사·매경·오마이는 싣지 않음), 피고 측 반응을 실었는지다.",
     "reasoning": [
@@ -2927,16 +2934,21 @@
       "summary": "사건 분석 초안 작성(리허설 실행)"
     },
     {
-      "at": "2026-12-05T13:54:46+09:00",
+      "at": "2026-12-04T23:03:33+09:00",
       "run_id": "20261130-1723",
       "summary": "비평가 검토 21건 반영(발행 시각 수집 버그 수정, 인용 차이·출처 균형 같은 잣대, 인물 기사 선정 철회, 오마이뉴스 추가)"
+    },
+    {
+      "at": "2026-12-05T13:58:55+09:00",
+      "run_id": "20261130-1723",
+      "summary": "2차 비평가 재검토 11건 반영(오마이뉴스 첫 보도 시각 17:04, 확인된 사실(F10)과 다툼 있는 번역 차이(F24) 분리, 중앙일보 맥락 4점, '가장 벗어난 보도' 없음으로 정정)"
     }
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T13:55:14+09:00",
-    "validator_version": "2.0.0",
-    "content_sha256": "597fa4a336588e2a99f7dcc7c3f98820d942e1a570a539b6d0924053029f9b77",
+    "at": "2026-12-05T14:13:06+09:00",
+    "validator_version": "2.1.0",
+    "content_sha256": "7e9a0b388a10a0279c73d8dcee3ab615433ee05bafad929927b56c1103fdf08a",
     "errors": [],
     "warnings": [
       "yna-94ee79ccbd#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
@@ -2955,7 +2967,7 @@
     }
   },
   "derived": {
-    "computed_at": "2026-12-05T13:55:36+09:00",
+    "computed_at": "2026-12-05T14:09:33+09:00",
     "outlets_covering": [
       "chosun",
       "dailian",

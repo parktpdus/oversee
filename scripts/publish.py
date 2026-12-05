@@ -130,11 +130,22 @@ def rebase_onto_main() -> bool:
         git("rebase", "--abort")
         print(f"rebase 충돌(자동 병합 불가): {conflicted}")
         return False
-    # 합친 데이터로 집계를 다시 계산해 같은 커밋에 넣는다
+    # 합친 데이터로 집계를 다시 계산해 같은 커밋에 넣는다.
+    # rebase 뒤 우리 커밋이 남지 않았으면(같은 변경이 이미 main에 있음) main의 커밋을 고쳐 쓰지 않고 새 커밋을 만든다.
     subprocess.run([sys.executable, str(ROOT / "scripts" / "aggregate.py")], cwd=ROOT, capture_output=True, text=True)
     git("add", "-A", "data")
-    git("commit", "--amend", "--no-edit")
+    if git("diff", "--cached", "--quiet").returncode != 0:
+        if ahead_of_main():
+            git("commit", "--amend", "--no-edit")
+        else:
+            git("commit", "-m", "data: 병합 뒤 집계 재계산")
     return True
+
+
+def ahead_of_main() -> bool:
+    """HEAD에 origin/main에 없는 커밋이 있는가."""
+    p = git("rev-list", "--count", "origin/main..HEAD")
+    return p.returncode == 0 and p.stdout.strip() not in ("", "0")
 
 
 def update_runlog_push(branch: str, note: str) -> None:
@@ -183,23 +194,28 @@ def main() -> None:
         git("restore", "--staged", ".")
         return
     git("commit", "-m", msg, check=True)
-    head = git("rev-parse", "HEAD").stdout.strip()
 
     if not args.branch_only:
         for _ in range(3):
             p = git("push", "origin", "HEAD:main")
             if p.returncode == 0:
-                print(f"✓ main에 푸시 {head[:8]} · {msg}")
+                print(f"✓ main에 푸시 {git('rev-parse', '--short=8', 'HEAD').stdout.strip()} · {msg}")
                 return
             err = p.stderr.lower()
-            behind = ("non-fast-forward" in err) or ("fetch first" in err) or ("rejected" in err and "protected" not in err and "permission" not in err and "denied" not in err)
+            # '[rejected]'는 main이 앞서 있어 fast-forward가 안 될 때(git이 붙이는 표시)다.
+            # '[remote rejected]'(보호 규칙·권한)는 rebase해도 소용없으니 바로 폴백한다.
+            behind = ("non-fast-forward" in err) or ("fetch first" in err) or ("[rejected]" in err)
             if behind and rebase_onto_main():
+                if not ahead_of_main():
+                    print("✓ 같은 변경이 이미 main에 있다 — 푸시할 것 없음")
+                    return
                 continue
             print(f"main 푸시 거부: {p.stderr.strip()[:300]}")
             break
     update_runlog_push(FALLBACK_BRANCH, "main 직접 푸시 실패 → 폴백 브랜치(Actions가 검증 후 병합)")
     git("add", "data/runs")
-    git("commit", "--amend", "--no-edit")
+    if git("diff", "--cached", "--quiet").returncode != 0:
+        git("commit", "--amend", "--no-edit")
     p = git("push", "origin", f"HEAD:refs/heads/{FALLBACK_BRANCH}")
     if p.returncode != 0:
         p = git("push", "--force-with-lease", "origin", f"HEAD:refs/heads/{FALLBACK_BRANCH}")
