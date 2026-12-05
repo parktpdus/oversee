@@ -10,8 +10,9 @@ permissions:
   contents: write
   issues: write
 
+# 같은 이슈의 이벤트끼리만 차례로 돈다. main 푸시 충돌은 publish.py가 rebase로 푼다.
 concurrency:
-  group: data-writes
+  group: issue-queue-${{ github.event.issue.number }}
   cancel-in-progress: false
 
 jobs:
@@ -50,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/publish.py --message "data: 분석 요청 큐 추가(이슈 #$NUM)"
+          python scripts/publish.py --no-fallback --message "data: 분석 요청 큐 추가(이슈 #$NUM)"
 
       - name: 이슈에 답하기
         env:

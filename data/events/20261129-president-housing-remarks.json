@@ -537,7 +537,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "e8f9eeb843c866fbc635c935a7d9eb4e88094cdde6ba4463ae6239d613f40d9c",
         "quotes_sha256": "af2a2cf719eac09b21c4c0b5d03a9ea445feb34de55188d6b588fde8bf669f4a",
         "sentence_count": 28,
@@ -788,7 +788,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "2afa93aae45bc079ae5be71ca03c00e18c499da7988320e28522e2be5f2bd318",
         "quotes_sha256": "943b5329d6741c3623b6798ee9bc98d39a0f015becbec18bad4f5089956bff74",
         "sentence_count": 26,
@@ -1048,7 +1048,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "b1809c311f33b1b33a5febb073579dd5cc8c2bd28e08462333b7ad9ad9218890",
         "quotes_sha256": "6cbfb34a26acbe6f38b2d68186e50f58bf8518d26ad8172620b1f824e9bf8f7e",
         "sentence_count": 25,
@@ -1290,7 +1290,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "a322b50b8855d42af8173de1fad53cf10cbac270340cb17349835e000fcfd26f",
         "quotes_sha256": "fb7a9ee49c0417c0f0f630a2cb92e06ed29dbd62f6ef60b214463d3064df7185",
         "sentence_count": 24,
@@ -1547,7 +1547,7 @@
       },
       "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 본문 끝(바이라인 뒤) '세줄 요약' 상자에 숨겨진 리드 문단이고, 기사 본문은 빠짐없다.",
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "0b20bf60c573d28ae2aedcf1f439a83b14d051941b864ec69738bafa69f1ed04",
         "quotes_sha256": "cb17d6f4edcb7648e1d90d3c5de902fe3ae247bb1abf6d4e197df37a8122c90e",
         "sentence_count": 46,
@@ -1834,7 +1834,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "f823ffbab6046b84c155eff297fccf2a6d2f552b0ef3f7a6fe38b9cebaa02e5a",
         "quotes_sha256": "bb537c46fa91e464b0857fb83a9c05cacd41ad55c42b7fc8c9b708d6b1b141b5",
         "sentence_count": 33,
@@ -2090,7 +2090,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:02+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "4fa81abc7ea9607fa69a1926a176509992ab917d5c48fdf5420c8e15c1fcf33b",
         "quotes_sha256": "ec0e41044e6e00fe731f7953dcc769296bc3f9d12f31e7791cdd324865eab0f5",
         "sentence_count": 9,
@@ -3042,9 +3042,9 @@
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T15:35:03+09:00",
-    "validator_version": "2.2.0",
-    "content_sha256": "5c19ee8d5199356bc11cd0793d5de436f07c1164c1bb8d1a1ecf4cd8f7949195",
+    "at": "2026-12-05T15:54:51+09:00",
+    "validator_version": "2.3.0",
+    "content_sha256": "b95357ff096245d5ead08568227bde52809c0dca02a996b037f8fbbf6ce8437f",
     "errors": [],
     "warnings": [
       "yna-ed721f0991#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",

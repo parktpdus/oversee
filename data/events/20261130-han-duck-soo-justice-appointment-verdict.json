@@ -628,7 +628,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "d201aa8492db4238dc2db070471a00346e435657644c92fbd4a1bddb215755ef",
         "quotes_sha256": "706bf4e5de7903415b7e80e714bf68cd543688c2897c4ad3afd92c6a9315f236",
         "sentence_count": 31,
@@ -906,7 +906,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "63c2fcef0a88293c994197f37c6ef285d529312694dc0dddd3b0bd0c0e3e49d6",
         "quotes_sha256": "61c1c0fe4790ae44c95c8f1784a819a3c066b31de4d7af018aaff1d865ce24e8",
         "sentence_count": 23,
@@ -1190,7 +1190,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "8f8316208ac38540ebd523a9e6681fc45e0c84b0f749800613d10af1b8d086ac",
         "quotes_sha256": "7b85c70fdc7eb7a1257ac774d74a3a92aef599dfc6e8df717c2c4c6350c1dd10",
         "sentence_count": 29,
@@ -1479,7 +1479,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "431941bf3ed7095438ea37300513f2b350e13dbb60651a44b4e6f807f57029fd",
         "quotes_sha256": "ec17cacf7d76510757bdb79b87d67a390fe010fa9b908b92e03b7a961ec9a48b",
         "sentence_count": 23,
@@ -1749,7 +1749,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "0a3b93be098d10ec5c0abd60b61b62487a71a252ffe82e92929878b2005e13db",
         "quotes_sha256": "61053ebccade1a472f30c62ab83a8358d74d1e5076b4348a2414019afef45d00",
         "sentence_count": 28,
@@ -2020,7 +2020,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "a581c5183783abe50d991ac2d20e07ea966886b97a54f49caead82d6201fd2e2",
         "quotes_sha256": "4c10ad61566c0ab2619f647411dfc84ed300e4503ad68608332675d4ccfef9ab",
         "sentence_count": 9,
@@ -2316,7 +2316,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:51+09:00",
         "text_sha256": "c0e80d515c8617b73845f452e819d587ecf0d948352106eeb8296b2bb4e9dafa",
         "quotes_sha256": "25a3f81dd56e034eebeca412c21ebb413a2ed3652259da1caf23bdede6958c26",
         "sentence_count": 64,
@@ -3188,9 +3188,9 @@
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T15:35:03+09:00",
-    "validator_version": "2.2.0",
-    "content_sha256": "a614bbab28e38f7995f3129eea5548f76bcb730c41b1f9dfa7928772c69bdf80",
+    "at": "2026-12-05T15:54:52+09:00",
+    "validator_version": "2.3.0",
+    "content_sha256": "40deaf3bcd4c119f56e1d316c59fbc64ee0cddaf13f181032c88e27801b07538",
     "errors": [],
     "warnings": [
       "yna-94ee79ccbd#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",

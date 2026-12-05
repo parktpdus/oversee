@@ -477,6 +477,33 @@ def test_live_title_edit_disclosed_not_blocked(check, event, tmp_cache):
     assert "added" not in res.drift[YNA]  # 본문은 그대로
 
 
+def test_live_title_field_still_checked_without_index(check, event, tmp_cache):
+    # 비평가 N4/N5: 인덱스에 없는 심층 분석 기사도 제목 필드를 무언가와 대조해야 한다(페이지 제목은 그대로인데 제목 필드만 다름 → 오류)
+    refs = _stamped_refs(check, event)
+    ev = copy.deepcopy(event)
+    ev["articles"][0]["title"] = "제목 필드에 다른 문장을 넣었다"
+    assert "제목이 수집 메타데이터·페이지 제목과 다르다" in errors_of(_live(tmp_cache, ev, refs))
+
+
+def test_live_moved_quoted_sentence_passes(check, event, tmp_cache):
+    # 비평가 N1: 바뀌지 않은 인용 문장이 다른 자리로 옮겨졌다(순서 정렬만으로는 못 잡는다)
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace(QUOTED + "\n", "", 1).rstrip("\n") + "\n" + QUOTED + "\n")
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    assert res.drift[YNA]["quoted_sentences_unchanged"]
+
+
+def test_live_missing_page_title_does_not_claim_title_change(check, event, tmp_cache):
+    # 비평가 5: 페이지에서 제목을 못 읽으면 fetch가 title을 인덱스 제목으로 채운다 → 제목 수정으로 잘못 알리면 안 된다
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda _: "", key="page_title")
+    _rewrite_cached(tmp_cache, YNA, lambda _: "가상시 버스 기본요금 300원 인상(RSS 제목)", key="title")
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    assert YNA not in res.drift
+
+
 def test_live_extractor_change_flagged(check, event, tmp_cache):
     refs = _stamped_refs(check, event)
     refs[YNA]["extractor"] = "trafilatura (trafilatura 2.3.0)"
@@ -510,6 +537,7 @@ def test_listing_page_primary_source_rejected(check, event):
         "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154",
         "https://www.example.go.kr/board.es?mid=a10201000000&bid=0049&act=list",
         "https://www.example.go.kr/news/press?page=3",
+        "https://www.example.go.kr/board/list.do?id=7&page=2",
     ]
     documents = [
         "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=1",
@@ -587,3 +615,10 @@ def test_safety_exit_code_2_when_unsafe(tmp_path, monkeypatch, event):
     except SystemExit as e:
         code = e.code
     assert code == 0
+
+
+def test_extractor_libs_compared_when_both_present():
+    base = {"extractor": "trafilatura (trafilatura 2.4.0)", "extract_version": "1"}
+    assert not validate.extractor_changed({**base, "extract_libs": {"lxml": "6.2.1"}}, {**base, "extract_libs": {"lxml": "6.2.1"}})
+    assert validate.extractor_changed({**base, "extract_libs": {"lxml": "6.2.0"}}, {**base, "extract_libs": {"lxml": "6.2.1"}})
+    assert not validate.extractor_changed(base, {**base, "extract_libs": {"lxml": "6.2.1"}})  # 옛 스탬프엔 묶음이 없다

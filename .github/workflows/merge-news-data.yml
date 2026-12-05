@@ -1,19 +1,23 @@
 # 정기 실행이 main에 직접 푸시하지 못하면 실행마다 새 브랜치 claude/news-data-<실행 ID>로 푸시한다(scripts/publish.py 폴백).
-# 이 워크플로가 테스트·검증(스탬프·해시·규칙, 전문 유출·금지 표현 안전 검사)을 통과한 경우에만 main에 합치고 배포한다.
-# 안전 검사(validate.py --safety)는 걸린 파일이 있으면 종료 코드 2로 끝나 병합을 막는다.
+# 이 워크플로는 남아 있는 폴백 브랜치를 오래된 것부터 하나씩 main 위로 합친다. 브랜치마다 합친 결과를 검증하고
+# (안전 검사: 전문 유출·의도 단정 표현, validate.py --ci 전역 검사) 통과한 것만 main에 올린 뒤 배포를 요청한다.
+# 푸시 때뿐 아니라 매시간 돌아, 실행이 취소되거나 실패해 남은 브랜치도 다시 시도한다(scripts/merge_fallback.py).
 name: merge news data
 
 on:
   push:
     branches: ["claude/news-data*"]
+  schedule:
+    - cron: "52 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
 
+# 이 워크플로끼리만 차례로 돈다. 대기 중이던 실행이 취소돼도 다음 실행이 남은 브랜치를 모두 합친다.
 concurrency:
-  group: data-writes
+  group: merge-news-data
   cancel-in-progress: false
 
 jobs:
@@ -23,35 +27,42 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.ref_name }}
+          ref: main
           fetch-depth: 0
 
+      - name: 남은 폴백 브랜치 확인
+        id: any
+        run: |
+          n=$(git ls-remote --heads origin 'refs/heads/claude/news-data*' | wc -l | tr -d ' ')
+          echo "폴백 브랜치 ${n}개"
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+
       - uses: actions/setup-python@v7
+        if: steps.any.outputs.count != '0'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Python 의존성
+        if: steps.any.outputs.count != '0'
         run: pip install -r requirements.txt
 
       - name: 단위 테스트
+        if: steps.any.outputs.count != '0'
         run: pytest -q
 
-      - name: 데이터 검증
-        run: |
-          python scripts/validate.py --ci
-          python scripts/validate.py --safety
-
-      - name: main에 병합
+      - name: 폴백 브랜치 병합(오래된 것부터, 브랜치마다 합친 결과를 검증)
+        id: merge
+        if: steps.any.outputs.count != '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/merge_fallback.py "$GITHUB_REF_NAME"
+          python scripts/merge_fallback.py
 
       # GITHUB_TOKEN으로 한 푸시는 다른 워크플로를 깨우지 않는다(workflow_dispatch는 예외).
       # 그래서 main 기준 배포를 직접 요청한다. Pages 환경은 main 배포만 받는다.
       - name: main 기준 배포 요청
+        if: always() && steps.merge.outputs.merged == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
-

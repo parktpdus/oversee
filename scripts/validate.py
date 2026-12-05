@@ -267,7 +267,7 @@ def is_primary_domain(url: str) -> bool:
 # ── 실시간 재검증: 분석 뒤 바뀐 원문(DECISIONS D-017) ──────────────────────
 SENT_HASH_LEN = 12  # 문장별 해시 앞 12자리(본문을 싣지 않고 문장 단위로 대조)
 DRIFT_MIN_OVERLAP = 0.5  # 분석한 문장의 절반 이상이 그대로 있어야 같은 기사로 본다
-LIVE_CHECK_VERSION = "2"  # 실시간 재검증 규칙이 바뀌면 올린다(장부의 옛 통과 기록은 다시 검증)
+LIVE_CHECK_VERSION = "3"  # 실시간 재검증 규칙이 바뀌면 올린다(장부의 옛 통과 기록은 다시 검증)
 
 
 def sentence_hashes(sents: list[str]) -> list[str]:
@@ -280,8 +280,22 @@ def _lib_version(extractor: str | None) -> str | None:
 
 
 def extractor_changed(ref: dict, cur: dict) -> bool:
-    """분석 때와 지금 본문 추출 도구(trafilatura 버전·추출 규칙 버전)가 다른가. 다르면 원문 변경과 추출 차이를 가릴 수 없다."""
-    return _lib_version(ref.get("extractor")) != _lib_version(cur.get("extractor")) or str(ref.get("extract_version") or "1") != str(cur.get("extract_version") or "1")
+    """분석 때와 지금 본문 추출 도구가 다른가(trafilatura 버전·추출 규칙 버전, 둘 다 있으면 lxml 등 추출 라이브러리 버전 묶음까지).
+    다르면 원문 변경과 추출 차이를 가릴 수 없다."""
+    if _lib_version(ref.get("extractor")) != _lib_version(cur.get("extractor")):
+        return True
+    if str(ref.get("extract_version") or "1") != str(cur.get("extract_version") or "1"):
+        return True
+    a, b = ref.get("extract_libs"), cur.get("extract_libs")
+    return bool(a and b and a != b)
+
+
+def page_title_of(c: dict | None) -> str:
+    """캐시 기록의 페이지 자체 제목. 새 기록은 page_title(페이지에서 읽은 그대로, 없으면 빈 문자열)을 쓰고,
+    옛 기록은 title을 쓴다(옛 기록의 title은 페이지 제목이 없을 때 수집 인덱스 제목으로 채워졌을 수 있다)."""
+    if not c:
+        return ""
+    return (c.get("page_title") if "page_title" in c else c.get("title")) or ""
 
 
 # 게시판 목록 주소(새 글이 올라오면 내용이 밀린다). 개별 문서 주소는 목록 쪽 매개변수(page=1 등)가 붙어 있어도 문서로 본다.
@@ -297,9 +311,13 @@ def is_listing_url(url: str) -> bool:
     parts = urlsplit(url)
     last = parts.path.rstrip("/").rsplit("/", 1)[-1]
     q = "?" + parts.query if parts.query else ""
-    if _DOC_PATH.search(last) or _DOC_PARAM.search(q):
+    if _DOC_PATH.search(last):
         return False
-    return bool(_LIST_PATH.search(last) or _LIST_PARAM.search(q))
+    if _LIST_PATH.search(last):
+        return True  # 경로 자체가 목록(list.do?id=7&page=2의 id는 게시판 번호일 수 있다)
+    if _DOC_PARAM.search(q):
+        return False
+    return bool(_LIST_PARAM.search(q))
 
 
 def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | None = None, live_ref: dict[str, dict] | None = None) -> Result:
@@ -338,15 +356,18 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         c = None if ci else load_cached_article(a["id"])
         ok_titles = {normalize_ws(x) for x in (t_idx, (c or {}).get("title")) if x}
         ref_t = ((live_ref or {}).get(a["id"]) or {}).get("page_title_sha256")
-        cur_t = normalize_ws((c or {}).get("title") or "")
+        cur_page = page_title_of(c) if c else ""
+        cur_t = normalize_ws(cur_page)
         if live_ref is not None and a["id"] in arts and c and ref_t:
-            # 다시 받은 페이지 제목이 분석 당시 페이지 제목과 다르면 언론사가 제목을 고친 것이다(공개 표시, 오류 아님).
-            # 수집 인덱스에 제목이 남아 있는데 기사 제목 필드가 그것과도 페이지 제목과도 다르면 여전히 오류다.
-            if t_idx and normalize_ws(a["title"]) not in {normalize_ws(t_idx), cur_t}:
-                if sha256_text(cur_t) == ref_t:
-                    errs.append(f"{a['id']}: 제목이 수집 메타데이터의 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
+            # 제목 필드는 수집 인덱스 제목, 지금 페이지 제목, 분석 당시 페이지 제목(해시) 가운데 하나와 같아야 한다.
+            # 페이지 제목이 분석 당시와 다르면 '분석 뒤 페이지 제목이 달라짐'으로 공개한다(오류 아님).
+            known = {normalize_ws(t_idx)} if t_idx else set()
+            if cur_t:
+                known.add(cur_t)
+            if normalize_ws(a["title"]) not in known and sha256_text(normalize_ws(a["title"])) != ref_t:
+                errs.append(f"{a['id']}: 제목이 수집 메타데이터·페이지 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
             if cur_t and sha256_text(cur_t) != ref_t:
-                title_changed[a["id"]] = (c or {}).get("title")
+                title_changed[a["id"]] = cur_page
             continue
         if ok_titles and normalize_ws(a["title"]) not in ok_titles:
             errs.append(f"{a['id']}: 제목이 수집 메타데이터의 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
@@ -399,6 +420,8 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
             for q in a["quotes"]:
                 si = q.get("sentence_index")
                 j = old2new.get(si) if si is not None else None
+                if j is None and si is not None and si < len(old) and old.count(old[si]) == 1 and cur_hashes.count(old[si]) == 1:
+                    j = cur_hashes.index(old[si])  # 바뀌지 않은 문장이 다른 자리로 옮겨졌다(순서 정렬은 이동을 못 잡는다)
                 if j is None:
                     errs.append(f"{aid}#{q['id']}: 인용한 문장이 분석 뒤 바뀌었거나 빠졌다 «{q['text'][:40]}» — 사건을 다시 분석해야 게시된다(PLAYBOOK 7.3)")
                 elif normalize_ws(q["text"]) not in normalize_ws(sents[j]):
@@ -443,8 +466,10 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
             if c.get("extractor"):
                 r.quote_checks[aid]["extractor"] = c["extractor"]
                 r.quote_checks[aid]["extract_version"] = str(c.get("extract_version") or "1")
-            if c.get("title"):
-                r.quote_checks[aid]["page_title_sha256"] = sha256_text(normalize_ws(c["title"]))
+            if c.get("extract_libs"):
+                r.quote_checks[aid]["extract_libs"] = c["extract_libs"]
+            if page_title_of(c):
+                r.quote_checks[aid]["page_title_sha256"] = sha256_text(normalize_ws(page_title_of(c)))
         else:
             qc = a.get("quote_check")
             if qc and qc.get("quotes_sha256") == qh:

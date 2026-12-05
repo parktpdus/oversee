@@ -1,6 +1,6 @@
 """커밋과 푸시(두 경로 모두 지원). 공개 저장소에 올라가는 것은 모두 공개된 것으로 본다.
 
-  python scripts/publish.py [--dry-run] [--message "..."] [--branch-only]
+  python scripts/publish.py [--dry-run] [--message "..."] [--branch-only | --no-fallback]
 
 1. 안전 검사(validate.py --safety): 전문 유출·의도 단정 표현이 있는 사건 파일은 커밋에서 뺀다(초안 포함).
    검사 자체가 실패하면 커밋을 멈춘다(fail-closed).
@@ -185,6 +185,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--message")
     ap.add_argument("--branch-only", action="store_true", help="main을 건너뛰고 바로 폴백 브랜치(claude/news-data-<실행 ID>)로")
+    ap.add_argument("--no-fallback", action="store_true", help="main에 못 올리면 폴백 브랜치를 만들지 않고 실패로 끝낸다(GitHub Actions의 수집·큐 워크플로용: 봇이 만든 폴백 브랜치는 병합 워크플로를 깨우지 못한다)")
     args = ap.parse_args()
 
     tracked_cache = git("ls-files", ".cache").stdout.strip()
@@ -228,21 +229,29 @@ def main() -> None:
                 continue
             print(f"main 푸시 거부: {p.stderr.strip()[:300]}")
             break
+    if args.no_fallback:
+        raise SystemExit("✗ main에 푸시하지 못했다(--no-fallback: 폴백 브랜치를 만들지 않는다). 위 거부 사유를 확인하라")
     # 폴백: 실행마다 새 브랜치. 이미 있는 브랜치(병합에 실패해 남은 이전 실행 등)는 덮어쓰지 않는다.
+    # 비어 있는 이름을 먼저 고르고, 실행 기록에 그 이름을 남긴 뒤 푸시한다(그 사이 이름이 차면 다음 이름으로).
     base = f"{FALLBACK_PREFIX}-{st.get('run_id') or now.strftime('%Y%m%d-%H%M')}"
-    update_runlog_push(base, "main 직접 푸시 실패 → 폴백 브랜치(Actions가 검증 후 병합)")
-    stage_data()
-    if git("diff", "--cached", "--quiet").returncode != 0:
-        git("commit", "--amend", "--no-edit")
     p = None
-    for branch in [base] + [f"{base}-{i}" for i in range(2, 6)]:
-        p = git("push", "origin", f"HEAD:refs/heads/{branch}")  # 강제 푸시 없음: 같은 이름이 있고 조상이 아니면 다음 이름으로
+    for branch in [base] + [f"{base}-{i}" for i in range(2, 10)]:
+        taken = git("ls-remote", "--heads", "origin", f"refs/heads/{branch}")
+        remote_tip = taken.stdout.split()[0] if taken.returncode == 0 and taken.stdout.strip() else ""
+        # 이미 있는 이름은 건너뛴다. 단, 같은 실행이 앞서 푸시한 브랜치(그 커밋이 지금 HEAD의 조상)면 이어서 쓴다(fast-forward).
+        if remote_tip and git("merge-base", "--is-ancestor", remote_tip, "HEAD").returncode != 0:
+            continue
+        update_runlog_push(branch, "main 직접 푸시 실패 → 폴백 브랜치(Actions가 검증 후 병합)")
+        stage_data()
+        if git("diff", "--cached", "--quiet").returncode != 0:
+            git("commit", "--amend", "--no-edit")
+        p = git("push", "origin", f"HEAD:refs/heads/{branch}")  # 강제 푸시 없음
         if p.returncode == 0:
             print(f"✓ {branch}에 푸시 (GitHub Actions가 검증 후 main에 병합) · {msg}")
             return
         if "[rejected]" not in p.stderr and "fetch first" not in p.stderr and "non-fast-forward" not in p.stderr:
             break  # 권한 문제 등 이름을 바꿔도 소용없는 실패
-    raise SystemExit(f"✗ 푸시 실패(두 경로 모두): {p.stderr.strip()[:400]}")
+    raise SystemExit(f"✗ 푸시 실패(두 경로 모두): {(p.stderr.strip() if p else '빈 폴백 브랜치 이름을 찾지 못했다')[:400]}")
 
 
 if __name__ == "__main__":

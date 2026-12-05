@@ -11,8 +11,9 @@ on:
 permissions:
   contents: write
 
+# 수집끼리만 차례로 돈다(다른 워크플로와 묶지 않는다: 대기 중인 다른 워크플로 실행이 취소되지 않게). main 푸시 충돌은 publish.py가 rebase로 푼다.
 concurrency:
-  group: data-writes
+  group: collect
   cancel-in-progress: false
 
 jobs:
@@ -39,4 +40,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/publish.py --message "data: collect $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST (메타데이터)"
+          python scripts/publish.py --no-fallback --message "data: collect $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST (메타데이터)"

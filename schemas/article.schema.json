@@ -525,6 +525,14 @@
               "maxLength": 20,
               "description": "fetch.py EXTRACT_VERSION(추출 규칙 버전)"
             },
+            "extract_libs": {
+              "type": "object",
+              "description": "본문 추출 라이브러리 버전 묶음(fetch.extract_libs)",
+              "additionalProperties": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
             "page_title_sha256": {
               "type": "string",
               "pattern": "^[0-9a-f]{64}$",

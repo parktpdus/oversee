@@ -39,16 +39,16 @@ const qRows = [["factual_accuracy", "사실 정확성"], ["context", "맥락 충
     {fetchedAt && !bodyDrift && <p class="small muted" style="margin:0">분석한 본문: <time datetime={fetchedAt}>{fmtDate(fetchedAt)}</time>에 받은 판본</p>}
     {bodyDrift && (
       <p class="notice-box small" style="margin:var(--space-2) 0 0">
-        <strong>{bodyDrift.extractor_changed ? "분석 때와 본문 추출 결과가 다릅니다." : "분석 뒤 원문이 바뀌었습니다."}</strong>{" "}
+        <strong>{bodyDrift.extractor_changed ? "분석 때와 본문 추출 결과가 다릅니다." : "분석 뒤 다시 받은 본문이 달라졌습니다."}</strong>{" "}
         분석은 {bodyDrift.analyzed_text_fetched_at ? <><time datetime={bodyDrift.analyzed_text_fetched_at}>{fmtDate(bodyDrift.analyzed_text_fetched_at)}</time>에 받은 </> : "이전 "}판본({bodyDrift.analyzed_sentences}문장) 기준입니다.
         {bodyDrift.rechecked_at && <>{" "}<time datetime={bodyDrift.rechecked_at}>{fmtDate(bodyDrift.rechecked_at)}</time>에 다시 받은 원문과 비교하면 {changeText}.</>}
-        {bodyDrift.extractor_changed && " 본문을 뽑는 도구가 분석 때와 달라, 언론사가 기사를 고쳤는지는 이것만으로 알 수 없습니다."}
+        {bodyDrift.extractor_changed ? " 본문을 뽑는 도구가 분석 때와 달라, 언론사가 기사를 고쳤는지는 이것만으로 알 수 없습니다." : " 언론사가 기사를 고쳤거나 페이지 구성이 바뀐 경우입니다."}
         {" "}인용한 문장은 바뀌지 않고 그대로 있음을 문장 단위로 확인했습니다. 문장 번호와 문장 분류는 분석 당시 판본을 따릅니다.
       </p>
     )}
     {drift?.title_changed && (
       <p class="notice-box small" style="margin:var(--space-2) 0 0">
-        <strong>분석 뒤 제목이 바뀌었습니다.</strong>{" "}
+        <strong>분석 뒤 페이지 제목이 달라졌습니다.</strong>{" "}
         {drift.rechecked_at ? <><time datetime={drift.rechecked_at}>{fmtDate(drift.rechecked_at)}</time>에 다시 받은 </> : "다시 받은 "}페이지의 제목: «{drift.current_title}»
       </p>
     )}

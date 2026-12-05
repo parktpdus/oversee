@@ -54,6 +54,20 @@ from robots import POLICY_TOKENS, RobotsCache, is_transient_robots_note, robots_
 # 본문 추출 규칙 버전. choose()·strip_boilerplate()·후보 구성을 바꾸면 올린다.
 # 스탬프에 남아, CI 재검증이 '언론사가 고친 것'과 '추출 방식이 바뀐 것'을 가리는 데 쓴다(validate.extractor_changed).
 EXTRACT_VERSION = "1"
+_EXTRACT_LIBS = ("trafilatura", "lxml", "htmldate", "courlan", "charset-normalizer")
+
+
+def extract_libs() -> dict[str, str]:
+    """본문 추출에 영향을 주는 라이브러리 버전 묶음. 스탬프에 남아, 버전이 바뀌면 CI가 '추출 차이'로 가린다."""
+    from importlib.metadata import PackageNotFoundError, version
+
+    out = {}
+    for name in _EXTRACT_LIBS:
+        try:
+            out[name] = version(name)
+        except PackageNotFoundError:
+            out[name] = "?"
+    return out
 
 BOILERPLATE = re.compile(
     r"(무단\s?전재|재배포\s?금지|재배포금지|Copyright|ⓒ|©|저작권자|All rights reserved|기사제보|제보하기|카카오톡\s?(채널|제보)|"
@@ -193,6 +207,7 @@ def fetch_one(target: str, robots: RobotsCache, client, force: bool = False) -> 
         "url": url,
         "final_url": final,
         "title": (meta.title if meta and meta.title else "") or (index_lookup(aid) or {}).get("title", ""),
+        "page_title": (meta.title if meta and meta.title else ""),  # 페이지에서 읽은 제목 그대로(없으면 빈 문자열, 인덱스로 채우지 않는다)
         "published_meta": meta.date if meta else None,
         "published_page": page_published_time(html),
         "text": text,
@@ -200,6 +215,7 @@ def fetch_one(target: str, robots: RobotsCache, client, force: bool = False) -> 
         "fetched_at": iso(now_kst()),
         "extractor": f"{extractor_name} (trafilatura {trafilatura.__version__})",
         "extract_version": EXTRACT_VERSION,
+        "extract_libs": extract_libs(),
         "extraction_ok": len(text) >= 200,
         "extraction_suspect": suspect,
     }

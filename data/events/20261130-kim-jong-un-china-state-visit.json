@@ -663,7 +663,7 @@
       },
       "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 사진 설명(신압록강대교 개통식 사진, 단둥 가림막 사진)이고 본문은 빠짐없다.",
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "289b5886342339840f864594d77c36dbaf3779f75393adf8eddba4e35d8a65c9",
         "quotes_sha256": "4f940d6c550e62d9e86bb167ebf96275267ecb8f902821e275095dcca009e272",
         "sentence_count": 34,
@@ -965,7 +965,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "d78cad8ebbfbdb8928c1623e818e83e853d4a18349b7c1eb5704e1e456e34e38",
         "quotes_sha256": "aacc115d86df0aefd88801f428b6b0256261b26b44bd71b36d4b98aa45d4f418",
         "sentence_count": 14,
@@ -1223,7 +1223,7 @@
       },
       "wire_basis": "yna-5c1eba6152 — 본문 8문장 중 4문장이 연합뉴스 문장과 유사도 0.69~0.87이고 2문장(s6·s7)은 연합뉴스 문장을 옮기거나 합쳤다. 청와대 대변인 발언 화면(s11)과 조선중앙통신 인용(s5)은 따로 있다.",
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "d8d88e8c7e2c007ff1e619c1af5093e536131046942d9e3490b48cba16914df5",
         "quotes_sha256": "cc9d7f7d6f6f7cf3c40649b124787690db1a4c3250b0260410f8a53e33cfa0a9",
         "sentence_count": 13,
@@ -1521,7 +1521,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "4d2c941de8ae204a160423c82351f0f54eb56cebd2c239384e011d098fe10c42",
         "quotes_sha256": "1e39346caddefa3263f6855a340db8ac25911945b79e648d025836cbfd909562",
         "sentence_count": 33,
@@ -1794,7 +1794,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "d2b89ff233970ab03868784199ae3f0946ba3053f6c2dde18f22c2abda0866ed",
         "quotes_sha256": "37bd31652cfdb545eec8d006fd0ec8bf97d22466f5114f8ee4f88c00042abd0b",
         "sentence_count": 13,
@@ -2090,7 +2090,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "afedb9662fdcadafe5e58aec8ee4439105c1644cd62964d8e59365fc331cf08c",
         "quotes_sha256": "24192d219b1f336dd57f3ea100b37a43a7191cb9fec96ef60165fa192791a3c7",
         "sentence_count": 19,
@@ -2389,7 +2389,7 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T15:35:03+09:00",
+        "verified_at": "2026-12-05T15:54:52+09:00",
         "text_sha256": "98910a3e506f647e8adb4cd12c09a3f79521b9babdbfb4976274765edc1fde16",
         "quotes_sha256": "e9556e9fc2132fba5da469f58850d0ec2d4222164437306e0597900583a37526",
         "sentence_count": 13,
@@ -5044,9 +5044,9 @@
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T15:35:03+09:00",
-    "validator_version": "2.2.0",
-    "content_sha256": "204e5d6b290ff20aefb6148f0bc7bc62cf6c7ccbf31903cdb079f4c3f95fcd75",
+    "at": "2026-12-05T15:54:52+09:00",
+    "validator_version": "2.3.0",
+    "content_sha256": "ec51d244700cdc56b4d3fdcdd17d49d5ad68383f8a70a1138ac5e26447470742",
     "errors": [],
     "warnings": [
       "donga-f5715d9c09#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",
