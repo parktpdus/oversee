@@ -32,7 +32,18 @@ STATUS_RANK = {"queued": 0, "processing": 1, "failed": 2, "rejected": 3, "done":
 
 # git 메시지를 영어로 고정한다. 푸시 거부 사유('[rejected]'·'[remote rejected]')를 메시지로 가리기 때문에,
 # 한국어 등 다른 로캘에서 번역된 메시지가 나오면 판단이 틀어진다.
-_GIT_ENV = {**os.environ, "LC_ALL": "C", "LANGUAGE": "C"}
+# 자동 데이터 커밋의 신원도 고정한다. 실행 환경(클라우드 세션·Actions·로컬)의 git 기본 신원에 들어 있을 수 있는
+# 개인 이름·이메일이 공개 저장소 이력에 남지 않게 한다. rebase가 다시 쓰는 커미터 정보에도 같은 신원이 들어간다.
+BOT_NAME, BOT_EMAIL = "Oversee Bot", "bot@oversee.invalid"
+_GIT_ENV = {
+    **os.environ,
+    "LC_ALL": "C",
+    "LANGUAGE": "C",
+    "GIT_AUTHOR_NAME": BOT_NAME,
+    "GIT_AUTHOR_EMAIL": BOT_EMAIL,
+    "GIT_COMMITTER_NAME": BOT_NAME,
+    "GIT_COMMITTER_EMAIL": BOT_EMAIL,
+}
 
 
 def git(*args: str, check: bool = False, timeout: int = 120) -> subprocess.CompletedProcess:

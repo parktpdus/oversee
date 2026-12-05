@@ -119,5 +119,6 @@ python scripts/symmetry_check.py compare --date YYYY-MM-DD
 
 - 미완성·미검증 사건을 `published`로 두기
 - `.cache/`의 본문이나 1차 자료 원문을 커밋하기(`publish.py`가 막는다)
+- `git commit`·`git push`를 직접 쓰기. 커밋·푸시는 `publish.py`로만 한다(안전 검사와 봇 신원이 빠진다)
 - robots.txt나 봇 차단을 우회하기, `fetch.py import`(사람 제공 본문) 쓰기. import는 대화형 세션 전용이다
 - 실행 중 사람에게 질문하기. 판단이 어려우면 보수적으로 처리하고 실행 기록에 남긴다

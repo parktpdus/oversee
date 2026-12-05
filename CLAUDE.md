@@ -52,6 +52,7 @@ Oversee는 같은 사건을 여러 언론사가 어떻게 다르게 보도했는
 - 이미 공개한 판정을 바꾸면 `data/corrections.json`에 남긴다.
 - 설계 결정을 바꾸면 `DECISIONS.md`에 이유를 기록한다.
 - `derived`·`validation`·`observed` 블록과 `quote_check`는 스크립트가 쓴다. 손으로 고치지 않는다.
+- 데이터 커밋·푸시는 `scripts/publish.py`로만 한다. `git commit`·`git push`를 직접 쓰지 않는다. 직접 쓰면 안전 검사(전문 유출·금지 표현)를 건너뛰고, 실행 환경의 개인 이름·이메일이 공개 커밋 기록에 남을 수 있다(publish.py는 봇 신원 `Oversee Bot`으로 커밋한다).
 - 실행해서 확인한 것만 "된다"고 보고한다.
 
 ## 명령 요약
