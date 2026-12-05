@@ -805,8 +805,33 @@ def global_checks() -> tuple[list[str], list[str]]:
     return errs, warns
 
 
+RETRY_WAITS = (10, 30)  # 일시적 실패(시간 초과·5xx·429) 재시도 간격(초). 테스트는 0으로 바꾼다.
+
+
+def transient(res: dict) -> bool:
+    """다시 시도할 만한 실패인가. robots 거부·404 같은 확정 실패는 바로 실패로 본다."""
+    if res.get("status") == "network_error":
+        return True
+    return res.get("status") == "http_error" and bool(re.search(r"HTTP (5\d\d|429)", res.get("reason", "")))
+
+
+def with_retry(fn, is_transient, waits=None):
+    """fn()을 부르고, 일시적 실패면 간격을 두고 다시 부른다(최대 1 + len(waits)번)."""
+    import time
+
+    waits = RETRY_WAITS if waits is None else waits
+    res = fn()
+    for w in waits:
+        if not is_transient(res):
+            break
+        time.sleep(w)
+        res = fn()
+    return res
+
+
 def live_fetch(event: dict) -> list[str]:
-    """CI 재검증용: 심층 분석 기사 원문을 robots.txt 정책대로 다시 받아 .cache에 둔다. 실패 사유 목록."""
+    """CI 재검증용: 심층 분석 기사 원문을 robots.txt 정책대로 다시 받아 .cache에 둔다. 실패 사유 목록.
+    한 번의 시간 초과로 사건이 빠지지 않게 일시적 실패는 두 번 더 시도한다(매번 robots.txt 확인)."""
     import httpx
 
     from common import USER_AGENT
@@ -820,15 +845,23 @@ def live_fetch(event: dict) -> list[str]:
         if a.get("text_source") == "user_supplied":
             problems.append(f"{a['id']}: 사람이 제공한 본문이라 CI가 다시 받을 수 없다(스탬프를 믿는다)")
             continue
-        try:
-            res = fetch_one(a["url"] if a["url"].startswith("http") else a["id"], robots, client, force=True)
-        except SystemExit as e:
-            res = {"status": "error", "reason": str(e)}
+
+        def get_article(a=a):
+            try:
+                return fetch_one(a["url"] if a["url"].startswith("http") else a["id"], robots, client, force=True)
+            except SystemExit as e:
+                return {"status": "error", "reason": str(e)}
+
+        res = with_retry(get_article, transient)
         if res["status"] not in ("ok", "cached"):
             problems.append(f"{a['id']}: 재수집 실패 {res['status']} {res.get('reason', '')}")
     for p in event.get("primary_sources", []):
         if p.get("status") == "retrieved" and p.get("excerpts") and p.get("url"):
-            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "source.py"), "get", p["url"]], cwd=ROOT, capture_output=True, text=True, timeout=180)
+
+            def get_source(p=p):
+                return subprocess.run([sys.executable, str(ROOT / "scripts" / "source.py"), "get", p["url"]], cwd=ROOT, capture_output=True, text=True, timeout=180)
+
+            r = with_retry(get_source, lambda r: r.returncode != 0)
             if r.returncode != 0:
                 problems.append(f"{p['id']}: 1차 자료 재수집 실패 {r.stdout.strip()[:120]}")
     return problems

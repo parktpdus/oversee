@@ -440,3 +440,23 @@ def test_listing_page_primary_source_rejected(check, event):
     assert "게시판 목록 페이지" in errors_of(check(event))
     assert validate._LISTING_URL.search("https://www.example.go.kr/board/list.do?page=2")
     assert not validate._LISTING_URL.search("https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=1")
+
+
+def test_live_fetch_retries_only_transient_failures():
+    calls = []
+
+    def flaky():
+        calls.append(1)
+        return {"status": "network_error", "reason": "ConnectTimeout"} if len(calls) < 3 else {"status": "ok"}
+
+    assert validate.with_retry(flaky, validate.transient, waits=(0, 0))["status"] == "ok" and len(calls) == 3
+    calls.clear()
+
+    def blocked():
+        calls.append(1)
+        return {"status": "robots_blocked", "reason": "robots.txt"}
+
+    assert validate.with_retry(blocked, validate.transient, waits=(0, 0))["status"] == "robots_blocked" and len(calls) == 1
+    assert validate.transient({"status": "http_error", "reason": "HTTP 503"})
+    assert validate.transient({"status": "http_error", "reason": "HTTP 429"})
+    assert not validate.transient({"status": "http_error", "reason": "HTTP 404"})
