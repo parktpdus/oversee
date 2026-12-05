@@ -395,10 +395,10 @@ def _stamped_refs(check, event):
     return {aid: dict(qc) for aid, qc in res.quote_checks.items()}
 
 
-def _rewrite_cached(tmp_cache, aid, fn):
+def _rewrite_cached(tmp_cache, aid, fn, key="text"):
     p = tmp_cache / "articles" / f"{aid}.json"
     rec = json.loads(p.read_text(encoding="utf-8"))
-    rec["text"] = fn(rec["text"])
+    rec[key] = fn(rec.get(key))
     p.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
 
 
@@ -407,23 +407,90 @@ def _live(tmp_cache, event, refs):
     return validate.check_event(copy.deepcopy(event), tmp_cache / f"{event['id']}.json", ci=False, titles=titles, live_ref=refs)
 
 
+YNA = "yna-00000000a1"
+QUOTED = "시는 연료비와 인건비 상승으로 버스회사 적자가 연간 900억 원에 이른다고 설명했다."
+
+
+def test_stamp_records_sentence_hashes_and_versions(check, event):
+    qc = _stamped_refs(check, event)[YNA]
+    assert len(qc["sentence_hashes"]) == qc["sentence_count"] == 5
+    assert all(len(h) == 12 for h in qc["sentence_hashes"]) and qc["text_fetched_at"] == "2026-11-01T12:00:00+09:00"
+    assert len(qc["page_title_sha256"]) == 64
+
+
 def test_live_drift_inserted_sentences_pass_with_disclosure(check, event, tmp_cache):
     refs = _stamped_refs(check, event)
     # 속보 보강: 인용 문장 앞에 두 문장이 끼어들어 문장 번호가 밀린다
-    _rewrite_cached(tmp_cache, "yna-00000000a1", lambda t: t.replace("시는 연료비와", "시의회는 2일 추가 논의했다. 노조도 입장을 냈다.\n시는 연료비와", 1))
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace("시는 연료비와", "시의회는 2일 추가 논의했다. 노조도 입장을 냈다.\n시는 연료비와", 1))
     res = _live(tmp_cache, event, refs)
     assert res.passed, errors_of(res)
-    d = res.drift["yna-00000000a1"]
-    assert d["quotes_found"] and d["analyzed_sentences"] == 5 and d["current_sentences"] == 7
+    d = res.drift[YNA]
+    assert (d["analyzed_sentences"], d["rechecked_sentences"], d["added"], d["removed"]) == (5, 7, 2, 0)
+    assert d["quoted_sentences_unchanged"] and not d["extractor_changed"]
     assert d["analyzed_text_fetched_at"] == "2026-11-01T12:00:00+09:00"
     assert "chosun-00000000b2" not in res.drift  # 바뀌지 않은 기사는 엄격하게 본다
 
 
-def test_live_drift_missing_quote_blocks(check, event, tmp_cache):
+def test_live_drift_quoted_sentence_edited_blocks(check, event, tmp_cache):
     refs = _stamped_refs(check, event)
-    _rewrite_cached(tmp_cache, "yna-00000000a1", lambda t: t.replace("버스회사 적자가 연간 900억 원에 이른다고", "적자가 늘었다고", 1))
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace("버스회사 적자가 연간 900억 원에 이른다고", "적자가 늘었다고", 1))
+    assert "인용한 문장이 분석 뒤 바뀌었거나 빠졌다" in errors_of(_live(tmp_cache, event, refs))
+
+
+def test_live_drift_quote_surviving_only_in_correction_notice_blocks(check, event, tmp_cache):
+    # 비평가 E3: 원래 문장은 지워지고, 인용 문구는 '바로잡습니다' 안내 안에만 남았다 → 문자열은 있어도 게시하면 안 된다
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace(QUOTED + "\n", "", 1) + f"\n[바로잡습니다] 앞서 '{QUOTED}'라는 문장은 사실이 아니어서 삭제했습니다.")
     res = _live(tmp_cache, event, refs)
-    assert "현재 원문에 없다" in errors_of(res)
+    assert "인용한 문장이 분석 뒤 바뀌었거나 빠졌다" in errors_of(res)
+
+
+def test_live_drift_rebuttal_appended_to_quoted_sentence_blocks(check, event, tmp_cache):
+    # 비평가 E2b: 인용 문장 끝에 반박이 붙어 뜻이 달라졌다
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace("이른다고 설명했다.", "이른다고 설명했지만, 감사원은 이 수치가 부풀려졌다고 지적했다.", 1))
+    assert "인용한 문장이 분석 뒤 바뀌었거나 빠졌다" in errors_of(_live(tmp_cache, event, refs))
+
+
+def test_live_drift_different_document_blocks(check, event, tmp_cache):
+    # 주소가 다른 문서로 바뀜: 인용 문장 하나만 같고 나머지가 다르다
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: "\n".join(["전혀 다른 기사의 첫 문장이다.", "두 번째 문장도 다르다.", "세 번째 문장도 다르다.", QUOTED, "다섯 번째 문장도 다르다."]))
+    assert "절반도 남아 있지 않다" in errors_of(_live(tmp_cache, event, refs))
+
+
+def test_live_newline_inside_sentence_handled_as_drift(check, event, tmp_cache):
+    # 비평가 m1: 내용은 같고 문장 중간에 줄바꿈만 생김 → 전체 해시는 같아도 문장 분할이 달라진다
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: t.replace("물가대책위원회를 열어 이 같은", "물가대책위원회를 열어\n이 같은", 1))
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    assert res.drift[YNA]["added"] == 2 and res.drift[YNA]["removed"] == 1
+
+
+def test_live_title_edit_disclosed_not_blocked(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    _rewrite_cached(tmp_cache, YNA, lambda t: "가상시 버스요금 300원 인상…시민단체 반발(종합)", key="title")
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    assert res.drift[YNA]["title_changed"] and res.drift[YNA]["current_title"].endswith("(종합)")
+    assert "added" not in res.drift[YNA]  # 본문은 그대로
+
+
+def test_live_extractor_change_flagged(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    refs[YNA]["extractor"] = "trafilatura (trafilatura 2.3.0)"
+    _rewrite_cached(tmp_cache, YNA, lambda t: t + "\n많이 본 뉴스")
+    _rewrite_cached(tmp_cache, YNA, lambda _: "trafilatura (trafilatura 2.4.0)", key="extractor")
+    res = _live(tmp_cache, event, refs)
+    assert res.passed, errors_of(res)
+    assert res.drift[YNA]["extractor_changed"]
+
+
+def test_live_stamp_without_sentence_hashes_rejected(check, event, tmp_cache):
+    refs = _stamped_refs(check, event)
+    refs[YNA].pop("sentence_hashes")
+    assert "문장 해시" in errors_of(_live(tmp_cache, event, refs))
 
 
 def test_live_unchanged_text_stays_strict(check, event, tmp_cache):
@@ -438,8 +505,23 @@ def test_live_unchanged_text_stays_strict(check, event, tmp_cache):
 def test_listing_page_primary_source_rejected(check, event):
     event["primary_sources"][0]["url"] = "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154"
     assert "게시판 목록 페이지" in errors_of(check(event))
-    assert validate._LISTING_URL.search("https://www.example.go.kr/board/list.do?page=2")
-    assert not validate._LISTING_URL.search("https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=1")
+    listing = [
+        "https://www.example.go.kr/board/list.do?page=2",
+        "https://www.reb.or.kr/reb/na/ntt/selectNttList.do?mi=9565&bbsId=1154",
+        "https://www.example.go.kr/board.es?mid=a10201000000&bid=0049&act=list",
+        "https://www.example.go.kr/news/press?page=3",
+    ]
+    documents = [
+        "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=1",
+        "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&bbsId=1154&nttSn=118395&currPage=1",
+        "https://www.mfds.go.kr/brd/m_99/view.do?seq=12345&page=1",
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156700000&pageIndex=1",
+        "https://www.example.go.kr/board.es?mid=a10201000000&bid=0049&act=view&list_no=12345",
+        "https://www.president.go.kr/briefings/dqX1mJE3",
+        "https://www.example.go.kr/press/1",
+    ]
+    assert all(validate.is_listing_url(u) for u in listing), [u for u in listing if not validate.is_listing_url(u)]
+    assert not any(validate.is_listing_url(u) for u in documents), [u for u in documents if validate.is_listing_url(u)]
 
 
 def test_live_fetch_retries_only_transient_failures():
@@ -460,3 +542,48 @@ def test_live_fetch_retries_only_transient_failures():
     assert validate.transient({"status": "http_error", "reason": "HTTP 503"})
     assert validate.transient({"status": "http_error", "reason": "HTTP 429"})
     assert not validate.transient({"status": "http_error", "reason": "HTTP 404"})
+
+
+def test_robots_transient_failure_not_cached_for_long():
+    import robots
+
+    class R:
+        def __init__(self, code, text=""):
+            self.status_code, self.text = code, text
+
+    class Client:
+        def __init__(self):
+            self.n = 0
+
+        def get(self, url, timeout=None):
+            self.n += 1
+            return R(503) if self.n == 1 else R(200, "User-agent: *\nAllow: /\n")
+
+    rc = robots.RobotsCache(client=Client(), transient_ttl=0)
+    ok, note = rc.check("https://news.example.com/a/1")
+    assert not ok and robots.is_transient_robots_note(note)
+    assert rc.check("https://news.example.com/a/1")[0]  # 일시 오류는 기억하지 않아 다시 받는다
+
+
+def test_safety_exit_code_2_when_unsafe(tmp_path, monkeypatch, event):
+    ev = copy.deepcopy(event)
+    ev["summary"]["ten_sec"] = "시는 적자를 조작했다."
+    (tmp_path / f"{ev['id']}.json").write_text(json.dumps(ev, ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(validate, "EVENTS_DIR", tmp_path)
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    monkeypatch.setattr("sys.argv", ["validate.py", "--safety", "--event", ev["id"]])
+    try:
+        validate.main()
+        code = 0
+    except SystemExit as e:
+        code = e.code
+    assert code == 2
+
+    ev["summary"]["ten_sec"] = "시는 요금을 300원 올린다."
+    (tmp_path / f"{ev['id']}.json").write_text(json.dumps(ev, ensure_ascii=False), encoding="utf-8")
+    try:
+        validate.main()
+        code = 0
+    except SystemExit as e:
+        code = e.code
+    assert code == 0

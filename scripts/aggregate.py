@@ -240,6 +240,7 @@ def observe_outlets(events: list[dict], outlets: dict) -> dict[str, dict]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--keep-days", type=int, default=45, help="기사 메타 인덱스를 작업 트리에 남길 일수(이전 것은 git 이력에 남는다)")
+    ap.add_argument("--no-prune", action="store_true", help="기사 메타 인덱스를 지우지 않는다(사이트 빌드·CI: 검증이 제목 대조에 쓴다)")
     args = ap.parse_args()
     cfg = {o["id"]: o for o in load_outlet_config()}
     outlets = {p.stem: load_json(p) for p in iter_outlet_files()}
@@ -321,7 +322,7 @@ def main() -> None:
     # 오래된 기사 메타 인덱스 정리(작업 트리에서만; 이력에는 남는다)
     cutoff = (now_kst() - timedelta(days=args.keep_days)).strftime("%Y-%m-%d")
     removed = 0
-    for f in ARTICLE_INDEX_DIR.glob("*.json"):
+    for f in ([] if args.no_prune else ARTICLE_INDEX_DIR.glob("*.json")):
         if f.stem < cutoff:
             f.unlink()
             removed += 1

@@ -35,7 +35,7 @@ CACHE_META = CACHE / "meta"
 KST = timezone(timedelta(hours=9), name="KST")
 USER_AGENT = "OverseeBot/0.1 (+non-commercial media-literacy research; respects robots.txt)"
 
-VALIDATOR_VERSION = "2.1.0"
+VALIDATOR_VERSION = "2.2.0"
 
 
 # ---------------------------------------------------------------------------

@@ -663,14 +663,53 @@
       },
       "extraction_check": "원문 페이지와 대조했다. '빠졌을 수 있다'고 표시된 2문장은 사진 설명(신압록강대교 개통식 사진, 단둥 가림막 사진)이고 본문은 빠짐없다.",
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "289b5886342339840f864594d77c36dbaf3779f75393adf8eddba4e35d8a65c9",
         "quotes_sha256": "4f940d6c550e62d9e86bb167ebf96275267ecb8f902821e275095dcca009e272",
         "sentence_count": 34,
         "extraction_suspect": [
           "본문 중간 문장 2개가 추출에서 빠졌을 수 있음(예: «(서울=연합뉴스) 북한과 중국이 지난 15일 압록강 현…») — 원문 확인 필요"
         ],
-        "text_fetched_at": "2026-11-30T18:10:22+09:00"
+        "sentence_hashes": [
+          "809615590f9e",
+          "a93797a0251a",
+          "db62346a21ed",
+          "f9e042fab5ac",
+          "aa0409f939c9",
+          "bf3102c392b1",
+          "f0214298d104",
+          "7b5b3b176738",
+          "ffd6e2de69ab",
+          "ac3463050441",
+          "b325481317bb",
+          "88fdaf3e36f4",
+          "aae1929b5249",
+          "3c1ea57fe594",
+          "77c2993b501c",
+          "d9c70747f3d1",
+          "d24c5ea0d7a7",
+          "efd849f27819",
+          "4ae04d1d1cd3",
+          "6264e20e06b6",
+          "f19582435e8f",
+          "d6668335cf16",
+          "07d3531b4250",
+          "de397244d8bd",
+          "69e22295bc2a",
+          "7907bb686735",
+          "5b69d67f4078",
+          "a9bb6229db04",
+          "efff091e3039",
+          "f07265db8ee1",
+          "40a0a348aff2",
+          "e974890e68aa",
+          "8689d6fa04c5",
+          "039043e08d1d"
+        ],
+        "text_fetched_at": "2026-11-30T18:10:22+09:00",
+        "extractor": "trafilatura (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "0477840bbd04d06717ac4c31b3ff544481a74c4b9a542e16b49a6477e4fbf777"
       }
     },
     {
@@ -926,12 +965,31 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "d78cad8ebbfbdb8928c1623e818e83e853d4a18349b7c1eb5704e1e456e34e38",
         "quotes_sha256": "aacc115d86df0aefd88801f428b6b0256261b26b44bd71b36d4b98aa45d4f418",
         "sentence_count": 14,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-11-30T18:10:23+09:00"
+        "sentence_hashes": [
+          "fefc71901350",
+          "c5c368569f8a",
+          "1c5dcd0f6b0c",
+          "2a5fd2ef3c75",
+          "ceb9ecb905c6",
+          "8417484dffdd",
+          "be877e1b4121",
+          "ac69a8fc7160",
+          "71a2c072a9e8",
+          "22e7946cb220",
+          "5d5c582d800c",
+          "a87790ad2843",
+          "15c0eec18f53",
+          "80099841afdf"
+        ],
+        "text_fetched_at": "2026-11-30T18:10:23+09:00",
+        "extractor": "trafilatura (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "10a30f8f78452913fcb1260eb0e3df05ee86b606bd6a0812b8eb39eade865681"
       }
     },
     {
@@ -1165,12 +1223,30 @@
       },
       "wire_basis": "yna-5c1eba6152 — 본문 8문장 중 4문장이 연합뉴스 문장과 유사도 0.69~0.87이고 2문장(s6·s7)은 연합뉴스 문장을 옮기거나 합쳤다. 청와대 대변인 발언 화면(s11)과 조선중앙통신 인용(s5)은 따로 있다.",
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "d8d88e8c7e2c007ff1e619c1af5093e536131046942d9e3490b48cba16914df5",
         "quotes_sha256": "cc9d7f7d6f6f7cf3c40649b124787690db1a4c3250b0260410f8a53e33cfa0a9",
         "sentence_count": 13,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-11-30T18:10:25+09:00"
+        "sentence_hashes": [
+          "df9cea7b8837",
+          "9774d22a0ec5",
+          "559a6d495f47",
+          "372af9ce98cb",
+          "df9cea7b8837",
+          "9774d22a0ec5",
+          "a5037171615e",
+          "e27df7a6bbae",
+          "559a6d495f47",
+          "4d7972204096",
+          "226b7b1047f5",
+          "2b1bd8e0d74f",
+          "c99fd2283037"
+        ],
+        "text_fetched_at": "2026-11-30T18:10:25+09:00",
+        "extractor": "script_json (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "ba086e45367528e39c17e290de943698f4a539e671f418ccc305d11a748f8371"
       }
     },
     {
@@ -1445,12 +1521,50 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "4d2c941de8ae204a160423c82351f0f54eb56cebd2c239384e011d098fe10c42",
         "quotes_sha256": "1e39346caddefa3263f6855a340db8ac25911945b79e648d025836cbfd909562",
         "sentence_count": 33,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-11-30T18:10:27+09:00"
+        "sentence_hashes": [
+          "a40234642d23",
+          "53adc641b071",
+          "1c6098c119b5",
+          "28fa29ac1fa6",
+          "39efead98c7d",
+          "4bae5c93f1ed",
+          "34493642ba78",
+          "0fd5a0c6b618",
+          "041f3d651cae",
+          "fdf89ef84769",
+          "ff2f2593aaa3",
+          "693ce55ee4d6",
+          "d0eeca63093f",
+          "f461b65d0ac8",
+          "9549eb1b6b40",
+          "e170e431a67f",
+          "07795dd05d3f",
+          "abeabeeed162",
+          "bc4fbf5f2278",
+          "2bdfe7b2333e",
+          "1e0d0ec7508f",
+          "a448942ce390",
+          "293f8fbac0ab",
+          "ac45bc6ec68c",
+          "770089fb99ad",
+          "669711eb6e9a",
+          "7b025d930d7e",
+          "9f19b7b0e051",
+          "09ac60e76e7e",
+          "4257b1a026e4",
+          "ecaa100f45fc",
+          "4fbc9718bbeb",
+          "f0f0c13bcf65"
+        ],
+        "text_fetched_at": "2026-11-30T18:10:27+09:00",
+        "extractor": "microdata (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "a40234642d23daa6cb8958adc0cf1b85cc7bc96d031b11ee6b568e9f46b8c5db"
       }
     },
     {
@@ -1680,12 +1794,30 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "d2b89ff233970ab03868784199ae3f0946ba3053f6c2dde18f22c2abda0866ed",
         "quotes_sha256": "37bd31652cfdb545eec8d006fd0ec8bf97d22466f5114f8ee4f88c00042abd0b",
         "sentence_count": 13,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-11-30T18:10:28+09:00"
+        "sentence_hashes": [
+          "2a5a4807dbd5",
+          "f81ab15e49f3",
+          "7674f6587104",
+          "f5aa43897d1d",
+          "03709a1dd26b",
+          "518e3d99ed92",
+          "732e90d7d7a2",
+          "9e4b0696be00",
+          "bad1d8f72c34",
+          "3a49a4665716",
+          "ef803e599047",
+          "62d581411c81",
+          "4e4e449383b8"
+        ],
+        "text_fetched_at": "2026-11-30T18:10:28+09:00",
+        "extractor": "microdata (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "bf03fd230d8b2c22f84163ef7f05fe0130df054b15568e1d4975b7c1cbae7a91"
       }
     },
     {
@@ -1958,12 +2090,36 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "afedb9662fdcadafe5e58aec8ee4439105c1644cd62964d8e59365fc331cf08c",
         "quotes_sha256": "24192d219b1f336dd57f3ea100b37a43a7191cb9fec96ef60165fa192791a3c7",
         "sentence_count": 19,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-12-04T22:47:32+09:00"
+        "sentence_hashes": [
+          "32bbae2036db",
+          "80ebd7dd0eb2",
+          "e4287988101f",
+          "6c3494ed3b01",
+          "f0214298d104",
+          "ed0583060d54",
+          "6fd1593936ec",
+          "ccaa6cf53e55",
+          "f5149e8062a7",
+          "28ed29d32b58",
+          "c07954b78011",
+          "8a758c1ccb85",
+          "edd3a0a4a1f7",
+          "abb7f79b2a38",
+          "0e1d8b6c6545",
+          "61078ee856ef",
+          "898afc3809a8",
+          "276a6d2c5e2e",
+          "fe942f9fb439"
+        ],
+        "text_fetched_at": "2026-12-04T22:47:32+09:00",
+        "extractor": "trafilatura (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "aeb3e58c1f16a1a0898a368c20f292d84ed8fdda71278bc8194e3a785f4b6708"
       }
     },
     {
@@ -2233,12 +2389,30 @@
         }
       },
       "quote_check": {
-        "verified_at": "2026-12-05T14:13:06+09:00",
+        "verified_at": "2026-12-05T15:35:03+09:00",
         "text_sha256": "98910a3e506f647e8adb4cd12c09a3f79521b9babdbfb4976274765edc1fde16",
         "quotes_sha256": "e9556e9fc2132fba5da469f58850d0ec2d4222164437306e0597900583a37526",
         "sentence_count": 13,
         "extraction_suspect": [],
-        "text_fetched_at": "2026-12-04T22:47:35+09:00"
+        "sentence_hashes": [
+          "1a89f93e7304",
+          "273a2ae14081",
+          "95afa4dc0014",
+          "a6deb936768a",
+          "9cc6d33ddfcb",
+          "a0ffed7fce48",
+          "bca032000953",
+          "a0f6a6d722ca",
+          "a60de3797eb0",
+          "58d40bef27f1",
+          "9a5d7bfb1c80",
+          "320f3d827c7b",
+          "b6d9234ab9c4"
+        ],
+        "text_fetched_at": "2026-12-04T22:47:35+09:00",
+        "extractor": "arc_fusion (trafilatura 2.4.0)",
+        "extract_version": "1",
+        "page_title_sha256": "072ce78d7c14de84ae2e07c0424b7270d86335e9768e01789fec250465e48fda"
       }
     }
   ],
@@ -4870,9 +5044,9 @@
   ],
   "validation": {
     "passed": true,
-    "at": "2026-12-05T14:13:06+09:00",
-    "validator_version": "2.1.0",
-    "content_sha256": "6ce9225d5d6929f0b0d35e598a2dce530635138204d49eff2d59fec63c62bf83",
+    "at": "2026-12-05T15:35:03+09:00",
+    "validator_version": "2.2.0",
+    "content_sha256": "204e5d6b290ff20aefb6148f0bc7bc62cf6c7ccbf31903cdb079f4c3f95fcd75",
     "errors": [],
     "warnings": [
       "donga-f5715d9c09#q1: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인",

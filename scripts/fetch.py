@@ -49,7 +49,11 @@ from common import (  # noqa: E402
     split_sentences,
 )
 from extractors import choose  # noqa: E402
-from robots import POLICY_TOKENS, RobotsCache, robots_get  # noqa: E402
+from robots import POLICY_TOKENS, RobotsCache, is_transient_robots_note, robots_get  # noqa: E402
+
+# 본문 추출 규칙 버전. choose()·strip_boilerplate()·후보 구성을 바꾸면 올린다.
+# 스탬프에 남아, CI 재검증이 '언론사가 고친 것'과 '추출 방식이 바뀐 것'을 가리는 데 쓴다(validate.extractor_changed).
+EXTRACT_VERSION = "1"
 
 BOILERPLATE = re.compile(
     r"(무단\s?전재|재배포\s?금지|재배포금지|Copyright|ⓒ|©|저작권자|All rights reserved|기사제보|제보하기|카카오톡\s?(채널|제보)|"
@@ -158,7 +162,8 @@ def fetch_one(target: str, robots: RobotsCache, client, force: bool = False) -> 
     except Exception as e:  # noqa: BLE001
         return {"id": aid, "status": "network_error", "reason": f"{type(e).__name__}: {str(e)[:160]}"}
     if r is None:
-        return {"id": aid, "status": "robots_blocked", "reason": why}
+        # robots.txt를 일시적으로 받지 못한 경우(5xx·429·네트워크)는 차단이 아니라 네트워크 오류로 알린다(재시도 대상).
+        return {"id": aid, "status": "network_error" if is_transient_robots_note(why) else "robots_blocked", "reason": why}
     if r.status_code != 200:
         return {"id": aid, "status": "http_error", "reason": f"HTTP {r.status_code}"}
     import trafilatura
@@ -194,6 +199,7 @@ def fetch_one(target: str, robots: RobotsCache, client, force: bool = False) -> 
         "html_sha256": hashlib.sha256(r.content).hexdigest(),
         "fetched_at": iso(now_kst()),
         "extractor": f"{extractor_name} (trafilatura {trafilatura.__version__})",
+        "extract_version": EXTRACT_VERSION,
         "extraction_ok": len(text) >= 200,
         "extraction_suspect": suspect,
     }

@@ -101,7 +101,7 @@ python scripts/publish.py
 
 1. 커밋 메시지는 `data: run YYYY-MM-DD HH:mm KST — 신규 N, 업데이트 M` 형식이다.
 2. main에 직접 푸시를 시도한다.
-3. 실패하면 `claude/news-data`로 푸시한다. 이 경우 GitHub Actions가 검증 후 병합한다.
+3. 실패하면 publish.py가 실행마다 새 브랜치 `claude/news-data-<실행 ID>`로 푸시한다(강제 푸시 없음). GitHub Actions가 검증 후 병합한다.
 
 결과를 끝에 한 줄로 보고한다.
 

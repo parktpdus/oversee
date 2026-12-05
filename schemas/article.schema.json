@@ -507,6 +507,29 @@
               "$ref": "common.schema.json#/$defs/DateTime",
               "description": "대조한 원문(캐시)을 받은 시각. 분석이 어느 판본 기준인지 보여 준다."
             },
+            "sentence_hashes": {
+              "type": "array",
+              "description": "문장마다 정규화한 문장의 sha256 앞 12자리. 본문을 싣지 않고 CI 재검증이 문장 단위로 대조한다(D-017).",
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{12}$"
+              }
+            },
+            "extractor": {
+              "type": "string",
+              "maxLength": 120,
+              "description": "본문 추출기와 trafilatura 버전(캐시 기록 그대로)"
+            },
+            "extract_version": {
+              "type": "string",
+              "maxLength": 20,
+              "description": "fetch.py EXTRACT_VERSION(추출 규칙 버전)"
+            },
+            "page_title_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "description": "분석 당시 페이지 제목(정규화)의 해시. CI 재검증이 '분석 뒤 제목 수정'을 가린다."
+            },
             "text_sha256": {
               "type": "string",
               "pattern": "^[0-9a-f]{64}$"

@@ -122,18 +122,28 @@ def is_allowed(groups: list[Group], token: str, path: str) -> bool:
     return best_allow
 
 
+TRANSIENT_PREFIX = "robots.txt 일시 오류"  # 5xx·429·네트워크 오류: 이번에는 금지로 보되 잠시 뒤 다시 확인한다
+TRANSIENT_TTL = 5.0  # 일시 오류를 기억하는 시간(초). 재시도가 robots.txt를 다시 받게.
+
+
+def is_transient_robots_note(note: str) -> bool:
+    return (note or "").startswith(TRANSIENT_PREFIX)
+
+
 class RobotsCache:
     """호스트별 robots.txt를 한 번만 내려받는다. 내려받기 실패 시 RFC 9309에 따라:
-    4xx(없음) → 전부 허용, 5xx·네트워크 오류 → 전부 금지(보수적)."""
+    4xx(없음) → 전부 허용, 5xx·네트워크 오류 → 전부 금지(보수적). 일시 오류는 TRANSIENT_TTL초만 기억한다."""
 
-    def __init__(self, client=None, timeout: float = 15.0):
-        self._cache: dict[str, tuple[list[Group] | None, str]] = {}
+    def __init__(self, client=None, timeout: float = 15.0, transient_ttl: float = TRANSIENT_TTL):
+        self._cache: dict[str, tuple[list[Group] | None, str, float | None]] = {}
         self._client = client
         self._timeout = timeout
+        self._ttl = transient_ttl
 
     def _get(self, scheme_host: str) -> tuple[list[Group] | None, str]:
-        if scheme_host in self._cache:
-            return self._cache[scheme_host]
+        hit = self._cache.get(scheme_host)
+        if hit is not None and (hit[2] is None or time.monotonic() < hit[2]):
+            return hit[0], hit[1]
         import httpx
 
         url = scheme_host + "/robots.txt"
@@ -141,14 +151,15 @@ class RobotsCache:
             client = self._client or httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True)
             r = client.get(url, timeout=self._timeout)
             if r.status_code >= 500 or r.status_code == 429:
-                res = (None, f"robots.txt {r.status_code} → 보수적으로 금지")
+                res = (None, f"{TRANSIENT_PREFIX}: HTTP {r.status_code} → 보수적으로 금지(잠시 뒤 다시 확인)")
             elif r.status_code >= 400:
                 res = ([], f"robots.txt {r.status_code} → 규칙 없음(허용)")
             else:
                 res = (parse_robots(r.text), "ok")
         except Exception as e:  # noqa: BLE001
-            res = (None, f"robots.txt 가져오기 실패({type(e).__name__}) → 보수적으로 금지")
-        self._cache[scheme_host] = res
+            res = (None, f"{TRANSIENT_PREFIX}: 가져오기 실패({type(e).__name__}) → 보수적으로 금지(잠시 뒤 다시 확인)")
+        expires = time.monotonic() + self._ttl if is_transient_robots_note(res[1]) else None
+        self._cache[scheme_host] = (res[0], res[1], expires)
         time.sleep(0.2)
         return res
 

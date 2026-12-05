@@ -9,8 +9,9 @@
 3. 'data: run YYYY-MM-DD HH:mm KST — 신규 N, 업데이트 M' 형식으로 커밋한다.
 4. 1순위: origin main에 직접 푸시. 다른 커밋(매시간 수집 등)이 먼저 올라갔으면 rebase 후 재시도.
    충돌하는 데이터 파일(queue·기사 인덱스·seen·source-health)은 JSON 단위로 합친다. 집계 파일은 다시 계산한다.
-5. 폴백: main 푸시가 거부되면(권한·브랜치 보호) claude/news-data로 푸시한다.
-   → .github/workflows/merge-news-data.yml이 검증 후 main에 병합하고 배포한다.
+5. 폴백: main 푸시가 거부되면(권한·브랜치 보호) 실행마다 새 브랜치 claude/news-data-<실행 ID>로 푸시한다(강제 푸시 없음).
+   → .github/workflows/merge-news-data.yml이 검증 후 main에 병합하고 배포한다. 병합하지 못한 이전 폴백 브랜치를 덮어쓰지 않는다.
+안전 검사는 무언가를 스테이징할 때마다 다시 한다(rebase·집계 재계산·실행 기록 갱신 뒤 포함). 걸린 파일은 어떤 경로로도 커밋되지 않는다.
 """
 from __future__ import annotations
 
@@ -24,7 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import CACHE, ROOT, dump_json, load_json, now_kst  # noqa: E402
 
-FALLBACK_BRANCH = "claude/news-data"
+FALLBACK_PREFIX = "claude/news-data"  # 폴백 브랜치는 claude/news-data-<실행 ID>
 STAGE_PATHS = ["data", "tests/symmetry/results"]
 STATUS_RANK = {"queued": 0, "processing": 1, "failed": 2, "rejected": 3, "done": 4}
 
@@ -42,9 +43,9 @@ def git(*args: str, check: bool = False, timeout: int = 120) -> subprocess.Compl
 
 
 def unsafe_files() -> dict[str, list[str]]:
-    """validate.py --safety 결과. 실행이 실패하면 예외(fail-closed)."""
+    """validate.py --safety 결과. 종료 코드 0(이상 없음)·2(걸린 파일 있음)만 정상. 그 밖에는 예외(fail-closed)."""
     p = subprocess.run([sys.executable, str(ROOT / "scripts" / "validate.py"), "--safety", "--json"], cwd=ROOT, capture_output=True, text=True)
-    if p.returncode != 0:
+    if p.returncode not in (0, 2):
         raise SystemExit(f"✗ 안전 검사 실행 실패 — 커밋하지 않는다:\n{p.stderr[-800:]}")
     try:
         return json.loads(p.stdout)["unsafe_files"]
@@ -125,9 +126,21 @@ def resolve_conflict(path: str) -> bool:
     return True
 
 
+def stage_data(report: bool = False) -> dict[str, list[str]]:
+    """데이터 경로를 스테이징하고, 안전 검사에 걸린 파일은 다시 뺀다. 스테이징은 항상 이 함수로만 한다."""
+    git("add", "-A", *[p for p in STAGE_PATHS if (ROOT / p).exists()])
+    unsafe = unsafe_files()
+    for f, why in unsafe.items():
+        git("restore", "--staged", "--", f)
+        if report:
+            print(f"⚠ 안전 검사 실패로 커밋에서 제외: {f} — {why[0][:120]}")
+    return unsafe
+
+
 def rebase_onto_main() -> bool:
     git("fetch", "origin", "main")
-    p = git("rebase", "origin/main")
+    # --autostash: 커밋하지 않은 수정(안전 검사로 뺀 파일 등)이 있어도 rebase가 멈추지 않게 잠시 치워 둔다.
+    p = git("rebase", "--autostash", "origin/main")
     while p.returncode != 0:
         conflicted = [f for f in git("diff", "--name-only", "--diff-filter=U").stdout.split() if f]
         if conflicted and all(resolve_conflict(f) for f in conflicted):
@@ -139,7 +152,7 @@ def rebase_onto_main() -> bool:
     # 합친 데이터로 집계를 다시 계산해 같은 커밋에 넣는다.
     # rebase 뒤 우리 커밋이 남지 않았으면(같은 변경이 이미 main에 있음) main의 커밋을 고쳐 쓰지 않고 새 커밋을 만든다.
     subprocess.run([sys.executable, str(ROOT / "scripts" / "aggregate.py")], cwd=ROOT, capture_output=True, text=True)
-    git("add", "-A", "data")
+    stage_data()
     if git("diff", "--cached", "--quiet").returncode != 0:
         if ahead_of_main():
             git("commit", "--amend", "--no-edit")
@@ -149,9 +162,11 @@ def rebase_onto_main() -> bool:
 
 
 def ahead_of_main() -> bool:
-    """HEAD에 origin/main에 없는 커밋이 있는가."""
+    """HEAD에 origin/main에 없는 커밋이 있는가. git이 답하지 못하면 예외(모르는데 '없다'고 하지 않는다)."""
     p = git("rev-list", "--count", "origin/main..HEAD")
-    return p.returncode == 0 and p.stdout.strip() not in ("", "0")
+    if p.returncode != 0 or not p.stdout.strip().isdigit():
+        raise RuntimeError(f"origin/main과 비교하지 못했다: {p.stderr.strip()[:200]}")
+    return int(p.stdout.strip()) > 0
 
 
 def update_runlog_push(branch: str, note: str) -> None:
@@ -169,7 +184,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--message")
-    ap.add_argument("--branch-only", action="store_true", help="main을 건너뛰고 바로 claude/news-data로")
+    ap.add_argument("--branch-only", action="store_true", help="main을 건너뛰고 바로 폴백 브랜치(claude/news-data-<실행 ID>)로")
     args = ap.parse_args()
 
     tracked_cache = git("ls-files", ".cache").stdout.strip()
@@ -180,13 +195,8 @@ def main() -> None:
     now = now_kst()
     msg = args.message or f"data: run {now.strftime('%Y-%m-%d %H:%M')} KST — 신규 {st.get('new', 0)}, 업데이트 {st.get('updated', 0)}"
 
-    unsafe = unsafe_files()
-    for f, why in unsafe.items():
-        print(f"⚠ 안전 검사 실패로 커밋에서 제외: {f} — {why[0][:120]}")
     update_runlog_push("main", "main 직접 푸시 시도")
-    git("add", "-A", *[p for p in STAGE_PATHS if (ROOT / p).exists()])
-    for f in unsafe:
-        git("restore", "--staged", f)
+    stage_data(report=True)
     # 규칙 파일은 정기 실행이 바꾸지 않는다: 바뀌었으면 경고만
     changed_rules = [x for x in git("status", "--porcelain", "PLAYBOOK.md", "CLAUDE.md", "config", "scripts", "schemas", ".claude").stdout.splitlines() if x.strip()]
     if changed_rules:
@@ -218,16 +228,20 @@ def main() -> None:
                 continue
             print(f"main 푸시 거부: {p.stderr.strip()[:300]}")
             break
-    update_runlog_push(FALLBACK_BRANCH, "main 직접 푸시 실패 → 폴백 브랜치(Actions가 검증 후 병합)")
-    git("add", "data/runs")
+    # 폴백: 실행마다 새 브랜치. 이미 있는 브랜치(병합에 실패해 남은 이전 실행 등)는 덮어쓰지 않는다.
+    base = f"{FALLBACK_PREFIX}-{st.get('run_id') or now.strftime('%Y%m%d-%H%M')}"
+    update_runlog_push(base, "main 직접 푸시 실패 → 폴백 브랜치(Actions가 검증 후 병합)")
+    stage_data()
     if git("diff", "--cached", "--quiet").returncode != 0:
         git("commit", "--amend", "--no-edit")
-    p = git("push", "origin", f"HEAD:refs/heads/{FALLBACK_BRANCH}")
-    if p.returncode != 0:
-        p = git("push", "--force-with-lease", "origin", f"HEAD:refs/heads/{FALLBACK_BRANCH}")
-    if p.returncode == 0:
-        print(f"✓ {FALLBACK_BRANCH}에 푸시 (GitHub Actions가 검증 후 main에 병합) · {msg}")
-        return
+    p = None
+    for branch in [base] + [f"{base}-{i}" for i in range(2, 6)]:
+        p = git("push", "origin", f"HEAD:refs/heads/{branch}")  # 강제 푸시 없음: 같은 이름이 있고 조상이 아니면 다음 이름으로
+        if p.returncode == 0:
+            print(f"✓ {branch}에 푸시 (GitHub Actions가 검증 후 main에 병합) · {msg}")
+            return
+        if "[rejected]" not in p.stderr and "fetch first" not in p.stderr and "non-fast-forward" not in p.stderr:
+            break  # 권한 문제 등 이름을 바꿔도 소용없는 실패
     raise SystemExit(f"✗ 푸시 실패(두 경로 모두): {p.stderr.strip()[:400]}")
 
 

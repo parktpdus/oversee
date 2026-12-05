@@ -66,7 +66,7 @@ python scripts/new_event.py ...              # 사건 뼈대
 python scripts/aggregate.py                  # 집계
 python scripts/validate.py [--event ID] [--write] [--ci]
 python scripts/runlog.py start|finish
-python scripts/publish.py                    # 커밋·푸시(main → 실패 시 claude/news-data)
+python scripts/publish.py                    # 커밋·푸시(main → 실패 시 claude/news-data-<실행 ID>)
 pytest -q                                    # 테스트
 cd site && npm run build                     # 사이트 빌드
 ```

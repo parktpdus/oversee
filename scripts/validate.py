@@ -11,6 +11,7 @@
   python scripts/validate.py --safety --json    공개 저장소 커밋 전 안전 검사(전문 유출·의도 단정·형식)만. publish.py가 쓴다.
 
 종료 코드: 0 성공(실패 사건은 목록에서 빠질 뿐) · 1 전역 실패 · --strict면 실패 사건이 하나라도 있으면 1.
+--safety: 0 이상 없음 · 2 걸린 파일 있음(목록은 출력) · 1 검사 실패.
 """
 from __future__ import annotations
 
@@ -18,6 +19,7 @@ import argparse
 import copy
 import glob
 import json
+import os
 import re
 import subprocess
 import sys
@@ -262,8 +264,42 @@ def is_primary_domain(url: str) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# 게시판 목록 주소(새 글이 올라오면 내용이 밀린다). 개별 문서 주소(selectNttInfo·View 등)는 해당하지 않는다.
-_LISTING_URL = re.compile(r"(?i)(?:Ntt|Bbs|board|bbs)List\.do|/list\.(?:do|jsp|php|asp|html?)(?:$|[?#])|[?&](?:page|pageIndex|pageNo|currPage|cpage)=\d")
+# ── 실시간 재검증: 분석 뒤 바뀐 원문(DECISIONS D-017) ──────────────────────
+SENT_HASH_LEN = 12  # 문장별 해시 앞 12자리(본문을 싣지 않고 문장 단위로 대조)
+DRIFT_MIN_OVERLAP = 0.5  # 분석한 문장의 절반 이상이 그대로 있어야 같은 기사로 본다
+LIVE_CHECK_VERSION = "2"  # 실시간 재검증 규칙이 바뀌면 올린다(장부의 옛 통과 기록은 다시 검증)
+
+
+def sentence_hashes(sents: list[str]) -> list[str]:
+    return [sha256_text(normalize_ws(x))[:SENT_HASH_LEN] for x in sents]
+
+
+def _lib_version(extractor: str | None) -> str | None:
+    m = re.search(r"trafilatura ([0-9][0-9.]*)", extractor or "")
+    return m.group(1) if m else None
+
+
+def extractor_changed(ref: dict, cur: dict) -> bool:
+    """분석 때와 지금 본문 추출 도구(trafilatura 버전·추출 규칙 버전)가 다른가. 다르면 원문 변경과 추출 차이를 가릴 수 없다."""
+    return _lib_version(ref.get("extractor")) != _lib_version(cur.get("extractor")) or str(ref.get("extract_version") or "1") != str(cur.get("extract_version") or "1")
+
+
+# 게시판 목록 주소(새 글이 올라오면 내용이 밀린다). 개별 문서 주소는 목록 쪽 매개변수(page=1 등)가 붙어 있어도 문서로 본다.
+_DOC_PATH = re.compile(r"(?i)(view|info|detail|read|show)[^/]*$")
+_DOC_PARAM = re.compile(r"(?i)[?&](nttSn|nttId|nttNo|seq|idx|no|num|id|articleId|newsId|docId|bbsSn|sn|boardSeq|dataSid|list_no|postId|artclSn)=\w")
+_LIST_PATH = re.compile(r"(?i)(?:ntt|bbs|board)?list(?:\.(?:do|jsp|php|aspx?|html?))?$")
+_LIST_PARAM = re.compile(r"(?i)[?&](?:act|mode|cmd)=list\b|[?&](?:page|pageIndex|pageNo|currPage|cpage)=\d")
+
+
+def is_listing_url(url: str) -> bool:
+    from urllib.parse import urlsplit
+
+    parts = urlsplit(url)
+    last = parts.path.rstrip("/").rsplit("/", 1)[-1]
+    q = "?" + parts.query if parts.query else ""
+    if _DOC_PATH.search(last) or _DOC_PARAM.search(q):
+        return False
+    return bool(_LIST_PATH.search(last) or _LIST_PARAM.search(q))
 
 
 def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | None = None, live_ref: dict[str, dict] | None = None) -> Result:
@@ -296,10 +332,22 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
 
     # 제목은 공개 메타데이터와 같아야 한다(제목 필드로 본문을 싣는 우회 방지)
     titles = titles if titles is not None else index_titles()
+    title_changed: dict[str, str] = {}
     for a in list(event["articles"]) + list(event["related_articles"]):
         t_idx = titles.get(a["id"])
         c = None if ci else load_cached_article(a["id"])
         ok_titles = {normalize_ws(x) for x in (t_idx, (c or {}).get("title")) if x}
+        ref_t = ((live_ref or {}).get(a["id"]) or {}).get("page_title_sha256")
+        cur_t = normalize_ws((c or {}).get("title") or "")
+        if live_ref is not None and a["id"] in arts and c and ref_t:
+            # 다시 받은 페이지 제목이 분석 당시 페이지 제목과 다르면 언론사가 제목을 고친 것이다(공개 표시, 오류 아님).
+            # 수집 인덱스에 제목이 남아 있는데 기사 제목 필드가 그것과도 페이지 제목과도 다르면 여전히 오류다.
+            if t_idx and normalize_ws(a["title"]) not in {normalize_ws(t_idx), cur_t}:
+                if sha256_text(cur_t) == ref_t:
+                    errs.append(f"{a['id']}: 제목이 수집 메타데이터의 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
+            if cur_t and sha256_text(cur_t) != ref_t:
+                title_changed[a["id"]] = (c or {}).get("title")
+            continue
         if ok_titles and normalize_ws(a["title"]) not in ok_titles:
             errs.append(f"{a['id']}: 제목이 수집 메타데이터의 제목과 다르다(제목 필드에는 언론사 제목만 그대로)")
         elif not ok_titles and not ci:
@@ -328,19 +376,48 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         if c:
             norm_text = normalize_ws(c["text"])
             sents = split_sentences(c["text"])
-        drifted = bool(c and ref.get("text_sha256") and ref["text_sha256"] != sha256_text(norm_text))
+            cur_hashes = sentence_hashes(sents)
+        if c and live_ref is not None and not ref.get("sentence_hashes"):
+            errs.append(f"{aid}: 스탬프에 문장 해시(sentence_hashes)가 없어 분석한 판본과 대조할 수 없다 — validate.py --write로 다시 검증해야 게시된다")
+        drifted = bool(c and live_ref is not None and ref.get("sentence_hashes") and ref["sentence_hashes"] != cur_hashes)
         if c and drifted:
-            # 분석 뒤 원문이 바뀌었다(속보 보강·수정). 위조 방지의 핵심인 '인용이 실제 기사에 있는가'는 현재 원문으로 확인하고,
-            # 문장 수·위치는 스탬프된 분석 당시 기록으로 본다(PLAYBOOK 6.1, DECISIONS D-017).
+            # 분석 뒤 다시 받은 본문의 문장이 분석한 판본과 다르다(속보 보강·정정, 또는 추출 도구 차이).
+            # 문장 해시 목록을 정렬해, 인용한 문장이 바뀌지 않고 그대로 있는지 본다. 문장 수·번호·분류는 분석 당시 기록을 따른다.
+            from difflib import SequenceMatcher
+
+            old = ref["sentence_hashes"]
+            old2new: dict[int, int] = {}
+            for blk in SequenceMatcher(None, old, cur_hashes, autojunk=False).get_matching_blocks():
+                for k in range(blk.size):
+                    old2new[blk.a + k] = blk.b + k
+            matched = len(old2new)
             sentence_count[aid] = ref.get("sentence_count")
             suspect[aid] = list(ref.get("extraction_suspect") or [])
-            missing = [q for q in a["quotes"] if normalize_ws(q["text"]) not in norm_text]
-            for q in missing:
-                errs.append(f"{aid}#{q['id']}: 분석 뒤 원문이 바뀌었고 이 인용이 현재 원문에 없다 «{q['text'][:40]}» — 인용을 확인할 수 없어 게시하지 않는다")
+            before = len(errs)
+            if matched < DRIFT_MIN_OVERLAP * len(old):
+                errs.append(f"{aid}: 다시 받은 원문에 분석한 문장이 절반도 남아 있지 않다({matched}/{len(old)}) — 같은 기사인지 확인할 수 없어 게시하지 않는다(주소가 다른 문서로 바뀌었거나 크게 고쳐짐)")
+            for q in a["quotes"]:
+                si = q.get("sentence_index")
+                j = old2new.get(si) if si is not None else None
+                if j is None:
+                    errs.append(f"{aid}#{q['id']}: 인용한 문장이 분석 뒤 바뀌었거나 빠졌다 «{q['text'][:40]}» — 사건을 다시 분석해야 게시된다(PLAYBOOK 7.3)")
+                elif normalize_ws(q["text"]) not in normalize_ws(sents[j]):
+                    errs.append(f"{aid}#{q['id']}: 인용이 대응하는 문장에 없다 «{q['text'][:40]}»")
             if ref.get("sentence_count") is not None and len(a["sentence_labels"]) != ref["sentence_count"]:
                 errs.append(f"{aid}: sentence_labels 길이 {len(a['sentence_labels'])} ≠ 검증 당시 문장 수 {ref['sentence_count']}")
-            r.drift[aid] = {"analyzed_text_fetched_at": ref.get("text_fetched_at"), "analyzed_sentences": ref.get("sentence_count"), "current_sentences": len(sents), "rechecked_at": iso(now_kst()), "quotes_found": not missing}
-            warns.append(f"{aid}: 분석 뒤 원문이 바뀌었다(문장 {ref.get('sentence_count')}→{len(sents)}개) — 인용은 현재 원문에서 확인했고, 문장 번호는 분석 당시 판본 기준이다")
+            ext = extractor_changed(ref, c)
+            r.drift[aid] = {
+                "analyzed_text_fetched_at": ref.get("text_fetched_at"),
+                "analyzed_sentences": len(old),
+                "rechecked_sentences": len(sents),
+                "added": len(sents) - matched,
+                "removed": len(old) - matched,
+                "rechecked_at": iso(now_kst()),
+                "extractor_changed": ext,
+                "quoted_sentences_unchanged": len(errs) == before,
+            }
+            why = "본문 추출 도구가 분석 때와 달라 원문 변경과 구분할 수 없다" if ext else "분석 뒤 원문이 바뀌었다"
+            warns.append(f"{aid}: {why}(문장 {len(old)}→{len(sents)}개, 새로 보임 {len(sents) - matched}·안 보임 {len(old) - matched}) — 인용한 문장은 그대로인지 문장 해시로 확인")
         elif c:
             sentence_count[aid] = len(sents)
             sentence_text[aid] = sents
@@ -360,9 +437,14 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
                         warns.append(f"{aid}#{q['id']}: 문장의 절반도 안 되는 부분 인용 — 잘라 낸 부분이 뜻을 바꾸지 않는지 확인")
             if len(a["sentence_labels"]) != len(sents):
                 errs.append(f"{aid}: sentence_labels 길이 {len(a['sentence_labels'])} ≠ 원문 문장 수 {len(sents)} (fetch.py show {aid})")
-            r.quote_checks[aid] = {"verified_at": iso(now_kst()), "text_sha256": sha256_text(norm_text), "quotes_sha256": qh, "sentence_count": len(sents), "extraction_suspect": suspect[aid]}
+            r.quote_checks[aid] = {"verified_at": iso(now_kst()), "text_sha256": sha256_text(norm_text), "quotes_sha256": qh, "sentence_count": len(sents), "extraction_suspect": suspect[aid], "sentence_hashes": cur_hashes}
             if c.get("fetched_at"):
                 r.quote_checks[aid]["text_fetched_at"] = c["fetched_at"]
+            if c.get("extractor"):
+                r.quote_checks[aid]["extractor"] = c["extractor"]
+                r.quote_checks[aid]["extract_version"] = str(c.get("extract_version") or "1")
+            if c.get("title"):
+                r.quote_checks[aid]["page_title_sha256"] = sha256_text(normalize_ws(c["title"]))
         else:
             qc = a.get("quote_check")
             if qc and qc.get("quotes_sha256") == qh:
@@ -386,13 +468,18 @@ def check_event(event: dict, path: Path, *, ci: bool, titles: dict[str, str] | N
         if len(a["quotes"]) > 5:
             errs.append(f"{aid}: 인용 {len(a['quotes'])}개(최대 5)")
 
+    for aid, cur in title_changed.items():
+        d = r.drift.setdefault(aid, {"analyzed_text_fetched_at": ((live_ref or {}).get(aid) or {}).get("text_fetched_at"), "rechecked_at": iso(now_kst())})
+        d.update({"title_changed": True, "current_title": cur})
+        warns.append(f"{aid}: 분석 뒤 언론사가 제목을 고쳤다 — 지금 제목 «{(cur or '')[:60]}»")
+
     # 1차 자료
     for p in event["primary_sources"]:
         if p.get("url") and is_news_url(p["url"]):
             errs.append(f"{p['id']}: 언론사 기사는 1차 자료가 아니다({p['url'][:60]}) — 기사가 근거로 삼은 원문을 찾는다")
         elif p.get("url") and not is_primary_domain(p["url"]):
             errs.append(f"{p['id']}: 1차 자료 도메인이 config/primary-sources.yaml 목록에 없다({p['url'][:60]}) — 목록 추가를 실행 기록에 제안하고(사람 검토), 그동안은 쓰지 않는다")
-        if p.get("url") and _LISTING_URL.search(p["url"]):
+        if p.get("url") and is_listing_url(p["url"]):
             errs.append(f"{p['id']}: 게시판 목록 페이지는 새 글이 올라오면 내용이 바뀐다({p['url'][:70]}) — 개별 문서 주소를 쓴다(CI 재검증에서 발췌를 찾지 못해 게시가 막힌다)")
         if p["status"] in ("not_found", "inaccessible") and not p.get("search_note"):
             errs.append(f"{p['id']}: {p['status']}이면 search_note(어디를 어떻게 찾았는지)가 필요하다")
@@ -899,20 +986,23 @@ def main() -> None:
         if not args.event:
             out.update(safety_scan_data())
         print(json.dumps({"unsafe_files": out, "leak_files": list(out)}, ensure_ascii=False))
-        return
+        # 걸린 파일이 있으면 2로 끝낸다. 병합 워크플로가 이 종료 코드로 main 병합을 막는다(publish.py는 0·2를 정상으로 읽고 해당 파일만 뺀다).
+        sys.exit(2 if out else 0)
 
     g_errs, g_warns = ([], []) if args.event else global_checks()
     titles = index_titles()
     ledger = load_json(args.ledger, {}) if args.ledger else {}
     results: list[Result] = []
     now = now_kst()
+    live_stats = {"articles": 0, "drifted": 0, "extractor_changed": 0}
     for p in files:
         ev = load_json(p)
         res = check_event(ev, p, ci=args.ci, titles=titles)
         if args.ci and args.live and ev.get("status") == "published" and not ev.get("synthetic") and res.passed:
             h = content_hash(ev)
-            if h in ledger:
-                entry = ledger[h] if isinstance(ledger[h], dict) else {"verified_at": ledger[h]}
+            entry = ledger.get(h) if isinstance(ledger.get(h), dict) else None
+            if entry and entry.get("live_check_version") == LIVE_CHECK_VERSION:
+                # 같은 내용 해시가 같은 재검증 규칙으로 이미 통과했다. 원문을 다시 받지 않는다(바뀐 원문 표시는 그때 기록 그대로).
                 res.stats["ci_verified_at"] = entry.get("verified_at")
                 if entry.get("drift"):
                     res.drift = entry["drift"]
@@ -923,18 +1013,21 @@ def main() -> None:
                 else:
                     ev_live = copy.deepcopy(ev)
                     # 에이전트 기록(quote_check)으로 통과시키지 않고 다시 받은 원문으로만 본다.
-                    # 스탬프된 기록은 '분석 뒤 원문이 바뀌었는가'를 가리는 데만 쓴다(해시 대조).
+                    # 스탬프된 기록(문장 해시·추출기·페이지 제목 해시)은 '분석 뒤 무엇이 바뀌었는가'를 가리는 데만 쓴다.
                     live_ref = {a["id"]: a.pop("quote_check", None) or {} for a in ev_live.get("articles", [])}
                     if isinstance(ev_live.get("validation"), dict):
                         ev_live["validation"]["stats"] = {}
                     full = check_event(ev_live, p, ci=False, titles=titles, live_ref=live_ref)
+                    live_stats["articles"] += len(ev_live.get("articles", []))
+                    live_stats["drifted"] += sum(1 for d in full.drift.values() if "added" in d)
+                    live_stats["extractor_changed"] += sum(1 for d in full.drift.values() if d.get("extractor_changed"))
                     if full.errors:
                         res.errors.extend(["[CI 재검증] " + e for e in full.errors])
                     else:
-                        ledger[h] = {"verified_at": iso(now_kst()), "drift": full.drift}
+                        ledger[h] = {"verified_at": iso(now_kst()), "drift": full.drift, "live_check_version": LIVE_CHECK_VERSION}
                         res.stats["ci_verified_at"] = ledger[h]["verified_at"]
                         res.drift = full.drift
-                        res.warnings.extend("[CI 재검증] " + w for w in full.warnings if "분석 뒤 원문이 바뀌었다" in w)
+                        res.warnings.extend("[CI 재검증] " + w for w in full.warnings if "바뀌었다" in w or "고쳤다" in w or "추출 도구" in w)
         results.append(res)
         if args.write and not args.ci:
             for a in ev.get("articles", []):
@@ -966,11 +1059,30 @@ def main() -> None:
     }
     if not args.ci:
         dump_json(CACHE / "validate.json", summary)
+    # 한 번에 대부분의 기사가 '바뀐 원문'으로 나오면 원문보다 추출 쪽(도구 버전·추출 규칙) 문제일 가능성이 크다. 크게 알린다.
+    if live_stats["articles"]:
+        gh = os.environ.get("GITHUB_ACTIONS") == "true"
+        msg = None
+        if live_stats["extractor_changed"]:
+            msg = f"재검증한 기사 {live_stats['articles']}건 중 {live_stats['extractor_changed']}건은 본문 추출 도구가 분석 때와 다르다 — requirements.txt의 trafilatura 고정 버전과 fetch.EXTRACT_VERSION을 확인하라"
+        elif live_stats["articles"] >= 4 and live_stats["drifted"] * 2 >= live_stats["articles"]:
+            msg = f"재검증한 기사 {live_stats['articles']}건 중 {live_stats['drifted']}건이 '분석 뒤 원문이 바뀜'으로 나왔다 — 언론사 수정보다 추출 차이일 수 있다. fetch.py 추출 규칙 변경 여부를 확인하라"
+        if msg:
+            print(("::warning::" if gh else "⚠ ") + msg, file=sys.stderr)
     if args.ledger:
         if not args.event:
-            # 현재 사건의 내용 해시만 남긴다(사건이 갱신되면 옛 해시는 쓸모가 없다). 장부가 끝없이 커지지 않게.
+            # 현재 사건의 내용 해시와 최근 30일 안의 통과 기록만 남긴다. 장부가 끝없이 커지지 않게 하되,
+            # 옛 커밋으로 배포를 다시 돌려도 새 사건의 통과 기록이 바로 지워지지 않게.
             current = {content_hash(load_json(r.path)) for r in results}
-            ledger = {h: v for h, v in ledger.items() if h in current}
+            keep_after = now - timedelta(days=30)
+
+            def recent(v) -> bool:
+                try:
+                    return isinstance(v, dict) and parse_dt(v.get("verified_at")) >= keep_after
+                except (TypeError, ValueError):
+                    return False
+
+            ledger = {h: v for h, v in ledger.items() if h in current or recent(v)}
         dump_json(args.ledger, ledger)
     if args.manifest:
         dump_json(

@@ -15,7 +15,8 @@ const LEDGER = process.env.OVERSEE_LEDGER || path.resolve(import.meta.dirname, "
 fs.mkdirSync(path.dirname(LEDGER), { recursive: true });
 let ok = false;
 for (const py of candidates) {
-  const agg = spawnSync(py, [path.join(ROOT, "scripts", "aggregate.py")], { cwd: ROOT, encoding: "utf8" });
+  // --no-prune: 빌드 중에는 기사 메타 인덱스를 지우지 않는다(검증이 제목 대조에 쓴다).
+  const agg = spawnSync(py, [path.join(ROOT, "scripts", "aggregate.py"), "--no-prune"], { cwd: ROOT, encoding: "utf8" });
   if (agg.error) continue;
   process.stdout.write(agg.stdout || "");
   const vargs = [path.join(ROOT, "scripts", "validate.py"), "--ci", "--quiet", "--manifest", OUT];
