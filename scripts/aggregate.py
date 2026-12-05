@@ -28,7 +28,7 @@ from common import (  # noqa: E402
     INDEX_DIR,
     OUTLETS_DIR,
     STATE_DIR,
-    dump_json,
+    dump_json_if_changed,
     iso,
     iter_event_files,
     iter_outlet_files,
@@ -256,7 +256,7 @@ def main() -> None:
         except (KeyError, TypeError) as e:
             print(f"· {p.name}: 아직 집계할 수 없다(초안 구조 미완성: {e})")
             continue
-        dump_json(p, ev)
+        dump_json_if_changed(p, ev)
         public = ev.get("status") == "published" and bool((ev.get("validation") or {}).get("passed")) and not ev.get("synthetic")
         if not public:
             continue  # 초안·검토 대기·가상 사건은 공개 인덱스에 넣지 않는다
@@ -291,11 +291,11 @@ def main() -> None:
     observed = observe_outlets(events, outlets)
     for oid, o in outlets.items():
         o["observed"] = observed.get(oid, {"computed_at": iso(now_kst()), "n_articles": 0, "n_events": 0, "sample_min": SAMPLE_MIN, "axes": {ax: {"mean": None, "n": 0, "insufficient": True} for ax in AXES}, "metrics": {}, "deviations": [], "recent_articles": []})
-        dump_json(OUTLETS_DIR / f"{oid}.json", o)
+        dump_json_if_changed(OUTLETS_DIR / f"{oid}.json", o)
     index.sort(key=lambda x: x["updated_at"], reverse=True)
-    dump_json(INDEX_DIR / "events.json", {"generated_at": iso(now_kst()), "events": index})
-    dump_json(INDEX_DIR / "framing.json", {k: sorted(v) for k, v in sorted(framing_idx.items())})
-    dump_json(
+    dump_json_if_changed(INDEX_DIR / "events.json", {"generated_at": iso(now_kst()), "events": index})
+    dump_json_if_changed(INDEX_DIR / "framing.json", {k: sorted(v) for k, v in sorted(framing_idx.items())})
+    dump_json_if_changed(
         INDEX_DIR / "outlets.json",
         {
             "generated_at": iso(now_kst()),

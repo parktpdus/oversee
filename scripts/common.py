@@ -85,6 +85,29 @@ def dump_json(path: Path, obj: Any) -> None:
     os.replace(tmp, path)
 
 
+VOLATILE_KEYS = ("computed_at", "generated_at")
+
+
+def _strip_volatile(obj: Any, depth: int = 0) -> Any:
+    """비교용 사본: 최상위와 한 단계 아래(예: observed·derived)의 계산 시각을 뺀다."""
+    if isinstance(obj, dict):
+        return {k: (_strip_volatile(v, depth + 1) if depth < 1 else v) for k, v in obj.items() if k not in VOLATILE_KEYS}
+    return obj
+
+
+def dump_json_if_changed(path: Path, obj: Any) -> bool:
+    """계산 시각 말고 바뀐 것이 있을 때만 쓴다. 집계를 다시 돌려도 내용이 같으면 파일(과 커밋)이 그대로다."""
+    if path.exists():
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            old = None
+        if old is not None and _strip_volatile(old) == _strip_volatile(json.loads(json.dumps(obj, ensure_ascii=False))):
+            return False
+    dump_json(path, obj)
+    return True
+
+
 def load_yaml(path: Path) -> Any:
     import yaml  # 지연 import: CI 최소 설치에서도 다른 기능은 동작하게
 

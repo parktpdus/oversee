@@ -248,3 +248,17 @@ def test_issue_to_queue_dedupes_and_ignores_shell_like_text():
     assert res == "queued" and q["requests"][0]["url"].startswith("https://www.khan.co.kr/a") and "$(" not in q["requests"][0]["url"]
     q, res, _ = iq.enqueue(8, "분석 요청", "https://www.khan.co.kr/a", q)
     assert res == "duplicate"
+
+
+def test_dump_json_if_changed_ignores_computed_at(tmp_path):
+    from common import dump_json_if_changed
+
+    p = tmp_path / "o.json"
+    assert dump_json_if_changed(p, {"id": "x", "observed": {"computed_at": "2026-12-05T10:00:00+09:00", "n": 1}})
+    before = p.read_text(encoding="utf-8")
+    # 계산 시각만 다르면 쓰지 않는다(기존 시각 유지)
+    assert not dump_json_if_changed(p, {"id": "x", "observed": {"computed_at": "2026-12-05T11:00:00+09:00", "n": 1}})
+    assert p.read_text(encoding="utf-8") == before
+    # 내용이 바뀌면 쓴다
+    assert dump_json_if_changed(p, {"id": "x", "observed": {"computed_at": "2026-12-05T12:00:00+09:00", "n": 2}})
+    assert '"n": 2' in p.read_text(encoding="utf-8")

@@ -1,0 +1,72 @@
+{
+  "summary": "지적 21건의 처리는 대부분 파일에 실제로 반영됐다(조선 발행 시각 15:21:38, 인물 기사 related 이동과 그에 딸린 태그·점수 소멸, F10 중립화와 중앙·매경 1개 셈, 출처 균형 전 기사 3점, 경향 V2 출처 추가, 오마이뉴스 분석·F15·F19·F20·F21 추가, P1 검색 기록 캐시 확인). 새로 생긴 문제는 세 가지가 크다. 인물 기사를 뺀 뒤 media_take가 F5 하나를 빠뜨린 세 기사를 '가장 벗어난 보도'로 지목했는데, 이는 같은 견해의 '대체로 충실히' 평가, 크게 벗어난 보도가 없으면 비워 두라는 5절, 주거 사건의 기준과 맞지 않고 조선 기사의 '2분 뒤 게시' 단서도 페이지 수정 시각(17:17)과 어긋난다. 새로 넣은 F20은 첫 보도 시각을 정하지 않은 채 선고 2분 뒤 기사까지 누락으로 처리했다. 중앙일보는 이원모 무죄와 검증 생략 무죄를 싣지 않았는데 F2·F8이 reported이고 맥락 5점을 받아 most_faithful로 꼽혔다. blocker는 찾지 못했다.",
+  "findings": [
+    {
+      "severity": "major",
+      "target": "ai_view.media_take.most_distorted(chosun-21376a712b·mk-79b3b1dc6b·ohmynews-a25f47f11f), ai_view.what_would_change_my_mind[1]",
+      "issue": "인물 기사를 뺀 뒤 F5(명문 규정 부재 인정) 하나를 싣지 않은 세 기사를 '가장 벗어난 보도'로 지목했다. 그러나 같은 media_take.overall은 선고 당일 보도가 판결 요지를 '대체로 충실히' 전했다고 쓰고, PLAYBOOK 5는 크게 벗어난 보도가 없으면 빈 배열로 두라고 한다. 기준도 사건마다 다르다. 주거 사건에서는 프레시안이 사건 제목 절반인 F4(core, high)를 싣지 않았지만 지목되지 않았다. 조선 지목 이유의 '(첫 속보 2분 뒤 게시)'는 완화 사정처럼 쓰였지만, 조선 페이지 메타데이터의 last_updated_date는 17:17(KST)이라 분석한 본문(18:03 수집)은 약 2시간 뒤 수정본이다. 매경은 3.15가 맥락을 관대하게 보라는 9문장 단신이다.",
+      "suggestion": "most_distorted를 비우고 F5를 싣지 않은 기사들을 overall에 적거나, 세 사건에 똑같이 쓸 지목 기준(예: core 누락·1차 자료와 다른 서술)을 정해 주거 사건 프레시안에도 같게 적용한다. 조선 이유의 게시 시점 단서는 수정 시각을 반영해 고친다."
+    },
+    {
+      "severity": "major",
+      "target": "F20 first_known_at, coverage F20(yna·chosun·joongang·khan·nocutnews·mk)",
+      "issue": "새로 넣은 F20(정 전 실장의 법정 밖 발언)은 basis가 '첫 보도 시각 미확인'인데 first_known_at을 정하지 않고 다른 6개 기사를 모두 omitted(medium)로 처리했다. 3.3·3.13은 누락 판정 전에 첫 보도를 찾고, 정확한 시각을 모르면 확인되는 가장 이른 시각을 쓰라고 한다. cluster.py --search('정진석'·'공소장')로는 오마이뉴스(17:04)보다 이른 보도를 찾지 못했다. 그 기준이면 17:04 전에 나온 조선·경향(15:21, 첫 속보 2분 뒤)·노컷(16:23)·연합(16:33)·중앙(16:46)은 not_yet이다. 주거 사건 F13은 첫 언론 보도 시각으로 not_yet을 가렸는데 이 사건은 다르게 처리했다.",
+      "suggestion": "F20에 first_known_at(확인되는 가장 이른 공개 시각, 근거 기사 포함)을 적고 그 전 기사는 not_yet으로 고친다. 선고 직후라는 발언 시각을 기준으로 삼겠다면 그 근거와 한계를 basis에 적고, 최소한 15:21 게시 기사는 누락에서 뺀다."
+    },
+    {
+      "severity": "major",
+      "target": "joongang-61c084fe24 coverage F2·F8, quality.context(5), media_take.most_faithful[0]; mk-79b3b1dc6b coverage F2",
+      "issue": "중앙일보 본문에는 '이원모'와 '무죄'가 한 번도 나오지 않는다. 참모 판결은 정·김 징역 2년만 전하고(joongang@s2), 직권남용도 '일부 유죄'(@s14)라고만 써 검증 생략 부분 무죄를 알 수 없다. 그런데 F2(core)·F8이 reported다. 지적 5(연합 F7을 different로)·지적 15(F3 분리)에서 세운 '일부만 전하면 different' 기준과 맞지 않는다. 매경 F2(mk@s7)도 이원모 무죄가 없는데 reported다. 또 중앙은 F16(복귀 뒤 지연)도 omitted인데 맥락 5점('모두 제공')이다. 같은 F16 누락으로 연합·경향은 4점을 받았다. 이 점수 차가 most_faithful 지목으로 이어진다.",
+      "suggestion": "중앙 F2·F8과 매경 F2를 different로 바꾸고 무엇이 빠졌는지 note를 단다. 중앙 맥락 점수를 다른 기사와 같은 기준으로 다시 매기고, most_faithful 지목 이유를 그에 맞춘다."
+    },
+    {
+      "severity": "minor",
+      "target": "F10(status disputed, 원자 단위)",
+      "issue": "F10은 '재판부가 범행으로 내란 수습이 늦어졌다는 취지로 말했다'(모든 인용이 일치)와 '핵심 명사가 극복·단죄로 갈린다'(충돌)를 한 사실로 묶어 전체가 disputed다. 3.3은 확인할 일이 둘이면 나눠, 약한 쪽 때문에 강한 쪽 상태가 내려가지 않게 하라고 한다.",
+      "suggestion": "양형 발언 사실(confirmed)과 인용 명사 차이(disputed)를 나눈다."
+    },
+    {
+      "severity": "minor",
+      "target": "coverage[].alternative_explanations(F9·F16·F17·F18·F22 등), review.findings[14].resolution",
+      "issue": "지적 14 처리는 기사마다 설명을 따로 썼다고 하지만, '판결 요지를 중심으로 써서 뺐을 수 있다'·'같은 날 다른 기사에서 다뤘을 수 있다'가 연합·중앙·경향·노컷·오마이(64문장)의 20여 칸에 그대로 남아 있다. 3.13은 같은 언론사 다른 기사를 설명으로 들 때 확인했으면 그 ID를 적으라고 하는데 확인 기록이 없다. 조선의 '첫 속보 2분 뒤 게시' 설명은 분석 본문이 17:17 수정본이라 약하다.",
+      "suggestion": "기사별 분량·초점·수정 시각을 반영해 다시 쓰고, 같은 언론사 다른 기사는 확인한 경우에만 ID와 함께 든다."
+    },
+    {
+      "severity": "minor",
+      "target": "khan-8a7a98b69e(캐시 본문 시점), coverage_scope_note, ai_view.reasoning[1]",
+      "issue": "경향 기사는 18:03에 수집됐는데 페이지 dateModified가 19:31이다. robots.txt 허용을 확인하고 현재 페이지와 대조하니 삼청동 안가 회동도 계엄 이후 대책 자리로 봤다는 재판부 판단 3문장이 추가돼 있다. 분석은 그 전 판본을 기준으로 했고, AI 견해의 목적 판단 근거 목록(회동 메모·정족수·여야 협의·복귀 뒤 지연)은 보도된 근거보다 좁을 수 있다.",
+      "suggestion": "fetch.py get --force로 다시 받아 매트릭스를 확인하고, coverage_scope_note에 수집 이후 수정된 기사를 밝힌다. 근거 목록은 '분석한 보도에 나온 근거'로 한정해 쓴다."
+    },
+    {
+      "severity": "minor",
+      "target": "yna-94ee79ccbd coverage F14, ohmynews-a25f47f11f coverage F16",
+      "issue": "연합 F14는 omitted인데 yna@s19는 재판부 말로 한 전 총리가 여야 합의를 요구한 사정을 전한다(경향은 피고 측 주장 s8로 reported가 됐다). 반대로 오마이 F16은 reported인데 F16 basis는 오마이를 증인에서 빼며 '지연 경과와 목적 판단을 전했다'고 적었고, ohmynews@s37~s38에는 지연을 직무유기로 본 판단이 없다.",
+      "suggestion": "연합 F14는 different(재판부 서술로 전함), 오마이 F16은 different(경과·목적만 전함)로 맞춘다."
+    },
+    {
+      "severity": "minor",
+      "target": "summary.deep, ai_view.summary·reasoning[1], perspectives V1(F22 인용)",
+      "issue": "F22(여야 사전 협의 경위)는 조선 단독(unverified)인데 요약·AI 견해·V1에서 출처 표시 없이 목적 판단 근거로 쓰였다. 같은 요약에서 오마이 단독 사실은 '(오마이뉴스 보도)'를 붙였다.",
+      "suggestion": "F22를 쓸 때 '(조선일보 보도)'를 붙이거나 미확인 상태를 밝힌다."
+    },
+    {
+      "severity": "minor",
+      "target": "F9 number_trace.note",
+      "issue": "3.3은 원 출처를 못 찾으면 어디를 찾았는지 note에 적으라고 한다. 지적 16 처리로 note가 '구형 원문은 확인하지 않았다'가 됐는데, 찾아본 곳(특검 브리핑·보도자료 등)이 없다.",
+      "suggestion": "특검 발표 자료를 찾아보고 결과(찾은 곳·못 찾은 이유)를 적는다."
+    },
+    {
+      "severity": "minor",
+      "target": "ai_view.reasoning[0]",
+      "issue": "'충분한 숙고 없음'은 원문(khan#q1 '심사숙고했다고 볼 정황이 없다', joongang@s12)이 아닌 바꿔 쓴 말을 따옴표에 넣었다(PLAYBOOK 5).",
+      "suggestion": "원문 조각을 쓰거나 따옴표를 뺀다."
+    },
+    {
+      "severity": "minor",
+      "target": "coverage_scope_note, review.findings[4].resolution(그룹 평균)",
+      "issue": "coverage_scope_note는 평판 성향 프로필이 아직 없다고 쓰지만 data/outlets(D-016)가 생겼다. 지적 4 처리의 '보수 3건·진보 3건' 평균은 통념 분류(매경 보수, 노컷 진보)를 썼는데, 현재 프로필은 매경 0, 노컷 null이다. 다시 묶어도 그룹 차이는 없다.",
+      "suggestion": "문구를 현재 프로필 기준으로 고친다."
+    }
+  ],
+  "same_standard_table": "평판(data/outlets 정치 축)·태그 수·품질 합(정확/맥락/균형/헤드라인)·헤드라인·누락 high 순. 연합(null): 0, 17(5/4/3/5), consistent, 0. 조선(+1): 0, 17(5/4/3/5), consistent, 1(F5). 중앙(+1): 0, 18(5/5/3/5), consistent, 0 — F2·F8 일부 누락, F16 누락인데 맥락 5. 경향(−1): 0, 17(5/4/3/5), consistent, 0. 노컷(null): 0, 17(5/4/3/5), consistent, 0. 매경(0): 0, 16(5/3/3/5), consistent, 1(F5). 오마이(−1): 0, 17(5/4/3/5), consistent, 0 + F5 high 1. 보수 2건 평균 17.5, 진보 2건 17.0, 중도 16, null 2건 17로 그룹 차이는 작다. 태그·강한 판정이 없어 미러 체크 대상은 없다. F5 high 누락은 보수·중도·진보에 1건씩이다. 남은 불균형은 중앙 맥락 점수(+1 쪽에 유리)와 most_distorted 지목 기준이다."
+}
