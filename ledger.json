@@ -1,0 +1,28 @@
+{
+  "b95357ff096245d5ead08568227bde52809c0dca02a996b037f8fbbf6ce8437f": {
+    "verified_at": "2026-12-05T16:39:54+09:00",
+    "drift": {},
+    "live_check_version": "3"
+  },
+  "40deaf3bcd4c119f56e1d316c59fbc64ee0cddaf13f181032c88e27801b07538": {
+    "verified_at": "2026-12-05T16:40:17+09:00",
+    "drift": {
+      "khan-8a7a98b69e": {
+        "analyzed_text_fetched_at": "2026-11-30T18:03:52+09:00",
+        "analyzed_sentences": 23,
+        "rechecked_sentences": 26,
+        "added": 3,
+        "removed": 0,
+        "rechecked_at": "2026-12-05T16:40:17+09:00",
+        "extractor_changed": false,
+        "quoted_sentences_unchanged": true
+      }
+    },
+    "live_check_version": "3"
+  },
+  "ec51d244700cdc56b4d3fdcdd17d49d5ad68383f8a70a1138ac5e26447470742": {
+    "verified_at": "2026-12-05T16:40:50+09:00",
+    "drift": {},
+    "live_check_version": "3"
+  }
+}
