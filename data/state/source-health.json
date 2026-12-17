@@ -1,10 +1,10 @@
 {
   "outlets": {
     "chosun": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 162,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 95,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -13,16 +13,19 @@
       "windows": [
         [
           "1997-02-16T22:19:30+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "joongang": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 157,
-      "last_collect_errors": [],
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 0,
+      "last_collect_errors": [
+        "https://www.joongang.co.kr/sitemap/articles/2026/20261218: robots.txt 일시 오류: 가져오기 실패(ConnectTimeout) → 보수적으로 금지(잠시 뒤 다시 확인)",
+        "https://www.joongang.co.kr/sitemap/articles/2026/20261217: robots.txt 일시 오류: 가져오기 실패(ConnectTimeout) → 보수적으로 금지(잠시 뒤 다시 확인)"
+      ],
       "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
-      "consecutive_collect_failures": 0,
+      "consecutive_collect_failures": 1,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
@@ -71,10 +74,10 @@
       ]
     },
     "donga": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 123,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 84,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -148,14 +151,18 @@
         [
           "2026-12-17T15:10:49+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T18:32:55+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "hani": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 75,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 72,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -164,15 +171,15 @@
       "windows": [
         [
           "2026-12-04T11:29:00+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "khan": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
       "last_collect_new": 50,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -238,14 +245,18 @@
         [
           "2026-12-17T13:53:02+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T20:28:04+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "hankookilbo": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 142,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 67,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -254,15 +265,15 @@
       "windows": [
         [
           "2026-12-03T00:00:00+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "kmib": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 96,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 87,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -283,15 +294,15 @@
         ],
         [
           "2026-12-16T17:30:21+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "seoul": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 122,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 77,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -300,15 +311,15 @@
       "windows": [
         [
           "2026-12-03T18:01:51+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "segye": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 66,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 58,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -386,14 +397,18 @@
         [
           "2026-12-17T15:59:49+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T21:30:00+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "munhwa": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 154,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 52,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -402,15 +417,15 @@
       "windows": [
         [
           "2026-12-04T00:02:22+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "mk": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 60,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 54,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -484,15 +499,25 @@
         [
           "2026-12-17T14:48:23+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T17:40:34+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "hankyung": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 102,
-      "last_collect_errors": [],
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 0,
+      "last_collect_errors": [
+        "https://www.hankyung.com/feed/all-news: HTTP 403",
+        "https://www.hankyung.com/feed/politics: HTTP 403",
+        "https://www.hankyung.com/feed/economy: HTTP 403",
+        "https://www.hankyung.com/feed/society: HTTP 403",
+        "https://www.hankyung.com/feed/opinion: HTTP 403"
+      ],
       "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
-      "consecutive_collect_failures": 0,
+      "consecutive_collect_failures": 1,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
@@ -561,22 +586,16 @@
       ]
     },
     "sedaily": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 0,
-      "last_collect_errors": [
-        "https://www.sedaily.com/sitemap/latestnews: HTTP 403"
-      ],
-      "last_collect_ok_at": "2026-12-17T10:00:11+09:00",
-      "consecutive_collect_failures": 1,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 6,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
+      "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
       "text_access_reason": "robots 허용, 샘플 기사 200",
       "windows": [
-        [
-          "2026-12-07T00:01:05+09:00",
-          "2026-12-07T12:46:03+09:00"
-        ],
         [
           "2026-12-08T00:00:05+09:00",
           "2026-12-08T14:21:21+09:00"
@@ -616,14 +635,18 @@
         [
           "2026-12-17T00:01:05+09:00",
           "2026-12-17T10:00:11+09:00"
+        ],
+        [
+          "2026-12-18T00:00:05+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "sbs": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 105,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 79,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -684,16 +707,18 @@
         ],
         [
           "2026-12-17T10:36:08+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "jtbc": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 83,
-      "last_collect_errors": [],
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 0,
+      "last_collect_errors": [
+        "https://news.jtbc.co.kr/sitemaps/latest-articles: robots.txt 일시 오류: 가져오기 실패(ConnectTimeout) → 보수적으로 금지(잠시 뒤 다시 확인)"
+      ],
       "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
-      "consecutive_collect_failures": 0,
+      "consecutive_collect_failures": 1,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
@@ -706,10 +731,10 @@
       ]
     },
     "ytn": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 219,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 195,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -718,15 +743,15 @@
       "windows": [
         [
           "2026-12-03T10:20:00+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "tvchosun": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 49,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 50,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -796,41 +821,39 @@
         [
           "2026-12-17T14:49:33+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T17:19:23+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "ichannela": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 0,
-      "last_collect_errors": [
-        "https://ichannela.com/sitemap/news-sitemap.do: robots.txt 일시 오류: 가져오기 실패(ConnectTimeout) → 보수적으로 금지(잠시 뒤 다시 확인)"
-      ],
-      "last_collect_ok_at": "2026-12-17T10:00:11+09:00",
-      "consecutive_collect_failures": 1,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 130,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
+      "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
       "text_access_reason": "robots 허용, 샘플 기사 200",
       "windows": [
         [
-          "2026-12-04T07:00:00+09:00",
-          "2026-12-07T12:46:03+09:00"
-        ],
-        [
           "2026-12-08T07:00:00+09:00",
           "2026-12-13T22:47:26+09:00"
         ],
         [
           "2026-12-14T07:00:00+09:00",
-          "2026-12-17T10:00:11+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "mbn": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
       "last_collect_new": 30,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -904,14 +927,18 @@
         [
           "2026-12-17T11:33:00+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T17:57:00+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "yna": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 316,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 178,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -989,14 +1016,18 @@
         [
           "2026-12-17T15:47:10+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T17:37:04+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "newsis": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 165,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 109,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1074,14 +1105,18 @@
         [
           "2026-12-17T16:02:21+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T18:18:29+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "news1": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 54,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 40,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1159,14 +1194,18 @@
         [
           "2026-12-17T16:08:31+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T19:42:59+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "ohmynews": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 26,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 19,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1232,17 +1271,19 @@
         [
           "2026-12-17T15:30:28+09:00",
           "2026-12-17T16:42:02+09:00"
+        ],
+        [
+          "2026-12-17T17:00:13+09:00",
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "pressian": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 0,
-      "last_collect_errors": [
-        "https://www.pressian.com/api/v3/site/rss/news: robots.txt 일시 오류: 가져오기 실패(ConnectTimeout) → 보수적으로 금지(잠시 뒤 다시 확인)"
-      ],
-      "last_collect_ok_at": "2026-12-17T10:00:11+09:00",
-      "consecutive_collect_failures": 1,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 25,
+      "last_collect_errors": [],
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
+      "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
       "text_access": "full",
@@ -1271,10 +1312,10 @@
       ]
     },
     "nocutnews": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 21,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 19,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1308,10 +1349,10 @@
       ]
     },
     "dailian": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 317,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 114,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1320,15 +1361,15 @@
       "windows": [
         [
           "2026-12-04T00:00:03+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "newstapa": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
       "last_collect_new": 1,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1337,15 +1378,15 @@
       "windows": [
         [
           "2026-11-18T14:10:00+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "bbc": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 7,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 5,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1354,15 +1395,15 @@
       "windows": [
         [
           "2026-11-10T12:58:39+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "nyt": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 4,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 0,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1371,15 +1412,15 @@
       "windows": [
         [
           "2026-12-02T09:50:42+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "japantimes": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 23,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 16,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1404,15 +1445,15 @@
         ],
         [
           "2026-12-16T10:35:00+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
     "guardian": {
-      "last_collect_at": "2026-12-17T16:42:02+09:00",
-      "last_collect_new": 3,
+      "last_collect_at": "2026-12-18T00:19:37+09:00",
+      "last_collect_new": 1,
       "last_collect_errors": [],
-      "last_collect_ok_at": "2026-12-17T16:42:02+09:00",
+      "last_collect_ok_at": "2026-12-18T00:19:37+09:00",
       "consecutive_collect_failures": 0,
       "doctor_at": "2026-11-30T17:31:43+09:00",
       "doctor_status": "ok",
@@ -1421,7 +1462,7 @@
       "windows": [
         [
           "2026-12-01T19:00:21+09:00",
-          "2026-12-17T16:42:02+09:00"
+          "2026-12-18T00:19:37+09:00"
         ]
       ]
     },
