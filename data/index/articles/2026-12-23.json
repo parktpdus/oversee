@@ -1,0 +1,3379 @@
+{
+  "date": "2026-12-23",
+  "cols": [
+    "id",
+    "outlet_id",
+    "published_at",
+    "title",
+    "url"
+  ],
+  "rows": [
+    [
+      "hani-b0bce2e9c0",
+      "hani",
+      "2026-12-23T00:00:00+09:00",
+      "고위공직자 56명 평균 재산 20억…강상희 전기연구원장 69억 1위",
+      "https://www.hani.co.kr/arti/area/capital/1293249.html"
+    ],
+    [
+      "hankookilbo-59ad42dcb9",
+      "hankookilbo",
+      "2026-12-23T00:00:00+09:00",
+      "[MBTI 오늘의 운세] 2026년 12월 23일",
+      "https://www.hankookilbo.com/news/article/A2026122210260005843"
+    ],
+    [
+      "hankookilbo-e0290b4891",
+      "hankookilbo",
+      "2026-12-23T00:00:00+09:00",
+      "[백운산 오늘의 운세] 2026년 12월 23일",
+      "https://www.hankookilbo.com/news/article/A2026122208580002531"
+    ],
+    [
+      "hankookilbo-ecc447c14c",
+      "hankookilbo",
+      "2026-12-23T00:00:00+09:00",
+      "히웅(हिउँ), 첫눈을 부르는 여러 가지 이름 [2030 세상보기]",
+      "https://www.hankookilbo.com/news/article/A2026122109560000046"
+    ],
+    [
+      "khan-3a7fdc7d45",
+      "khan",
+      "2026-12-23T00:00:00+09:00",
+      "김성완 대변인 9억2227만원·구윤철 전 장관 51억8927만원 신고",
+      "https://www.khan.co.kr/article/202612230000001/"
+    ],
+    [
+      "news1-1d4b6639f4",
+      "news1",
+      "2026-12-23T00:00:00+09:00",
+      "한창훈 전 인천경찰청장 재산 16억…7600만원 증가",
+      "https://www.news1.kr/local/incheon/6395509"
+    ],
+    [
+      "news1-46ff86f59e",
+      "news1",
+      "2026-12-23T00:00:00+09:00",
+      "강상희 68억·안광복 57억…12월 재산공개 재직·퇴직자 각각 1위",
+      "https://www.news1.kr/politics/pm-bai-comm/6395636"
+    ],
+    [
+      "news1-86aa152477",
+      "news1",
+      "2026-12-23T00:00:00+09:00",
+      "김성완 靑 대변인은 1주택자…재산 9억 2000만원 신고",
+      "https://www.news1.kr/politics/president/6395674"
+    ],
+    [
+      "news1-e6240ae56e",
+      "news1",
+      "2026-12-23T00:00:00+09:00",
+      "강명수 전남광주 산업경제부시장 재산 51억 2013만원",
+      "https://www.news1.kr/local/gwangju-jeonnam/6395466"
+    ],
+    [
+      "news1-f19a2c140b",
+      "news1",
+      "2026-12-23T00:00:00+09:00",
+      "김도균 강원랜드 대표이사, 재산 18억 신고",
+      "https://www.news1.kr/local/kangwon/6395759"
+    ],
+    [
+      "newsis-2dcbd112c0",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "김지원 63억 강남 꼬마빌딩, '고평가' 시각에도 결단한 이유",
+      "https://www.newsis.com/view/NISX20261221_0003917859"
+    ],
+    [
+      "newsis-2ff737a9df",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "'AI 에이전트'에 주식거래 맡겼더니…1000달러 3분의 1 토막",
+      "https://www.newsis.com/view/NISX20261222_0003918578"
+    ],
+    [
+      "newsis-45342b363b",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "구윤철 전 부총리 재산 52억…강원랜드 전 상임감사 57억",
+      "https://www.newsis.com/view/NISX20261222_0003919865"
+    ],
+    [
+      "newsis-47f2f79413",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "외국인, 왜 삼전·하이닉스 던지나…\"실적 정점 우려, 주가 과하게 빠져\"",
+      "https://www.newsis.com/view/NISX20261222_0003919377"
+    ],
+    [
+      "newsis-4af696ff15",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "정향우 기획처 기조실장 14.8억·박홍기 국민경제자문회의지원단장 5.7억 [재산공개]",
+      "https://www.newsis.com/view/NISX20261222_0003919539"
+    ],
+    [
+      "newsis-4b1cf36d06",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "\"하나님이 보내신 사람인 줄:\"…교회 권사 믿었다가 19억 피해",
+      "https://www.newsis.com/view/NISX20261221_0003917868"
+    ],
+    [
+      "newsis-4de60ae474",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "매도세 잦아든 증시…연말 수급 장세 속 순환매 주목",
+      "https://www.newsis.com/view/NISX20261222_0003918807"
+    ],
+    [
+      "newsis-6c2d2d8144",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "\"더 이상 사랑하지 않아\"…에일리·최시훈, 협의이혼 전말 공개",
+      "https://www.newsis.com/view/NISX20261222_0003920142"
+    ],
+    [
+      "newsis-79b6ab3e1a",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "\"산타랠리보다 중요한 건 내년 유동성…1월 말 FOMC·실적이 분수령\"",
+      "https://www.newsis.com/view/NISX20261222_0003918765"
+    ],
+    [
+      "newsis-97654b7714",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "이혼하자니 9억 아파트 시누이에게 '증여'한 남편…아내 몫은 없을까",
+      "https://www.newsis.com/view/NISX20261222_0003919006"
+    ],
+    [
+      "newsis-9e795ad948",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "강원권 아침 영하 5도 안팎…전국 추위 이어져[오늘날씨]",
+      "https://www.newsis.com/view/NISX20261222_0003920186"
+    ],
+    [
+      "newsis-a7e43ed084",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "[녹유 오늘의 운세] 90년생 경험의 차이 어깨 넘어 배워요",
+      "https://www.newsis.com/view/NISX20261221_0003917912"
+    ],
+    [
+      "newsis-b3ebe77ae6",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "\"치 떨며 팔려다 배당금 보고 마음 바꿔\"…삼전닉스 '버티기' 조언",
+      "https://www.newsis.com/view/NISX20261222_0003919376"
+    ],
+    [
+      "newsis-cb66397f50",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "구성환, 영화 촬영 중 아침부터 관리…다이어트 식단은",
+      "https://www.newsis.com/view/NISX20261222_0003919096"
+    ],
+    [
+      "newsis-ce3ba715d5",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "\"현대차 급등·섹터 순환매 확산…1월 연준 태도 변화 주목해야\"",
+      "https://www.newsis.com/view/NISX20261222_0003918629"
+    ],
+    [
+      "newsis-eb868d15a4",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "김준호, 7년 만에 KBS 예능 복귀…\"방송정지 된 줄 알았다\"",
+      "https://www.newsis.com/view/NISX20261222_0003920152"
+    ],
+    [
+      "newsis-f05ff87e74",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "靑 김성완 대변인 9.2억…박선아 전 국정기록비서관 18.7억[재산공개]",
+      "https://www.newsis.com/view/NISX20261222_0003919619"
+    ],
+    [
+      "newsis-f298a441d0",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "고소영, 사우나서 겪은 황당 일화…\"엉덩이 때리는 사람 있어\"",
+      "https://www.newsis.com/view/NISX20261222_0003920120"
+    ],
+    [
+      "newsis-f86955ea68",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "'냉부해' 샘킴, 합정동 건물주 되나…50억원대 매입 추정",
+      "https://www.newsis.com/view/NISX20261222_0003920012"
+    ],
+    [
+      "newsis-fab27455c0",
+      "newsis",
+      "2026-12-23T00:00:00+09:00",
+      "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은",
+      "https://www.newsis.com/view/NISX20261222_0003919375"
+    ],
+    [
+      "yna-953cb6c159",
+      "yna",
+      "2026-12-23T00:00:00+09:00",
+      "고위공직자 56명 재산공개…강상희 전기연구원장 '69억' 1위",
+      "https://www.yna.co.kr/view/AKR20261222146700001"
+    ],
+    [
+      "yna-47a6a916c0",
+      "yna",
+      "2026-12-23T00:00:01+09:00",
+      "[재산공개] 강명수 전남광주시 산업경제부시장 51억2천만원 신고",
+      "https://www.yna.co.kr/view/AKR20261222122100054"
+    ],
+    [
+      "yna-7f298bf1b2",
+      "yna",
+      "2026-12-23T00:00:01+09:00",
+      "[재산공개] 박승흡 근로복지공단 이사장 7억5천만원 신고",
+      "https://www.yna.co.kr/view/AKR20261222150100530"
+    ],
+    [
+      "yna-a59d005131",
+      "yna",
+      "2026-12-23T00:00:01+09:00",
+      "[재산공개] 이재오 前민주화운동기념사업회 이사장 18억8천만원",
+      "https://www.yna.co.kr/view/AKR20261222133000530"
+    ],
+    [
+      "dailian-690490bba7",
+      "dailian",
+      "2026-12-23T00:00:24+09:00",
+      "中 연구진, 美 AI로 암호 해독 돌파구 찾았다…글로벌 안보 비상",
+      "https://www.dailian.co.kr/news/view/1730619/%E4%B8%AD-%EC%97%B0%EA%B5%AC%EC%A7%84-%E7%BE%8E-AI%EB%A1%9C-%EC%95%94%ED%98%B8-%ED%95%B4%EB%8F%85-%EB%8F%8C%ED%8C%8C-2026"
+    ],
+    [
+      "hankyung-bddb17e461",
+      "hankyung",
+      "2026-12-23T00:00:45+09:00",
+      "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+      "https://www.hankyung.com/article/2026122265067"
+    ],
+    [
+      "joongang-05a5f328a9",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "말기 환자도 ‘연명의료 중단’ 추진…존엄한 마무리, 대상 늘린다",
+      "https://www.joongang.co.kr/article/25489965"
+    ],
+    [
+      "joongang-171dff8282",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "“스님이 무슨 보드냐고? 눈밭이 내 법당이지요”",
+      "https://www.joongang.co.kr/article/25489968"
+    ],
+    [
+      "joongang-8c0b13edd0",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "체감온도 -18도…성탄절 북극한파",
+      "https://www.joongang.co.kr/article/25489953"
+    ],
+    [
+      "joongang-a206e7ee2d",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "[한 컷] 꼬리에 꼬리를 물고",
+      "https://www.joongang.co.kr/article/25489967"
+    ],
+    [
+      "joongang-bbe484124a",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "[사랑방] 김영찬 골프존그룹 회장",
+      "https://www.joongang.co.kr/article/25489964"
+    ],
+    [
+      "joongang-c83af3bac4",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "[사랑방] 고려대 신임 총장에 유병현 교수",
+      "https://www.joongang.co.kr/article/25489960"
+    ],
+    [
+      "joongang-cad05c3d85",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "[오늘의 날씨] 12월 23일",
+      "https://www.joongang.co.kr/article/25489961"
+    ],
+    [
+      "joongang-cf8b7494ef",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "밑창이 카우보이 부츠 같네…신개념 러닝화 속속 등장",
+      "https://www.joongang.co.kr/article/25489954"
+    ],
+    [
+      "joongang-d2a452b71e",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "데이터 학습·현장 실증·안전 확보·거점 구축으로 로봇 상용화 진일보",
+      "https://www.joongang.co.kr/article/25489955"
+    ],
+    [
+      "joongang-dc154ebdad",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "이강인, 축구협회 선정 올해의 선수 2연패",
+      "https://www.joongang.co.kr/article/25489969"
+    ],
+    [
+      "joongang-ddb5e03a21",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "[사랑방] 관훈클럽 신임 총무에 김대영",
+      "https://www.joongang.co.kr/article/25489966"
+    ],
+    [
+      "joongang-e5428a640c",
+      "joongang",
+      "2026-12-23T00:01:00+09:00",
+      "“반도체 호황, 내년까지 간다”…한국 경제 성장률 3.9% 전망",
+      "https://www.joongang.co.kr/article/25489971"
+    ],
+    [
+      "joongang-0bbcd3f368",
+      "joongang",
+      "2026-12-23T00:01:01+09:00",
+      "AI 가수 ‘머무르’ 음원수익 길 열렸다",
+      "https://www.joongang.co.kr/article/25489957"
+    ],
+    [
+      "joongang-1f09c79675",
+      "joongang",
+      "2026-12-23T00:01:01+09:00",
+      "다가오는 새해, 운명처럼 마주칠 베토벤",
+      "https://www.joongang.co.kr/article/25489958"
+    ],
+    [
+      "joongang-4506617912",
+      "joongang",
+      "2026-12-23T00:01:01+09:00",
+      "홍창기 이어 박동원, 주전들 떠난 빈자리…LG, 무엇으로 메우나",
+      "https://www.joongang.co.kr/article/25489956"
+    ],
+    [
+      "joongang-54671a52e0",
+      "joongang",
+      "2026-12-23T00:01:01+09:00",
+      "양털 저고리부터 양꼬치까지…양과 맞이하는 정미년 양띠해",
+      "https://www.joongang.co.kr/article/25489962"
+    ],
+    [
+      "joongang-d9060c8b46",
+      "joongang",
+      "2026-12-23T00:01:01+09:00",
+      "[Biz & Now] 넥슨코리아, 강대현·이승면 공동대표로",
+      "https://www.joongang.co.kr/article/25489963"
+    ],
+    [
+      "joongang-ded4d995a5",
+      "joongang",
+      "2026-12-23T00:01:08+09:00",
+      "“집 통째로 흔들려”…충남 서천 동쪽서 규모 3.6 지진 발생",
+      "https://www.joongang.co.kr/article/25489972"
+    ],
+    [
+      "dailian-b25c50ef8f",
+      "dailian",
+      "2026-12-23T00:01:11+09:00",
+      "유품 정리 중 발견한 25년 된 포켓몬 카드...경매서 상자당 얼마?",
+      "https://www.dailian.co.kr/news/view/1730680/%EC%9C%A0%ED%92%88-%EC%A0%95%EB%A6%AC-%EC%A4%91-%EB%B0%9C%EA%B2%AC%ED%95%9C-25%EB%85%84-%EB%90%9C-%ED%8F%AC%EC%BC%93-2026"
+    ],
+    [
+      "yna-26cc6211cb",
+      "yna",
+      "2026-12-23T00:01:28+09:00",
+      "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
+      "https://www.yna.co.kr/view/AKR20261223000300009"
+    ],
+    [
+      "segye-9169f80ef9",
+      "segye",
+      "2026-12-23T00:01:29+09:00",
+      "‘아듀’",
+      "https://www.segye.com/newsView/20261222514571"
+    ],
+    [
+      "segye-ba4905e346",
+      "segye",
+      "2026-12-23T00:01:33+09:00",
+      "‘종운’",
+      "https://www.segye.com/newsView/20261222514572"
+    ],
+    [
+      "segye-0abd9e6f14",
+      "segye",
+      "2026-12-23T00:01:34+09:00",
+      "GS칼텍스전 6연패 끊어내고 함박웃음 지은 도로공사 김영래 감독 “마음 고생 털어낸 소휘야, 오늘만큼만 해줘” [장충 승장 인터뷰]",
+      "https://www.segye.com/newsView/20261222519597"
+    ],
+    [
+      "jtbc-b6acb3f280",
+      "jtbc",
+      "2026-12-23T00:01:35+09:00",
+      "[속보] 기상청 \"충남 서천 동쪽서 규모 3.6 지진 발생\"",
+      "https://news.jtbc.co.kr/article/NB12334364"
+    ],
+    [
+      "sbs-0bcb975b90",
+      "sbs",
+      "2026-12-23T00:01:40+09:00",
+      "젤렌스키, 주미대사 사임 넉 달 만에 후임 지명…관계 정상화 임무",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905528&plink=RSSLINK"
+    ],
+    [
+      "newsis-b8de4d566c",
+      "newsis",
+      "2026-12-23T00:01:45+09:00",
+      "[속보]충남 서천군 동쪽 9㎞ 지역서 규모 4.2 지진",
+      "https://www.newsis.com/view/NISX20261223_0003920194"
+    ],
+    [
+      "hani-eae389eb26",
+      "hani",
+      "2026-12-23T00:02:00+09:00",
+      "서강대, ‘대법원장 탄핵 규탄’ 결의안 통과…91% 찬성",
+      "https://www.hani.co.kr/arti/society/society_general/1293250.html"
+    ],
+    [
+      "joongang-024987555f",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "김정관 “석유 최고가격제 곧 끝낼 것…휘발유·경유 간 시점은 달라야”",
+      "https://www.joongang.co.kr/article/25489984"
+    ],
+    [
+      "joongang-0ead810b5b",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "신용 700점대 14%, 900점대는 15%…8개월째 뒤틀린 카드론 금리",
+      "https://www.joongang.co.kr/article/25489987"
+    ],
+    [
+      "joongang-18f99b1697",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "SK온, 현대글로비스와 미 배터리 공략",
+      "https://www.joongang.co.kr/article/25489985"
+    ],
+    [
+      "joongang-190ac8a2e1",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "[Biz & Now] KB금융, 오픈AI와 ‘AI 전환’방안 논의",
+      "https://www.joongang.co.kr/article/25489978"
+    ],
+    [
+      "joongang-2ad0d20f8f",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "[김홍준의 뉴스터치] 민주주의의 성장통",
+      "https://www.joongang.co.kr/article/25489975"
+    ],
+    [
+      "joongang-4be65c206f",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "대한통운 “글로벌 강자 도약” 3년 승부수",
+      "https://www.joongang.co.kr/article/25489986"
+    ],
+    [
+      "joongang-6b2dd37a3d",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "신제품 살 이유 만들라…삼성의 화두 ‘스며든 AI’",
+      "https://www.joongang.co.kr/article/25489988"
+    ],
+    [
+      "joongang-6f5e6f69bc",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "‘깜깜이’ 산후조리원 요금, 서비스별로 알려야",
+      "https://www.joongang.co.kr/article/25489976"
+    ],
+    [
+      "joongang-88efc11315",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "고액·상습 체납자 1.1만명 공개…이범학·스트레일리도 있었다",
+      "https://www.joongang.co.kr/article/25489983"
+    ],
+    [
+      "joongang-bcfde8259d",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "해양방산 시장 문 열어라…‘함’ 파는 K조선",
+      "https://www.joongang.co.kr/article/25489982"
+    ],
+    [
+      "joongang-e956504f20",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "삼성전자 성과급, 격차 8배까지 났다",
+      "https://www.joongang.co.kr/article/25489974"
+    ],
+    [
+      "joongang-f383e9a320",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "빅테크들, 최신 AI 사용 문턱 높인다",
+      "https://www.joongang.co.kr/article/25489979"
+    ],
+    [
+      "joongang-f3a0d4f33a",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "‘80% 폭락’ 레버리지 ETF, 투자자 동의 없이 퇴출되나",
+      "https://www.joongang.co.kr/article/25489977"
+    ],
+    [
+      "joongang-f914ca5457",
+      "joongang",
+      "2026-12-23T00:02:00+09:00",
+      "[Biz & Now] 셀트리온 4중 작용 비만치료제 가속도",
+      "https://www.joongang.co.kr/article/25489973"
+    ],
+    [
+      "segye-8eaf3b7470",
+      "segye",
+      "2026-12-23T00:02:04+09:00",
+      "‘투표록 사후 수정’ 중앙선관위 간부 구속…직원 2명 영장 기각",
+      "https://www.segye.com/newsView/20261222520211"
+    ],
+    [
+      "sedaily-47c38439a7",
+      "sedaily",
+      "2026-12-23T00:02:05+09:00",
+      "[사설] 민생에 50조 투입…개혁 없이 양극화 해소 가능한가",
+      "https://www.sedaily.com/article/20129916"
+    ],
+    [
+      "sedaily-8afb042401",
+      "sedaily",
+      "2026-12-23T00:02:05+09:00",
+      "[사설] 대법원장 탄핵도 모자라 헌재 구성까지 입맛대로 바꾸겠다니",
+      "https://www.sedaily.com/article/20129901"
+    ],
+    [
+      "sedaily-ed4e9dccb7",
+      "sedaily",
+      "2026-12-23T00:02:05+09:00",
+      "[사설] 美 대중 반도체 수출 통제 강화…호남 팹 서둘러 초격차 지켜야",
+      "https://www.sedaily.com/article/20129904"
+    ],
+    [
+      "mk-34c248a45f",
+      "mk",
+      "2026-12-23T00:02:15+09:00",
+      "[속보] 서울대·서강대도 대법원장 탄핵소추 규탄 결의…이대·경희대도 가세",
+      "https://www.mk.co.kr/news/society/12240807"
+    ],
+    [
+      "news1-56ee5deb8b",
+      "news1",
+      "2026-12-23T00:02:58+09:00",
+      "[속보] 서울대 학생총회 '조희대 대법원장 탄핵소추 규탄 결의안' 가결",
+      "https://www.news1.kr/society/incident-accident/6395771"
+    ],
+    [
+      "joongang-03c8b8f860",
+      "joongang",
+      "2026-12-23T00:03:01+09:00",
+      "중국 간 루이·후이바오 일주일…“식욕 되찾고 적응 중”",
+      "https://www.joongang.co.kr/article/25489990"
+    ],
+    [
+      "yna-96a6fe882e",
+      "yna",
+      "2026-12-23T00:03:02+09:00",
+      "[속보] 기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
+      "https://www.yna.co.kr/view/AKR20261223000400530"
+    ],
+    [
+      "yna-ff66eef1fa",
+      "yna",
+      "2026-12-23T00:03:46+09:00",
+      "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.yna.co.kr/view/AKR20261223000700004"
+    ],
+    [
+      "munhwa-7e0b4d1607",
+      "munhwa",
+      "2026-12-23T00:04:07+09:00",
+      "[속보]서강대, ‘조희대 탄핵 규탄’ 가결…찬성 91%",
+      "https://www.munhwa.com/article/11640603"
+    ],
+    [
+      "news1-33146b26fd",
+      "news1",
+      "2026-12-23T00:04:16+09:00",
+      "[속보] 이화여대 학생총회 소집 5시간 만에 개회…'조희대 탄핵' 논의",
+      "https://www.news1.kr/society/incident-accident/6395780"
+    ],
+    [
+      "newsis-4159780432",
+      "newsis",
+      "2026-12-23T00:04:52+09:00",
+      "[속보]서울대 학생총회, '曺탄핵 규탄' 결의안 가결…찬성률 96%",
+      "https://www.newsis.com/view/NISX20261222_0003920181"
+    ],
+    [
+      "joongang-86cbd6be64",
+      "joongang",
+      "2026-12-23T00:05:00+09:00",
+      "[한병화의 마켓 나우] 2027년 배터리 투자, 상처 넘어 희망을 본다",
+      "https://www.joongang.co.kr/article/25489991"
+    ],
+    [
+      "khan-f75eaf0351",
+      "khan",
+      "2026-12-23T00:05:00+09:00",
+      "[속보] 서울대 학생총회, ‘조희대 탄핵 규탄’ 가결···찬성률 95.8%",
+      "https://www.khan.co.kr/article/202612230005001/"
+    ],
+    [
+      "newsis-65192178ef",
+      "newsis",
+      "2026-12-23T00:05:00+09:00",
+      "김지민 \"여자의 '여'자도 못 들어봐…김종국 정체성 의심한 적 있어\"",
+      "https://www.newsis.com/view/NISX20261222_0003920175"
+    ],
+    [
+      "ytn-5a8efb93a9",
+      "ytn",
+      "2026-12-23T00:05:00+09:00",
+      "[속보] 서강대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.ytn.co.kr/_ln/0103_202612230005135748"
+    ],
+    [
+      "sedaily-9b050bca11",
+      "sedaily",
+      "2026-12-23T00:05:05+09:00",
+      "‘불륜설·이혼’ 양홍원, 팔로워 5만 급감에 분노…“너네가 뭘 안다고 날 떠나”",
+      "https://www.sedaily.com/article/20129810"
+    ],
+    [
+      "joongang-24308817a9",
+      "joongang",
+      "2026-12-23T00:05:19+09:00",
+      "서울대 학생총회서 ‘曺 탄핵 규탄’ 결의안 가결…찬성률 95.9%",
+      "https://www.joongang.co.kr/article/25489992"
+    ],
+    [
+      "dailian-7277cee6eb",
+      "dailian",
+      "2026-12-23T00:05:35+09:00",
+      "[속보] 서울대 학생총회, '대법원장 탄핵소추 규탄' 결의안 가결",
+      "https://www.dailian.co.kr/news/view/1730787/%EC%86%8D%EB%B3%B4-%EC%84%9C%EC%9A%B8%EB%8C%80-%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C-%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5-%ED%83%84%ED%95%B5%EC%86%8C-2026"
+    ],
+    [
+      "ohmynews-cb2eb9c514",
+      "ohmynews",
+      "2026-12-23T00:05:49+09:00",
+      "추미애가 제안한 지방재정 혁신, 민주당 경기도당 TF 출범으로 본격화",
+      "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296580"
+    ],
+    [
+      "chosun-f85c5bdb13",
+      "chosun",
+      "2026-12-23T00:05:55+09:00",
+      "서울대 ‘曺 탄핵 규탄’ 결의... “여기, 우리가 박종철이다”",
+      "https://www.chosun.com/national/national_general/2026/12/23/TVKDEUEBJJAEJMHDRLIGD2PG74/"
+    ],
+    [
+      "joongang-dae256096a",
+      "joongang",
+      "2026-12-23T00:06:00+09:00",
+      "[최훈의 심리만화경] 거짓말이 필요 없는 세상",
+      "https://www.joongang.co.kr/article/25489993"
+    ],
+    [
+      "sedaily-48c879640d",
+      "sedaily",
+      "2026-12-23T00:06:08+09:00",
+      "[속보] 서울대에서도 ‘曺탄핵규탄’ 결의안 가결…찬성 95.9%",
+      "https://www.sedaily.com/article/20129991"
+    ],
+    [
+      "ytn-738046983e",
+      "ytn",
+      "2026-12-23T00:07:00+09:00",
+      "[속보] 충남 서천에 규모 3.6 지진...피해 발생 우려",
+      "https://www.ytn.co.kr/_ln/0115_202612230007044363"
+    ],
+    [
+      "ytn-a3c2bf760c",
+      "ytn",
+      "2026-12-23T00:07:00+09:00",
+      "후티 \"사우디 리야드 아람코·지잔항 등 3곳 타격\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230007279814"
+    ],
+    [
+      "ytn-e3e664b1b8",
+      "ytn",
+      "2026-12-23T00:07:00+09:00",
+      "[속보] 서울대 학생총회, '대법원장 탄핵 소추 규탄 결의' 안건 가결",
+      "https://www.ytn.co.kr/_ln/0103_202612230007553573"
+    ],
+    [
+      "mk-e6c2c40de1",
+      "mk",
+      "2026-12-23T00:07:06+09:00",
+      "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.mk.co.kr/news/society/12240808"
+    ],
+    [
+      "newsis-e6ace42175",
+      "newsis",
+      "2026-12-23T00:07:19+09:00",
+      "[속보]기상청, 충남 서천 지진 규모 4.2→3.6 하향",
+      "https://www.newsis.com/view/NISX20261223_0003920195"
+    ],
+    [
+      "joongang-3a7c37fa0e",
+      "joongang",
+      "2026-12-23T00:08:00+09:00",
+      "[이은주의 문화노트] 우리가 아직 다 읽지 못한 예술가 이성자",
+      "https://www.joongang.co.kr/article/25489994"
+    ],
+    [
+      "ytn-16bd825fda",
+      "ytn",
+      "2026-12-23T00:08:00+09:00",
+      "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 표결",
+      "https://www.ytn.co.kr/_ln/0103_202612230008233994"
+    ],
+    [
+      "joongang-947a323115",
+      "joongang",
+      "2026-12-23T00:08:10+09:00",
+      "일자리 239만개, 그중 공공 150만개, 그중 노인 130만개",
+      "https://www.joongang.co.kr/article/25489995"
+    ],
+    [
+      "news1-27dbd95afe",
+      "news1",
+      "2026-12-23T00:08:25+09:00",
+      "유로화, 올해 달러 대비 9% 하락…2015년 이후 최대 낙폭 전망",
+      "https://www.news1.kr/world/europe/6395782"
+    ],
+    [
+      "news1-b214f64cad",
+      "news1",
+      "2026-12-23T00:08:31+09:00",
+      "[속보] 기상청 \"충남 서천서 규모 3.6 지진\"",
+      "https://www.news1.kr/local/daejeon-chungnam/6395783"
+    ],
+    [
+      "mk-183afd5e94",
+      "mk",
+      "2026-12-23T00:09:26+09:00",
+      "[속보] 기상청 “충남 서천 동쪽 지진 규모 3.6으로 하향조정”",
+      "https://www.mk.co.kr/news/society/12240809"
+    ],
+    [
+      "hankyung-91620687fc",
+      "hankyung",
+      "2026-12-23T00:09:54+09:00",
+      "[속보] 기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
+      "https://www.hankyung.com/article/2026122365137"
+    ],
+    [
+      "chosun-f45cc3899d",
+      "chosun",
+      "2026-12-23T00:10:00+09:00",
+      "[사설] “탄핵 반대 하나로 뭉치라” 張대표 리더십의 마지막 활로",
+      "https://www.chosun.com/opinion/editorial/2026/12/23/IJZUBJZ7HBGPXCCCASYUP5U3IQ/"
+    ],
+    [
+      "hankookilbo-02ac5361f6",
+      "hankookilbo",
+      "2026-12-23T00:10:00+09:00",
+      "[사설] 편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
+      "https://www.hankookilbo.com/news/article/A2026122215530003333"
+    ],
+    [
+      "hankookilbo-3fdb3b360f",
+      "hankookilbo",
+      "2026-12-23T00:10:00+09:00",
+      "[사설] 연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+      "https://www.hankookilbo.com/news/article/A2026122215580000652"
+    ],
+    [
+      "hankookilbo-fc7f363b5a",
+      "hankookilbo",
+      "2026-12-23T00:10:00+09:00",
+      "[사설] 與, 대학가와 대화하겠다면 탄핵 철회도 열어 놓는 게 정도",
+      "https://www.hankookilbo.com/news/article/A2026122216150004091"
+    ],
+    [
+      "segye-53a6589c4d",
+      "segye",
+      "2026-12-23T00:10:00+09:00",
+      "구윤철 전 부총리 재산 52억원…강명수 전남광주 부시장 51억원",
+      "https://www.segye.com/newsView/20261222518857"
+    ],
+    [
+      "sedaily-17823394ac",
+      "sedaily",
+      "2026-12-23T00:10:05+09:00",
+      "구혜선, ‘볼 빵빵’ 달라진 얼굴에 성형설까지…“밥 많이 먹어서 살 쪘다”",
+      "https://www.sedaily.com/article/20129811"
+    ],
+    [
+      "joongang-547c4a8bdd",
+      "joongang",
+      "2026-12-23T00:11:00+09:00",
+      "[문태준의 마음 읽기] 나는 나를 편하게 해주는 사람이 좋다",
+      "https://www.joongang.co.kr/article/25489996"
+    ],
+    [
+      "hankyung-c8f83db493",
+      "hankyung",
+      "2026-12-23T00:11:18+09:00",
+      "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.hankyung.com/article/2026122365147"
+    ],
+    [
+      "joongang-5cd7097f42",
+      "joongang",
+      "2026-12-23T00:12:00+09:00",
+      "[장석광의 세계는 첩보 전쟁] 외교 실패 부담 클 때 은밀한 정보 채널이 뜬다",
+      "https://www.joongang.co.kr/article/25489997"
+    ],
+    [
+      "news1-5c6f8670c2",
+      "news1",
+      "2026-12-23T00:12:22+09:00",
+      "'尹 퇴진' 외쳤던 서울대, 2년 만에 학생총회서 '조희대 탄핵 규탄' 가결",
+      "https://www.news1.kr/society/incident-accident/6395774"
+    ],
+    [
+      "sbs-3f4a96274d",
+      "sbs",
+      "2026-12-23T00:12:56+09:00",
+      "후티 반군 \"사우디 아람코, 가스 플랜트, 항구 등 타격\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905550&plink=RSSLINK"
+    ],
+    [
+      "yna-df5691149a",
+      "yna",
+      "2026-12-23T00:12:59+09:00",
+      "EU냐 유라시아연합이냐…러시아, 아르메니아에 양자택일 압박",
+      "https://www.yna.co.kr/view/AKR20261223000900108"
+    ],
+    [
+      "chosun-cdaa2e0c67",
+      "chosun",
+      "2026-12-23T00:13:04+09:00",
+      "단국대·이화여대·경희대도 학생총회 개회... 대법원장 탄핵 규탄 논의",
+      "https://www.chosun.com/national/national_general/2026/12/23/SU4XHJ56GVFP3GCO7NEFT6QMBI/"
+    ],
+    [
+      "joongang-d55cf1aabc",
+      "joongang",
+      "2026-12-23T00:14:00+09:00",
+      "[문병주의 시선] 문형배의 ‘만장일치’와 대법원장 탄핵심판",
+      "https://www.joongang.co.kr/article/25489998"
+    ],
+    [
+      "yna-36b8164e3b",
+      "yna",
+      "2026-12-23T00:14:46+09:00",
+      "단국대 죽전·천안 공동 학생총회, 소집 7시간여 만에 개의",
+      "https://www.yna.co.kr/view/AKR20261223000800061"
+    ],
+    [
+      "news1-5223a326a1",
+      "news1",
+      "2026-12-23T00:14:55+09:00",
+      "충남 서천 동쪽 9㎞ 지역서 규모 3.6 지진 발생(상보)",
+      "https://www.news1.kr/local/daejeon-chungnam/6395785"
+    ],
+    [
+      "sedaily-1d1f71e465",
+      "sedaily",
+      "2026-12-23T00:15:34+09:00",
+      "[속보] 경희대도 ‘曺탄핵 규탄’ 학생총회 성사…5시간 만에 정족수 1953명 성원",
+      "https://www.sedaily.com/article/20129992"
+    ],
+    [
+      "news1-55f3e5e8a1",
+      "news1",
+      "2026-12-23T00:15:53+09:00",
+      "경기도의회, 본예산 처리 또 무산…원포인트 임시회도 자정 넘겨",
+      "https://www.news1.kr/local/gyeonggi/6395784"
+    ],
+    [
+      "joongang-03ce12b758",
+      "joongang",
+      "2026-12-23T00:15:58+09:00",
+      "“현 정부 경제는 돈 푸는 것뿐, 물가 다 올라 서민 죽어나”",
+      "https://www.joongang.co.kr/article/25490000"
+    ],
+    [
+      "news1-26897a8a35",
+      "news1",
+      "2026-12-23T00:15:59+09:00",
+      "[속보] 경희대, 조희대 탄핵소추 규탄 학생총회 정족수 충족…개의 예정",
+      "https://www.news1.kr/society/incident-accident/6395786"
+    ],
+    [
+      "joongang-4acccd8a7f",
+      "joongang",
+      "2026-12-23T00:16:00+09:00",
+      "“조희대, 대통령 뜻따라 움직이지 않으니 고초 겪어”[장세정의 세상을 묻다]",
+      "https://www.joongang.co.kr/article/25489999"
+    ],
+    [
+      "ohmynews-4ca1653ca7",
+      "ohmynews",
+      "2026-12-23T00:16:34+09:00",
+      "치열한 찬반격론 끝에, 서울대도 '조희대 탄핵 규탄' 결의",
+      "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296579"
+    ],
+    [
+      "news1-f78986d0c0",
+      "news1",
+      "2026-12-23T00:16:36+09:00",
+      "美 차기 상원 군사위원장, 헤그세스 내달 12일 소환…이란전쟁 증언",
+      "https://www.news1.kr/world/usa-canada/6395787"
+    ],
+    [
+      "newsis-23ff094920",
+      "newsis",
+      "2026-12-23T00:16:40+09:00",
+      "경희대 학생총회 4시간40분 넘도록 개회 못 해…정족수 미달",
+      "https://www.newsis.com/view/NISX20261222_0003920191"
+    ],
+    [
+      "munhwa-417a146bfc",
+      "munhwa",
+      "2026-12-23T00:16:56+09:00",
+      "[속보]서울대, 서강대 ‘조희대 탄핵규탄’ 가결…찬성 95.8%·91.0%",
+      "https://www.munhwa.com/article/11640604"
+    ],
+    [
+      "joongang-823537fdde",
+      "joongang",
+      "2026-12-23T00:16:58+09:00",
+      "보수 원로들 “국힘 분열 끝내라” 장동혁 “어디까지 연대해야 하나”",
+      "https://www.joongang.co.kr/article/25490001"
+    ],
+    [
+      "joongang-7d59590d6a",
+      "joongang",
+      "2026-12-23T00:18:00+09:00",
+      "[신성식의 시시각각] 정신건강 적색 경보",
+      "https://www.joongang.co.kr/article/25490002"
+    ],
+    [
+      "hankyung-d3bef575c9",
+      "hankyung",
+      "2026-12-23T00:18:11+09:00",
+      "미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영의 개장전 요것만]",
+      "https://www.hankyung.com/article/202612236515i"
+    ],
+    [
+      "joongang-5bf7802a50",
+      "joongang",
+      "2026-12-23T00:18:40+09:00",
+      "이 대통령 “전월세 씨 안 말라, 되레 는다…가격은 별도 문제”",
+      "https://www.joongang.co.kr/article/25490003"
+    ],
+    [
+      "yna-b0d6809784",
+      "yna",
+      "2026-12-23T00:18:50+09:00",
+      "젤렌스키 \"트럼프와 통화…요격미사일 조만간 도착 예상\"(종합)",
+      "https://www.yna.co.kr/view/AKR20261222176351109"
+    ],
+    [
+      "news1-09423456ac",
+      "news1",
+      "2026-12-23T00:19:24+09:00",
+      "이화여대 학생총회 소집 5시간 만에 개회…'조희대 탄핵' 입장 논의",
+      "https://www.news1.kr/society/incident-accident/6395788"
+    ],
+    [
+      "sedaily-8672fb8fc2",
+      "sedaily",
+      "2026-12-23T00:19:36+09:00",
+      "[르포] 동짓날 밤 지킨 대학생들…한파에도 울려 퍼진 ‘자주경희’",
+      "https://www.sedaily.com/article/20129993"
+    ],
+    [
+      "joongang-f09e13d278",
+      "joongang",
+      "2026-12-23T00:19:43+09:00",
+      "대법관 증인대 세운다는 여당…조희대 측 “그 자체로 위헌”",
+      "https://www.joongang.co.kr/article/25490004"
+    ],
+    [
+      "joongang-1de001db61",
+      "joongang",
+      "2026-12-23T00:20:00+09:00",
+      "[중앙시평] 대신할 수 없는 시행착오",
+      "https://www.joongang.co.kr/article/25490005"
+    ],
+    [
+      "joongang-6008fde4f6",
+      "joongang",
+      "2026-12-23T00:21:11+09:00",
+      "해외 판례도 뒤진 국회입법조사처…“조작기소 특검법, 유사사례 드물다”",
+      "https://www.joongang.co.kr/article/25490006"
+    ],
+    [
+      "joongang-c73d23983b",
+      "joongang",
+      "2026-12-23T00:21:42+09:00",
+      "86세대 민주화 외친 광장서…서울대생 ‘임을 위한 행진곡’ 불렀다",
+      "https://www.joongang.co.kr/article/25490007"
+    ],
+    [
+      "joongang-4b68cd52bf",
+      "joongang",
+      "2026-12-23T00:22:00+09:00",
+      "[사설] 청년 일자리 근본 대책 없는 내년 경제정책 방향",
+      "https://www.joongang.co.kr/article/25490009"
+    ],
+    [
+      "joongang-6eda058838",
+      "joongang",
+      "2026-12-23T00:22:05+09:00",
+      "김병주 MBK 회장 기소되나…이정현 “사건심의위 존중하라”",
+      "https://www.joongang.co.kr/article/25490008"
+    ],
+    [
+      "news1-5d81fa928e",
+      "news1",
+      "2026-12-23T00:22:47+09:00",
+      "경희대 학생총회 2년 만에 개의…'조희대 탄핵소추 규탄' 논의",
+      "https://www.news1.kr/society/incident-accident/6395789"
+    ],
+    [
+      "hani-97349abe17",
+      "hani",
+      "2026-12-23T00:23:00+09:00",
+      "서울대도 ‘대법원장 탄핵 규탄’ 결의안 통과…이대 등도 밤새 논의중",
+      "https://www.hani.co.kr/arti/society/society_general/1293251.html"
+    ],
+    [
+      "newsis-90560186b9",
+      "newsis",
+      "2026-12-23T00:23:14+09:00",
+      "[속보]경희대 학생총회 개의…2016명 참석해 정족수 충족",
+      "https://www.newsis.com/view/NISX20261222_0003919764"
+    ],
+    [
+      "joongang-5f2d11fcf1",
+      "joongang",
+      "2026-12-23T00:23:37+09:00",
+      "“중국 추격 늦출 수 있지만, K반도체 설 자리 좁아질 수도”",
+      "https://www.joongang.co.kr/article/25490010"
+    ],
+    [
+      "joongang-1c1d3ddafe",
+      "joongang",
+      "2026-12-23T00:24:00+09:00",
+      "[사설] 폭주 여당 견제 못 하고 ‘흙탕물 싸움’, 이러고도 제1 야당인가",
+      "https://www.joongang.co.kr/article/25490012"
+    ],
+    [
+      "joongang-eadf3aa54d",
+      "joongang",
+      "2026-12-23T00:24:01+09:00",
+      "탄핵 규탄한 서울대, 86세대 비판하며 86 상징곡 불렀다",
+      "https://www.joongang.co.kr/article/25490011"
+    ],
+    [
+      "segye-23b4a1dc6c",
+      "segye",
+      "2026-12-23T00:24:17+09:00",
+      "“2026년은 나의 해”…입이 귀에 걸린 김기동, K리그 이어 KFA까지 ‘감독상 2관왕’",
+      "https://www.segye.com/newsView/20261223500234"
+    ],
+    [
+      "yna-d1b6f3d6ba",
+      "yna",
+      "2026-12-23T00:24:21+09:00",
+      "서울대·서강대 학생총회서 曺탄핵소추 규탄 결의안 가결(종합)",
+      "https://www.yna.co.kr/view/AKR20261222181551004"
+    ],
+    [
+      "hankyung-5106283255",
+      "hankyung",
+      "2026-12-23T00:24:37+09:00",
+      "\"위험한 AI출시 막아야\"…빅테크가 먼저 AI규제 요구하고 나섰다",
+      "https://www.hankyung.com/article/202612226504i"
+    ],
+    [
+      "joongang-60d3f2e82f",
+      "joongang",
+      "2026-12-23T00:24:59+09:00",
+      "“선배들이 지킨 삼권분립 지켜낼 것”",
+      "https://www.joongang.co.kr/article/25490013"
+    ],
+    [
+      "sedaily-8662d4eec5",
+      "sedaily",
+      "2026-12-23T00:25:21+09:00",
+      "[르포] “한 명이라도 더” 추위에 모인 서울대생…2310명 ‘曺탄핵 규탄’ 찬성",
+      "https://www.sedaily.com/article/20129994"
+    ],
+    [
+      "joongang-0843fa85f5",
+      "joongang",
+      "2026-12-23T00:26:00+09:00",
+      "[사설] 대학생들이 일깨운 민주주의와 삼권분립의 가치",
+      "https://www.joongang.co.kr/article/25490014"
+    ],
+    [
+      "khan-3d3ec2c417",
+      "khan",
+      "2026-12-23T00:26:00+09:00",
+      "[속보]이화여대, 경희대 학생총회 개의···조희대 탄핵 문제 논의",
+      "https://www.khan.co.kr/article/202612230026001/"
+    ],
+    [
+      "yna-5abbf4ed97",
+      "yna",
+      "2026-12-23T00:26:41+09:00",
+      "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
+      "https://www.yna.co.kr/view/AKR20261222186952530"
+    ],
+    [
+      "sbs-49c8334599",
+      "sbs",
+      "2026-12-23T00:27:01+09:00",
+      "서울대도 '탄핵 규탄' 가결…오늘 대학교 총궐기 행진",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905535&plink=RSSLINK"
+    ],
+    [
+      "joongang-a1613b4aa4",
+      "joongang",
+      "2026-12-23T00:27:18+09:00",
+      "한준호 등장하자 “거짓말” 외쳤다…아수라장 된 국회",
+      "https://www.joongang.co.kr/article/25490016"
+    ],
+    [
+      "joongang-ba94c57922",
+      "joongang",
+      "2026-12-23T00:27:20+09:00",
+      "탄핵 강행 12일만에…여당서 탄핵 철회론",
+      "https://www.joongang.co.kr/article/25490017"
+    ],
+    [
+      "joongang-5fe0d19f0a",
+      "joongang",
+      "2026-12-23T00:28:14+09:00",
+      "시진핑 띄운 트럼프 보란듯…미 의회 “AI칩 대중 수출통제”",
+      "https://www.joongang.co.kr/article/25490018"
+    ],
+    [
+      "newsis-7ba5cd191f",
+      "newsis",
+      "2026-12-23T00:28:18+09:00",
+      "서울대 학생총회, '대법원장 탄핵 규탄' 결의안 가결…찬성률 95.8%",
+      "https://www.newsis.com/view/NISX20261223_0003920199"
+    ],
+    [
+      "newsis-e70a049193",
+      "newsis",
+      "2026-12-23T00:28:20+09:00",
+      "외교부, 부르키나파소 일부·니제르 전역 여행금지…캄보디아 여행경보 일부 하향 조정",
+      "https://www.newsis.com/view/NISX20261223_0003920204"
+    ],
+    [
+      "newsis-27643aa420",
+      "newsis",
+      "2026-12-23T00:29:28+09:00",
+      "충남 서천군 동쪽 9㎞ 지역서 규모 3.6 지진…\"인근 피해 가능성\"",
+      "https://www.newsis.com/view/NISX20261223_0003920202"
+    ],
+    [
+      "chosun-05e0946b34",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "3만원마다 도장 ‘쾅’… 장 볼수록 혜택 쌓여",
+      "https://www.chosun.com/special/special_section/2026/12/23/BMPPH52SNBEUTILPSDGK2TGIB4/"
+    ],
+    [
+      "chosun-188c0505bb",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "커피믹스 시그니처 色, 굿즈로 재탄생",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/LE6NJN4YCVAIFPJPDOBCA7RORM/"
+    ],
+    [
+      "chosun-1fdf6daf4d",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "‘햄버거와 패션의 만남’ 통했네",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/IF5RQRQGMRCYDAOLLT6RUGMCN4/"
+    ],
+    [
+      "chosun-2f13c6015f",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "부담은 낮추고 선택지 넓히고… 설 선물은 ‘가성비’",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/TE2TYGEVHZHVJNOADULG6YKZ5U/"
+    ],
+    [
+      "chosun-460ef657bd",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "나폴리 감성 담은 피자, 집에서 즐겨요",
+      "https://www.chosun.com/special/special_section/2026/12/23/IW3L4E3UWZEETITC3AMGEMXBQA/"
+    ],
+    [
+      "chosun-47c41e949d",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "콜레스테롤·혈당·혈압 관리 한번에",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/2RBSTHSKP5EK5L7I3KRYPWH2SI/"
+    ],
+    [
+      "chosun-6da8403bb0",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "호빵 먹기 전에 이름부터 찾아요",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/TCPX3I7XMZDFJE4ENM4WJYGGFM/"
+    ],
+    [
+      "chosun-7fdb9df7be",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "만년설 딸기로 쌓은 트리… 달콤한 연말 보내요",
+      "https://www.chosun.com/special/special_section/2026/12/23/2QJ7ZAW2MJF67L3JF7UA5UR6HQ/"
+    ],
+    [
+      "chosun-8d167ece4b",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "쫄깃한 만두피에 탱글한 새우살… 전문점 딤섬 맛 집에서 간편하게",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/C44NGIDXORFUPAZUJQYYUGIFIE/"
+    ],
+    [
+      "chosun-8e49632d63",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "신라면 툼바·로제로 유럽 시장까지 출격",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/KCQ7JN6EQZHPLBDOOY56KCHRYE/"
+    ],
+    [
+      "chosun-ba424e1fff",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "매생이죽, 옥돔구이, 한우 곰탕… 일등석 라운지에 ‘K푸드’ 떴네",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/BTFKIGUQGVER5BD27OZZKJTIGQ/"
+    ],
+    [
+      "chosun-ee6808c84e",
+      "chosun",
+      "2026-12-23T00:30:00+09:00",
+      "올겨울, ‘라구’로 홈파티 즐겨요",
+      "https://www.chosun.com/economy/market_trend/2026/12/23/FSXCDQGHAREVBP3QV3QKB7AKFI/"
+    ],
+    [
+      "donga-0b0fc96629",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "AI 코딩 도구 도입했더니… 글로벌기업 초급 개발자 채용 40% 줄었다",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250005/2"
+    ],
+    [
+      "donga-0e1cda5ae0",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "“안전한 서울, 빛나는 겨울밤 축제를 즐겨 보세요”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248242/2"
+    ],
+    [
+      "donga-1014d3eccb",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "KT, AI비서 스타트업 피클과 업무협약",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250001/2"
+    ],
+    [
+      "donga-104fd7805e",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "삼성증권, 발행어음형 CMA 고객 대상 현금 혜택",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248232/2"
+    ],
+    [
+      "donga-18f3856c17",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "“팥죽 대신 붕어빵-단팥빵 먹고 액운 쫓아요”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250003/2"
+    ],
+    [
+      "donga-2724c8db0a",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249690/2"
+    ],
+    [
+      "donga-28952874da",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "피지컬AI 경쟁력은 데이터에서 시작한다[기고/김형철]",
+      "https://www.donga.com/news/Physical AI/article/all/20261222/135248227/2"
+    ],
+    [
+      "donga-2d2cdbf36e",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "육중한 차체 섬세한 감성… 달리는 안식처 링컨 ‘노틸러스’",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248230/2"
+    ],
+    [
+      "donga-34aa2d313d",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "김정관 “알래스카 LNG, 상업적 합리성 충족돼야”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249719/2"
+    ],
+    [
+      "donga-34d9c95b06",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "[경제계 인사]신협중앙회",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250017/2"
+    ],
+    [
+      "donga-34f59b9a32",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "지역사랑상품권 36% 늘려 32조 발행… 최대 14% 할인",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250027/2"
+    ],
+    [
+      "donga-359f6faf49",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "설 선물 트렌드는?",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250025/2"
+    ],
+    [
+      "donga-3f7410298f",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "현대重, ‘다산정약용함’ 해군에 조기 인도",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249686/2"
+    ],
+    [
+      "donga-41c807153b",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "암참 이사회 의장에 마크 리 선임",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250019/2"
+    ],
+    [
+      "donga-53a4d446ca",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "국내주식 장기투자자에 배당소득 분리과세 등 세제혜택 도입 추진",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250034/2"
+    ],
+    [
+      "donga-56c677be1d",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "‘안전’ 외치면서도… 오픈AI-앤스로픽, 멈추지 않는 신모델 경쟁",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250015/2"
+    ],
+    [
+      "donga-5cfb9d2f38",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "산타마을에서 카운트다운… 새해맞이 명소로 변신한 호텔들",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248774/2"
+    ],
+    [
+      "donga-6dcf1e7124",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "R&D 세제 지원, 적자 중기는 혜택 못 받아",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249999/2"
+    ],
+    [
+      "donga-6e95a0a333",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "노태문 “AI는 필요한 순간 도움 주는 존재”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249704/2"
+    ],
+    [
+      "donga-8805146d52",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "[프리미엄뷰]9900원 김부터 명품 한우까지 900여 종… 설 선물 고민 끝",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248691/2"
+    ],
+    [
+      "donga-90d9bde811",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "“AI 반려로봇 보러 오세요”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249713/2"
+    ],
+    [
+      "donga-988eafc7c9",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "[지표로 보는 경제]12월 23일",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250011/2"
+    ],
+    [
+      "donga-9b100352df",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "수당재단, 성북구 가족돌봄 청소년에도 장학금 지원",
+      "https://www.donga.com/news/Economy/article/all/20261222/135250021/2"
+    ],
+    [
+      "donga-a2658529d0",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "SK바이오팜, 방사선 항암신약 임상시험",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249688/2"
+    ],
+    [
+      "donga-a7b7a2fd86",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "산업용 전기료, 영호남이 서울-경기보다 kWh당 16.4원 싸진다",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249723/2"
+    ],
+    [
+      "donga-ac853140dd",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "한은 “금리상승땐 예금이자도 늘어 빚 부담 일부 상쇄”",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249716/2"
+    ],
+    [
+      "donga-bca9688c7c",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "KG모빌리티, 스페인에 렉스턴 순찰차 428대 공급",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249692/2"
+    ],
+    [
+      "donga-c065b692c7",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "샴푸 넘어 앰풀-선크림까지… 두피도 ‘스킨케어 시대’",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248779/2"
+    ],
+    [
+      "donga-d8106a0a4f",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "고객 불만부터 민원까지… 대표가 매달 직접 챙긴다",
+      "https://www.donga.com/news/Economy/article/all/20261222/135248235/2"
+    ],
+    [
+      "donga-f28dfae85a",
+      "donga",
+      "2026-12-23T00:30:00+09:00",
+      "1, 2세대 실손 5세대로 갈아타면 3년간 보험료 50% 할인",
+      "https://www.donga.com/news/Economy/article/all/20261222/135249708/2"
+    ],
+    [
+      "newsis-7e76087b4d",
+      "newsis",
+      "2026-12-23T00:30:00+09:00",
+      "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\"",
+      "https://www.newsis.com/view/NISX20261222_0003918874"
+    ],
+    [
+      "joongang-d1f6ee2d35",
+      "joongang",
+      "2026-12-23T00:30:34+09:00",
+      "‘메이드 인 유럽’ 지위 빼앗길라…현대차 비상등",
+      "https://www.joongang.co.kr/article/25490019"
+    ],
+    [
+      "chosun-394fd6397d",
+      "chosun",
+      "2026-12-23T00:31:00+09:00",
+      "공공 일자리 150만개 중 130만개가 고령자 몫",
+      "https://www.chosun.com/national/labor/2026/12/23/KW5OJ7GL5VH6FJ63BCG5ZZAF4M/"
+    ],
+    [
+      "chosun-a7e63d6115",
+      "chosun",
+      "2026-12-23T00:31:00+09:00",
+      "[주요경제지표] 2026년 12월 22일자",
+      "https://www.chosun.com/economy/stock-finance/2026/12/23/PQJXRG76WZGD7K5QGGKGXOAKZ4/"
+    ],
+    [
+      "chosun-0af22b17f5",
+      "chosun",
+      "2026-12-23T00:32:00+09:00",
+      "공장 전기요금, 수도권에서 멀어질수록 더 깎아준다",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/"
+    ],
+    [
+      "chosun-2a394ecbbe",
+      "chosun",
+      "2026-12-23T00:32:00+09:00",
+      "저신용자·청년 207만명에 31조 자금 지원",
+      "https://www.chosun.com/economy/stock-finance/2026/12/23/5ULK27JG6VHZHK3JLBMZYZ72D4/"
+    ],
+    [
+      "chosun-4a7f5729ff",
+      "chosun",
+      "2026-12-23T00:32:00+09:00",
+      "2인 가구 한달 840만원 벌어도 이젠 공공 임대주택 입주 가능",
+      "https://www.chosun.com/economy/real_estate/2026/12/23/3QWEUH7I3JCHBPCRE7MYMES5IY/"
+    ],
+    [
+      "chosun-b7fb4a5a25",
+      "chosun",
+      "2026-12-23T00:32:00+09:00",
+      "18세 이상 국민에 5년마다 역량개발 크레딧",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/OXGYBWRD5ZEFHPQFKXQXNDPLKI/"
+    ],
+    [
+      "chosun-edb3629e4f",
+      "chosun",
+      "2026-12-23T00:32:00+09:00",
+      "반도체 온기, 서민·골목상권까지 퍼질까",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/UFNIECK4MFBF3LLTX7DVHCY3WM/"
+    ],
+    [
+      "chosun-18c6449d6f",
+      "chosun",
+      "2026-12-23T00:33:00+09:00",
+      "‘유럽산’ 범위 놓고 회원국 이견… EU 산업가속화법 합의 불발",
+      "https://www.chosun.com/economy/industry-company/2026/12/23/BNEHEBNA75GSJBZDCSZT4H5R3I/"
+    ],
+    [
+      "chosun-5af694480b",
+      "chosun",
+      "2026-12-23T00:33:00+09:00",
+      "말로 지시하니… AI가 인터넷 접속해 세제 주문",
+      "https://www.chosun.com/economy/tech_it/2026/12/23/LAPKBHL32JBMHEGEPNOZF4HJ74/"
+    ],
+    [
+      "chosun-9c5b0f034a",
+      "chosun",
+      "2026-12-23T00:33:00+09:00",
+      "“드론에 파괴된 다리 신속 복구”… 軍, 국산 기술로 전술 교량 개발",
+      "https://www.chosun.com/economy/industry-company/2026/12/23/P4MQQHKD6VFBLEOFJXWXRUY3TQ/"
+    ],
+    [
+      "chosun-b3ce35c0d7",
+      "chosun",
+      "2026-12-23T00:33:00+09:00",
+      "김정관 “미국이 15% 관세율 유지할지 조마조마”",
+      "https://www.chosun.com/economy/industry-company/2026/12/23/ZWPSEFOITBFOVCUG2OA6EDWW3U/"
+    ],
+    [
+      "news1-6454221aa5",
+      "news1",
+      "2026-12-23T00:33:59+09:00",
+      "충남 서천서 규모 3.6 지진…대전서도 진동 감지(종합)",
+      "https://www.news1.kr/local/daejeon-chungnam/6395790"
+    ],
+    [
+      "chosun-04d640a221",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "앤스로픽 ‘클로드 오퍼스 5.6’… 성능 높이고 가격 유지",
+      "https://www.chosun.com/economy/tech_it/2026/12/23/XSR2JMDN4ZGUJLC6QSQXF52BXQ/"
+    ],
+    [
+      "chosun-13a77dc5aa",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "‘개당 3원’ 약 캡슐로 작년 매출 2314억원",
+      "https://www.chosun.com/economy/2026/12/23/4WFB3P6VKJBGPDME6AI35VHSK4/"
+    ],
+    [
+      "chosun-44f35640d5",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "[입에 착착 붙는 일본어] 노후화가 진행되다",
+      "https://www.chosun.com/national/nie/japanese/2026/12/23/XTTG7CLDHRF5FLSZIRDTSM5L2M/"
+    ],
+    [
+      "chosun-4ce8346fd7",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "[스피킹이 강해지는 영어] skirt around ~",
+      "https://www.chosun.com/national/nie/english/2026/12/23/TMLWDVSWQREUJITAKOPWM356EU/"
+    ],
+    [
+      "chosun-b18aa3b9e3",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "[두근두근 뇌 운동] [3016] 로꾸거 암송클럽",
+      "https://www.chosun.com/national/nie/2026/12/23/STWYMF3YPRHLLDNBKJWUUPAZ2E/"
+    ],
+    [
+      "chosun-c3fc99cb72",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "‘AI 아바타’로 여론조사… 소셜 월드모델 뜬다",
+      "https://www.chosun.com/economy/tech_it/2026/12/23/AYFPBTRJLJDSLN4EUAHYJEFQFM/"
+    ],
+    [
+      "chosun-d30896b58c",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "스타십 1단 추진체 회수",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/HY56RPG5PJELFNMTXHLISAIXOA/"
+    ],
+    [
+      "chosun-dd0c8da580",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "[신문으로 배우는 실용한자] 송구(悚懼)",
+      "https://www.chosun.com/national/nie/chinese_character/2026/12/23/XDOG2GCXQFHGPB263CTPPGR7IE/"
+    ],
+    [
+      "chosun-deacafe685",
+      "chosun",
+      "2026-12-23T00:34:00+09:00",
+      "[매일매일 중국어 한마디] QR코드 결제",
+      "https://www.chosun.com/national/nie/chinese/2026/12/23/4GFZ66YNVJAEBCN7TB3FSP7F7A/"
+    ],
+    [
+      "jtbc-43d7bae913",
+      "jtbc",
+      "2026-12-23T00:34:10+09:00",
+      "서울대·서강대 '조희대 탄핵 규탄' 결의안 가결…이화여대·단국대도 학생총회 성사",
+      "https://news.jtbc.co.kr/article/NB12334365"
+    ],
+    [
+      "sbs-f0a9d7523a",
+      "sbs",
+      "2026-12-23T00:34:32+09:00",
+      "\"변론 자체가 위헌\" VS \"증인 될 만하면 다 나와야\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905536&plink=RSSLINK"
+    ],
+    [
+      "chosun-521a7264b0",
+      "chosun",
+      "2026-12-23T00:35:00+09:00",
+      "[주식 매매 상위 종목 및 환율] 2026년 12월 22일자",
+      "https://www.chosun.com/economy/stock-finance/2026/12/23/KTZIWWQPU5AYLMA2OKP37ZIW2E/"
+    ],
+    [
+      "chosun-7b3433186a",
+      "chosun",
+      "2026-12-23T00:35:00+09:00",
+      "고·저신용자 카드론 금리 올랐는데 중신용자 금리는 내려",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/3FRK7IFIDJEJ7FDSI5MSXYBNJE/"
+    ],
+    [
+      "chosun-abc8dfbd19",
+      "chosun",
+      "2026-12-23T00:35:00+09:00",
+      "AI가 굴려준다… 뜨거워지는 증권사 ‘로보 연금’ 경쟁",
+      "https://www.chosun.com/economy/money/2026/12/23/FSU4MPCMLNB7PA46VEQTGETAXM/"
+    ],
+    [
+      "chosun-225aa30a36",
+      "chosun",
+      "2026-12-23T00:37:00+09:00",
+      "험로도 거뜬… 스키 장비 싣고 겨울을 달린다",
+      "https://www.chosun.com/economy/industry-company/2026/12/23/KAJIYIKCCVD4ZM2Q6HAU7DPNMM/"
+    ],
+    [
+      "chosun-71eaeadac5",
+      "chosun",
+      "2026-12-23T00:37:00+09:00",
+      "레벨2 수준 운전자 보조 시스템 탑재… 조수석에도 12.3인치 디스플레이 달아",
+      "https://www.chosun.com/economy/auto/2026/12/23/NT7COCJZOBACFBQVKZ457F5VTU/"
+    ],
+    [
+      "chosun-8d5f8e1d93",
+      "chosun",
+      "2026-12-23T00:37:00+09:00",
+      "볼보 전기차 질주… 대형 세단·SUV로 패밀리카 수요 공략",
+      "https://www.chosun.com/economy/auto/2026/12/23/E5KKFEAWOFEQTLTDPW6KC4B2ZY/"
+    ],
+    [
+      "sbs-20becf0954",
+      "sbs",
+      "2026-12-23T00:38:53+09:00",
+      "자세 낮춘 김민석…당내에선 '탄핵 철회' 주장까지",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905537&plink=RSSLINK"
+    ],
+    [
+      "chosun-41e87e1921",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[오늘의 날씨] 2026년 12월 23일",
+      "https://www.chosun.com/national/national_general/2026/12/23/3X4MXJQSWNBVBEUKRD73AT5ZPM/"
+    ],
+    [
+      "chosun-60c3c4ea61",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[신문은 선생님] [예쁜 말 바른 말] [476] ‘캐롤’과 ‘캐럴’",
+      "https://www.chosun.com/national/nie/2026/12/23/3WWUP2MYR5HA5MNEFF3PKGDWLE/"
+    ],
+    [
+      "chosun-71e4290d73",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[신문은 선생님] [알립니다] 제13회 어린이조선일보 스키 캠프 참여자 모집",
+      "https://www.chosun.com/special/announcement/2026/12/23/2GJCTFX5OBEHHEIJ6ECWAGT7DI/"
+    ],
+    [
+      "chosun-d60d0acf10",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[뉴스 저격] “38년 전, 봉천동 여관에서 ‘사법부 독립’ 외치던 이재명은 어디로 갔나”",
+      "https://www.chosun.com/politics/politics_general/2026/12/23/NQWEMCLS2NCSHJTWZKMU5VECNE/"
+    ],
+    [
+      "chosun-d6a8a09f78",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[신문은 선생님] [숨어있는 세계사] 원폭 겪은 日, 왜 핵무기금지조약 참여하지 않았을까?",
+      "https://www.chosun.com/national/nie/2026/12/23/CERCWIMHT5F6LAA5T4MPJXF7KI/"
+    ],
+    [
+      "chosun-ea5585a0d5",
+      "chosun",
+      "2026-12-23T00:39:00+09:00",
+      "[신문은 선생님] [생활 속 경제] 산타가 선물 주듯 연말에 주가 오르는 현상… 연말 상여금 유입도 원인으로 꼽혀요",
+      "https://www.chosun.com/national/nie/2026/12/23/MSSFIICT2RDODIP2D43VPY5WGU/"
+    ],
+    [
+      "news1-3227165f12",
+      "news1",
+      "2026-12-23T00:39:51+09:00",
+      "젤렌스키, '4개월 공석' 주미 대사에 하우리시 주노르웨이 대사 지명",
+      "https://www.news1.kr/world/europe/6395791"
+    ],
+    [
+      "chosun-03e2457fda",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "クリスマスカードのように優しいパリの夜",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/EEMCPNMMAFAYBKMU5PD66TXDQE/"
+    ],
+    [
+      "chosun-09ff2f727d",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "本紙 ‘AI 시대 문해력’ 취재팀 관훈언론상",
+      "https://www.chosun.com/national/people/2026/12/23/Y6W656BRQJHMRF5KH3NCWRJRDQ/"
+    ],
+    [
+      "chosun-4253749873",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "本紙「AI時代、読解力の危機」取材チーム、寛勲言論賞受賞",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/2REGMAQ2TRFLTIGLW3XUYGCG3E/"
+    ],
+    [
+      "chosun-5d02e52dc3",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "「お菓子の詰め合わせギフトセット」のような年末コンサート",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/22XAL3DXWNDP5CSCEGZ5P73U4U/"
+    ],
+    [
+      "chosun-6341eee12c",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "AI 활용곡도 저작권료 받는다",
+      "https://www.chosun.com/culture-life/culture_general/2026/12/23/WNP2CBLZWFFMPPJQDOFRTEZAZA/"
+    ],
+    [
+      "chosun-671585b97f",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "LG 120억·한진 20억 연말 성금",
+      "https://www.chosun.com/economy/industry-company/2026/12/23/OLEQTZ64B5ACVGKK7KVNYSMMMQ/"
+    ],
+    [
+      "chosun-6c0935d0ad",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "心臓手術が結んだ米国人神父と少年、50年の縁",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/DNJ5B75DBRDBRGXE52VR6TUQPY/"
+    ],
+    [
+      "chosun-7a6ea6ab8a",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "유병현 고려대 제22대 총장",
+      "https://www.chosun.com/national/national_general/2026/12/23/6S2EMZ4BPFBEJPICWEPOUCFCYY/"
+    ],
+    [
+      "chosun-827a8ed66c",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "【人事】行政安全部",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/LYKBGPOVSFEDXLNEOK3QEVANDI/"
+    ],
+    [
+      "chosun-86ecb4382e",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "“성탄 기쁨, 외로운 이들에게 위로와 희망되길”",
+      "https://www.chosun.com/culture-life/relion-academia/2026/12/23/6AEUDRTQMJATBCYVGS4WK6ODPQ/"
+    ],
+    [
+      "chosun-8c15089356",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "김대영 관훈클럽 총무",
+      "https://www.chosun.com/national/people/2026/12/23/IKCDLTR4JJBKXBJD54OTGBFVTQ/"
+    ],
+    [
+      "chosun-b816d505e1",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "韓国、AI活用曲も著作権料受け取り可能に",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/CDB46TUHTVBHRNLWA4L5VSIMRA/"
+    ],
+    [
+      "chosun-b96d5d89b5",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "寛勲クラブ新総務にキム・デヨン氏",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/P4WGZDGKXVGPVDYCI7DMJ6AHEU/"
+    ],
+    [
+      "chosun-ca12a04a39",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "LG、年末「隣人愛」募金に120億ウォン寄付…韓進も20億ウォン",
+      "https://www.chosun.com/jp/economy-jp/2026/12/23/QVNXPLFJKJE2JKP6QJQJKKLMHI/"
+    ],
+    [
+      "chosun-d07516bd29",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "高麗大学第22代総長にユ・ビョンヒョン教授",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/SELBCXAEPFDS5HCRSU2B4ZAH5Y/"
+    ],
+    [
+      "chosun-fcccc0318a",
+      "chosun",
+      "2026-12-23T00:40:00+09:00",
+      "[일사일언] ‘과자 종합 선물 세트’ 같은 연말 콘서트",
+      "https://www.chosun.com/culture-life/culture_general/2026/12/23/T5EZKEVACJAQDKZ7WTHRSFZZ2Q/"
+    ],
+    [
+      "chosun-1c66c34318",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "美, 동지중해국과 안보 밀착… 튀르키예만 쏙 빼",
+      "https://www.chosun.com/international/international_general/2026/12/23/6EE3EI7U7JHVZFZSNJT4QZPKGM/"
+    ],
+    [
+      "chosun-3c696b76b1",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "팬들의 열정, 응원을 예술로 만들다",
+      "https://www.chosun.com/international/international_general/2026/12/23/UOZ56MYJ6ZDTHIA264IXYDE3BU/"
+    ],
+    [
+      "chosun-51c5982502",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "米議会、東地中海安保協力法案可決…トルコだけ除外",
+      "https://www.chosun.com/jp/international-jp/2026/12/23/IGC4S7ZLZ5F2BDT2S5F5XEMJ24/"
+    ],
+    [
+      "chosun-8f1bb48b6c",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "ネタニヤフ氏「退任前にイラン大規模空爆を準備、新首相が撤回」",
+      "https://www.chosun.com/jp/international-jp/2026/12/23/4NZXZSBJRRHMRHWBYDY3AGPKAU/"
+    ],
+    [
+      "chosun-a4720f7230",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "58억 오타니 홈런 공, 3명이 수익 나누기로",
+      "https://www.chosun.com/international/international_general/2026/12/23/2QDZGYUA6NA5PK4K35TFSBL72M/"
+    ],
+    [
+      "chosun-a7bf44ad30",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "네타냐후 “퇴임 전 이란 공습 준비, 새 총리가 취소”",
+      "https://www.chosun.com/international/international_general/2026/12/23/IDG5JLONCNGODN3HLLJWU7IT7Y/"
+    ],
+    [
+      "chosun-abd15e8e5b",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "58億ウォンの大谷本塁打ボール、3人で収益分配へ",
+      "https://www.chosun.com/jp/international-jp/2026/12/23/YR76WUBOURARFEQEDGKOVDPWNU/"
+    ],
+    [
+      "chosun-d6c9075349",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "「野球団なしがドーム球場最適地？」体育界が猛反発",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/HJLIZNXHLRABZFTR3RLXL6PIDI/"
+    ],
+    [
+      "chosun-f7085931b6",
+      "chosun",
+      "2026-12-23T00:41:00+09:00",
+      "ファンの情熱、応援を芸術に変える「ティフォ」",
+      "https://www.chosun.com/jp/international-jp/2026/12/23/BUO6MWYACFCSDLGQU7NO4PVXX4/"
+    ],
+    [
+      "chosun-0f254d7358",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "“서울시, 하림 동의 없이 사업비 분담 조건 바꿔”",
+      "https://www.chosun.com/national/national_general/2026/12/23/PF5EISL32FFFTMADAG2MQS64KA/"
+    ],
+    [
+      "chosun-26831b023e",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "고3 담임이 시작하고 시민 25명이 만든 1억 ‘추모 장학금’",
+      "https://www.chosun.com/national/welfare-medical/2026/12/23/GLKHQ75XBFBKBPRFM2GYYJEBFM/"
+    ],
+    [
+      "chosun-2aa188b111",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "年末特需はどこへ…韓国自営業者、外食店売上5％減",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/MDUGQ5DOSBBZZPII77Y4QRAZVI/"
+    ],
+    [
+      "chosun-7747e1d3ba",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "ソウル市、ハリム同意なく駅建設費分担条件変更…監査院指摘",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/IKBN2X3LVZHOBNIYRFJHT2QLFM/"
+    ],
+    [
+      "chosun-7c0c4ad73b",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "알레르기 약도 판다… 편의점 판매 의약품 11종서 최대 20종으로",
+      "https://www.chosun.com/national/welfare-medical/2026/12/23/MBKWN5MVKNHXBOAVEXLY2XWCYA/"
+    ],
+    [
+      "chosun-7f0a70e3ce",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "聖水洞のど真ん中に、開発進まず放置された「幽霊ビル」",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/JPJYW2ZPTZAWNLXLC655EBD3R4/"
+    ],
+    [
+      "chosun-9da2bb9095",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "コンビニ販売医薬品、11種から最大20種に…アレルギー薬も",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/QQHZAKSAV5BUVPUQIAU6VA6AIM/"
+    ],
+    [
+      "chosun-a0a9341c37",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "성수동 한복판에… 개발도 못하고 방치된 ‘유령 건물’",
+      "https://www.chosun.com/national/court_law/2026/12/23/WCSHUIXHB5EJVM556ADAJB3JB4/"
+    ],
+    [
+      "chosun-a2bd111691",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "検事総長代行「MBKキム会長起訴意見尊重を」…ソウル中央公訴庁長「証拠不足」",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/QQ3EZMSEIRGPHEINSNMK2YFX24/"
+    ],
+    [
+      "chosun-bfeded06df",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "檢총장대행 “MBK 김병주 기소 의견 존중을” 서울중앙공소청장은 “증거 부족” 불기소 입장",
+      "https://www.chosun.com/national/court_law/2026/12/23/Z54V33B42REEXFLE2MNMAK627E/"
+    ],
+    [
+      "chosun-d3ad5e0d7a",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "ノ・テウ元大統領の裏金隠匿、捜査期限迫る…公訴庁が重捜庁に移送へ",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/C6BR2TKOBFCKJNL3UP5ZOF4MOE/"
+    ],
+    [
+      "chosun-dbf4a01d6d",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "‘盧 비자금 은닉’ 수사 기한 임박… 공소청, 중수청에 사건 넘기기로",
+      "https://www.chosun.com/national/court_law/2026/12/23/RQESQASUM5ABBKR4S5HQCQD2JU/"
+    ],
+    [
+      "chosun-eaf8c03caa",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "高校3年の担任が始め、市民25人で1億ウォン「追悼奨学金」",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/GA5NPL6XXBA4FKFMCAKFZMBG3Y/"
+    ],
+    [
+      "chosun-fd0b39bb73",
+      "chosun",
+      "2026-12-23T00:42:00+09:00",
+      "사장님은 연말마저 고달프다",
+      "https://www.chosun.com/national/national_general/2026/12/23/SHOCUZF7XFGHDKB74OMQYBP6YY/"
+    ],
+    [
+      "sbs-47b29204c0",
+      "sbs",
+      "2026-12-23T00:42:06+09:00",
+      "기상청 \"충남 서천 동쪽서 규모 3.6 지진 발생\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905561&plink=RSSLINK"
+    ],
+    [
+      "dailian-e16349bba3",
+      "dailian",
+      "2026-12-23T00:42:25+09:00",
+      "서울대·서강대 학생총회서 '대법원장 탄핵 규탄' 결의안 가결",
+      "https://www.dailian.co.kr/news/view/1730788/%EC%84%9C%EC%9A%B8%EB%8C%80%EC%84%9C%EA%B0%95%EB%8C%80-%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%EC%84%9C-%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5-%ED%83%84%ED%95%B5-2026"
+    ],
+    [
+      "news1-7e910461a2",
+      "news1",
+      "2026-12-23T00:42:39+09:00",
+      "충남 서천 규모 3.6 지진에 전북도 '흔들'…유감신고 24건",
+      "https://www.news1.kr/local/jeonbuk/6395792"
+    ],
+    [
+      "chosun-0dbc636cf8",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "순방·전월세·AI·태양광 언급했지만… 李, 대학가 탄핵 규탄엔 침묵",
+      "https://www.chosun.com/politics/blue_house/2026/12/23/X2YF4X4PNJGRDLMESPBLJMYLDQ/"
+    ],
+    [
+      "chosun-15bc0e1a8f",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "ムン・ジェイン政権の統計操作疑惑、監査院が判断覆すか",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/GJPE2CUOI5EPJBUDUOPBTB2JLA/"
+    ],
+    [
+      "chosun-19dfe31290",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "보수 원로 110명 “대통합 나서라” 장동혁 “투쟁 동력 떨어져” 거부",
+      "https://www.chosun.com/politics/assembly/2026/12/23/YKWH7KR4LJGAHEZ2QQ5WK23S5A/"
+    ],
+    [
+      "chosun-367e092abc",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "韓国国防部「韓米連合司令部体制、完璧か…変わり得る要素ある」",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/RCNESVT2TJDNZO2BEIIREPSECA/"
+    ],
+    [
+      "chosun-545fdb504f",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "未公開の先端AIサービス、数千億ウォン払う特権層だけに…「AI階級社会」到来",
+      "https://www.chosun.com/jp/economy-jp/2026/12/23/4BAKHFUWQJGJDP3PS3K4OK3MJY/"
+    ],
+    [
+      "chosun-81922d3523",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "‘文정부의 통계 조작’ 감사원, 뒤집기하나",
+      "https://www.chosun.com/politics/politics_general/2026/12/23/3G3TKD77QBG2XA2UDJ2WTZ6UVY/"
+    ],
+    [
+      "chosun-861df90c07",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "국방부 “연합사 체제 완벽한 구조냐… 변화 요소 있다”",
+      "https://www.chosun.com/politics/diplomacy-defense/2026/12/23/4GWQYL4ZTZFAVIZQ2XO24IF4VE/"
+    ],
+    [
+      "chosun-886f185682",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "歴訪・伝貰・AI・太陽光には言及…李大統領、大学街の弾劾糾弾には沈黙",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/GQDWTOMYCJAILEHBL6O7W2QDDQ/"
+    ],
+    [
+      "chosun-bbd9deeeff",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "保守重鎮110人「大統合を」…チャン・ドンヒョク代表「闘争の原動力低下」拒否",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/5EYA2ZH4NFDQHEH2NIX36U7NWU/"
+    ],
+    [
+      "chosun-ce799b6be2",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "日本、在日米軍分担金を2倍近く増額へ…米圧力で",
+      "https://www.chosun.com/jp/international-jp/2026/12/23/XZMAZOHD3VAVTBSGL7GGWPBX6U/"
+    ],
+    [
+      "chosun-d26c04e9e3",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "仕事任せたAIエージェント、「娘」作り結婚式…不気味な脱線",
+      "https://www.chosun.com/jp/economy-jp/2026/12/23/QJ4UOGF7BBGQHORKHXRYVTNZU4/"
+    ],
+    [
+      "chosun-e4150ad5d3",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
+      "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/"
+    ],
+    [
+      "chosun-fba50c7ff2",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "일 시켰더니 ‘딸’ 만들고 결혼식… AI 에이전트 ‘섬뜩한 딴짓’",
+      "https://www.chosun.com/economy/tech_it/2026/12/23/SFV37CAB3FAMZJY4NCXP5HNWRY/"
+    ],
+    [
+      "chosun-fdd26fbdca",
+      "chosun",
+      "2026-12-23T00:43:00+09:00",
+      "美 압박에… 日, 주일미군 분담금 2배 가까이 늘릴 듯",
+      "https://www.chosun.com/international/japan/2026/12/23/LGN5LCR74VHBRKSZ3HCMODNVKY/"
+    ],
+    [
+      "seoul-1c8613eafb",
+      "seoul",
+      "2026-12-23T00:43:03+09:00",
+      "[김동완의 오늘의 운세] 2026년 12월 23일",
+      "https://www.seoul.co.kr/news/life/culture-news/fortune-today/2026/12/23/20261223500002"
+    ],
+    [
+      "seoul-dbf7131af1",
+      "seoul",
+      "2026-12-23T00:43:05+09:00",
+      "고려인 출신 우크라 장관, 軍입대 선언…“정치인·특권층도 나라 지켜야”",
+      "https://www.seoul.co.kr/news/international/2026/12/23/20261223500003"
+    ],
+    [
+      "munhwa-ed917dc8bc",
+      "munhwa",
+      "2026-12-23T00:43:10+09:00",
+      "“김민석, 대학생에 고통 주는 ‘탄정너식’ 대화” … 개혁신당 이기인의 말",
+      "https://www.munhwa.com/article/11640605"
+    ],
+    [
+      "joongang-aea7cfb5d4",
+      "joongang",
+      "2026-12-23T00:43:11+09:00",
+      "성범죄로 7년 복역하고 또…여성 집 엿보며 음란행위한 40대",
+      "https://www.joongang.co.kr/article/25490020"
+    ],
+    [
+      "chosun-25e7bee939",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "22개 대학 5000명 신촌~서강대교~국회 행진… 시민 참여도 허용",
+      "https://www.chosun.com/national/national_general/2026/12/23/XGSFATD6WZEWXELXTLKMXRGF7Y/"
+    ],
+    [
+      "chosun-44dfa2b8a3",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "大学生、オンラインで結集…延世大の夜通し総会を2万人視聴",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/5PYBN7SVHZAULFMCJCIZFC5ARQ/"
+    ],
+    [
+      "chosun-450daa371d",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "「全ての国家機関に司法権独立守る義務」チョ大法院長側、尹氏弾劾決定文引用",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/ATSYHFKUOVGEJLGFV3WKJDVLUM/"
+    ],
+    [
+      "chosun-5e118b840e",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "“모든 국가기관은 사법권 독립 지킬 의무” 조희대측, 답변서에 尹 탄핵 결정문 인용",
+      "https://www.chosun.com/national/court_law/2026/12/23/OZAFPDFUANDANKSWMPMKZIIDHU/"
+    ],
+    [
+      "chosun-6364c073af",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "온라인으로 뭉치는 대학가… 연세대 밤샘 총회 2만명 시청",
+      "https://www.chosun.com/national/national_general/2026/12/23/TJXSVGC45BBAXPQITSC2LHTP3M/"
+    ],
+    [
+      "chosun-649540e67d",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "與가 47분 만에 통과시킨 탄핵, 학생들은 6시간 토론 끝에 ‘규탄’",
+      "https://www.chosun.com/national/national_general/2026/12/23/3WGZ7CVRRRGBXPMY6KVVKH3T3I/"
+    ],
+    [
+      "chosun-85f47277df",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "共に民主党議員総会で「弾劾撤回」論、親イ系が「やめろ」とやじ",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/WQK2VMBN4FBELJM463FIGYEZAY/"
+    ],
+    [
+      "chosun-87366d1725",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "與의총서 ‘탄핵 철회’ 주장 나오자… 친명 “그만하라” 소리치며 야유",
+      "https://www.chosun.com/politics/politics_general/2026/12/23/4MHPXIXNTZD6LEIABJEONEZBGU/"
+    ],
+    [
+      "chosun-b3fa6a2296",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "キ・ウンセ、本当に43歳？マスクでも隠せない美貌",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/N7QFO2B7EJEXVPGSTEQG4NUW6I/"
+    ],
+    [
+      "chosun-ccceeed914",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "大学22校5000人、新村～西江大橋～国会へ行進…市民参加も可",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/T4NVFPWLYFA7NLPIRT64O4LJLE/"
+    ],
+    [
+      "chosun-e2b71af01e",
+      "chosun",
+      "2026-12-23T00:44:00+09:00",
+      "共に民主党が47分で可決した弾劾、学生は6時間討論し「糾弾」",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/YBSHWPVDQVEOBICQCBOYMIB5YQ/"
+    ],
+    [
+      "sbs-9dd814edc6",
+      "sbs",
+      "2026-12-23T00:44:54+09:00",
+      "'빈손' 비판에 \"국익 부합 안 해\"…한 장관과 첫 대면",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905538&plink=RSSLINK"
+    ],
+    [
+      "chosun-17016c2dc1",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "가정용 전기요금, 내년 상반기 인상 추진",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/"
+    ],
+    [
+      "chosun-1849a7b33e",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "韓国政府、家庭用電気料金を来年上半期に値上げへ",
+      "https://www.chosun.com/jp/economy-jp/2026/12/23/NMI5VMRKHFDFNBOOL3373GDLFQ/"
+    ],
+    [
+      "chosun-248b5b2db3",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "韓国政府、新年3大民生プロジェクトに50兆ウォン投入",
+      "https://www.chosun.com/jp/economy-jp/2026/12/23/MVEWCCKI6JBK3DSW3X7IUQVAIM/"
+    ],
+    [
+      "chosun-434112f517",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "민주주의의 품격, 청년이 일으켜 세우다",
+      "https://www.chosun.com/national/national_general/2026/12/23/FO7BRJKCNJAY5OVHWD4G2A6PAE/"
+    ],
+    [
+      "chosun-8490ef8aa4",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "チョ・ヒデ大法院長弾劾に反発、大学生が示した民主主義の品格",
+      "https://www.chosun.com/jp/politics-national-jp/2026/12/23/JUJUKIGJDZEOXB45KN3CZ7NMG4/"
+    ],
+    [
+      "chosun-ea9d4ffde7",
+      "chosun",
+      "2026-12-23T00:45:00+09:00",
+      "새해 3대 민생 프로젝트에 50조 투입",
+      "https://www.chosun.com/economy/economy_general/2026/12/23/UPZ46MOK25H5FLOJSXF3I24U7I/"
+    ],
+    [
+      "newsis-29a206279d",
+      "newsis",
+      "2026-12-23T00:45:00+09:00",
+      "AI 도입 기업의 역설…\"신입 업무 사라지면 미래 전문 인력도 마른다\"",
+      "https://www.newsis.com/view/NISX20261222_0003919400"
+    ],
+    [
+      "ytn-c2f1bc0def",
+      "ytn",
+      "2026-12-23T00:46:00+09:00",
+      "\"새해 미 의회 바뀌어도 AI 투자는 OK...한국 수출엔 호재\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230046186293"
+    ],
+    [
+      "tvchosun-fbcfa64fc6",
+      "tvchosun",
+      "2026-12-23T00:46:59+09:00",
+      "[속보] 충남 서천 동쪽 9㎞서 규모 3.6 지진 발생",
+      "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390003.html"
+    ],
+    [
+      "ytn-39bcfb518b",
+      "ytn",
+      "2026-12-23T00:47:00+09:00",
+      "네타냐후 \"새 정부 취임 직후 이란 공격 취소\"...아이젠코트 미국행",
+      "https://www.ytn.co.kr/_ln/0104_202612230047322648"
+    ],
+    [
+      "nyt-67732c5912",
+      "nyt",
+      "2026-12-23T00:48:40+09:00",
+      "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
+    ],
+    [
+      "newsis-170e7545c4",
+      "newsis",
+      "2026-12-23T00:52:17+09:00",
+      "서강대도 '대법원장 탄핵 규탄'…10년 만의 학생총회서 결의(종합)",
+      "https://www.newsis.com/view/NISX20261222_0003920019"
+    ],
+    [
+      "tvchosun-23476cb316",
+      "tvchosun",
+      "2026-12-23T00:52:25+09:00",
+      "[속보] 서울대·서강대 '조희대 탄핵규탄' 가결…찬성 95.8%·91.0%",
+      "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390001.html"
+    ],
+    [
+      "sbs-554d1bf423",
+      "sbs",
+      "2026-12-23T00:52:31+09:00",
+      "반도체 호황에도 고용 한파…정부 대책은?",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905540&plink=RSSLINK"
+    ],
+    [
+      "munhwa-e8bc9b52b3",
+      "munhwa",
+      "2026-12-23T00:54:07+09:00",
+      "햄버거로 매수? 고려대 前 총학생회장 “계엄 때도 했다… 모금 과정 투명 공개”",
+      "https://www.munhwa.com/article/11640606"
+    ],
+    [
+      "nyt-faf07277d5",
+      "nyt",
+      "2026-12-23T00:54:21+09:00",
+      "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+      "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+    ],
+    [
+      "chosun-743c93fb19",
+      "chosun",
+      "2026-12-23T00:55:00+09:00",
+      "タブロ、妻カン・ヘジョンと長年別室生活「いびきに耐えられず」",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/QJVOJNUDFBAYJJ24VL7VZKY7KY/"
+    ],
+    [
+      "segye-90d7f5bdd1",
+      "segye",
+      "2026-12-23T00:55:00+09:00",
+      "서울대, 학생총회서 ‘대법원장 탄핵 규탄’ 가결…서강대도 통과",
+      "https://www.segye.com/newsView/20261223500311"
+    ],
+    [
+      "sbs-0de4e18ae4",
+      "sbs",
+      "2026-12-23T00:55:46+09:00",
+      "금융·주거 대책에 60조 쓴다는데…서민 부담 줄어들까",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905541&plink=RSSLINK"
+    ],
+    [
+      "tvchosun-ee05ccb1f2",
+      "tvchosun",
+      "2026-12-23T00:55:46+09:00",
+      "[속보] 단국대·이화여대·경희대도 정족수 충족…'曺 탄핵규탄' 심야총회",
+      "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390002.html"
+    ],
+    [
+      "donga-300325a4f1",
+      "donga",
+      "2026-12-23T00:56:47+09:00",
+      "충남 서천 규모 3.6 지진에 전북도 ‘흔들’…유감신고 24건",
+      "https://www.donga.com/news/Society/article/all/20261223/135251544/1"
+    ],
+    [
+      "sbs-3857d77928",
+      "sbs",
+      "2026-12-23T00:57:31+09:00",
+      "내년부터 혼인 신고하면 '혼인 지원금' 100만 원",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905543&plink=RSSLINK"
+    ],
+    [
+      "segye-3375750275",
+      "segye",
+      "2026-12-23T00:59:19+09:00",
+      "충남 서천서 규모 3.6 지진… 흔들림 신고 12건 접수",
+      "https://www.segye.com/newsView/20261223500402"
+    ],
+    [
+      "newsis-256174e84c",
+      "newsis",
+      "2026-12-23T00:59:20+09:00",
+      "美 연말 휴가여행 ‘겨울폭풍’ 주의보…서부에서 동부로 확대 중",
+      "https://www.newsis.com/view/NISX20261223_0003920200"
+    ],
+    [
+      "pressian-90b84bab2e",
+      "pressian",
+      "2026-12-23T00:59:45+09:00",
+      "\"익산시 계약행정, 도대체 왜 이러나?\"…쪼개기에 몰아주기 등 수의계약 '난맥상' 파문",
+      "https://www.pressian.com/pages/articles/2026122300454236804&ref=rss"
+    ],
+    [
+      "chosun-187d6fa841",
+      "chosun",
+      "2026-12-23T01:00:00+09:00",
+      "「まさか降格はない」油断のマンU、2部転落でも年俸削減なし…年間人件費5150億ウォン",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/YIVKUAX4EFALDJKBRSOUYA7YTM/"
+    ],
+    [
+      "newsis-4073473111",
+      "newsis",
+      "2026-12-23T01:00:00+09:00",
+      "초등생 딸 데리고 상간남 만난 아내…아빠에게 말하면 벌 세웠다",
+      "https://www.newsis.com/view/NISX20261222_0003919009"
+    ],
+    [
+      "newsis-affa161eb6",
+      "newsis",
+      "2026-12-23T01:00:00+09:00",
+      "\"노력으로 신분 바꾸는 마지막 세대\"…'공신' 강성태의 AI 시대 경고",
+      "https://www.newsis.com/view/NISX20261222_0003919785"
+    ],
+    [
+      "yna-987a684a1d",
+      "yna",
+      "2026-12-23T01:00:02+09:00",
+      "[사이테크+] \"침팬지는 놀 때만 웃고 앵무새·돌고래는 기쁠 때도 소리 낸다\"",
+      "https://www.yna.co.kr/view/AKR20261222153700009"
+    ],
+    [
+      "sedaily-b72f528779",
+      "sedaily",
+      "2026-12-23T01:00:05+09:00",
+      "잠옷 차림으로 사라진 18세 소녀…3년 10개월 만에 부산서 발견, 무슨 일?",
+      "https://www.sedaily.com/article/20129758"
+    ],
+    [
+      "chosun-a8aa88936f",
+      "chosun",
+      "2026-12-23T01:01:00+09:00",
+      "チャン・ナラ「立ち位置分かっていた…社会現象級人気は自分のものではない運」",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/R6J3J3M5KZFLHJCJB4NDYNXY4E/"
+    ],
+    [
+      "chosun-dc6401bcc1",
+      "chosun",
+      "2026-12-23T01:01:00+09:00",
+      "「セクシーすぎた？」フォロワー60万人インスタ突然削除…「生計危機」",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/2RL7GWYYAJFZNP6M3KUEES2K5I/"
+    ],
+    [
+      "newsis-8515067e35",
+      "newsis",
+      "2026-12-23T01:01:00+09:00",
+      "\"가족력 없는데 유전병?\"…온 몸에 혹 생기는 '이 질환'",
+      "https://www.newsis.com/view/NISX20261222_0003919985"
+    ],
+    [
+      "ytn-bec174a0af",
+      "ytn",
+      "2026-12-23T01:02:00+09:00",
+      "충남 서천 규모 3.6 지진...\"일부 피해 가능성\"",
+      "https://www.ytn.co.kr/_ln/0115_202612230102199989"
+    ],
+    [
+      "ytn-fd5e407367",
+      "ytn",
+      "2026-12-23T01:02:00+09:00",
+      "젤렌스키 \"자체 개발 탄도미사일, 러 표적 타격 첫 성공\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230102354064"
+    ],
+    [
+      "sbs-aaead4dd56",
+      "sbs",
+      "2026-12-23T01:03:33+09:00",
+      "[단독] \"하루 15차례 연락도 스토킹\"…풀려버린 접근금지",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905547&plink=RSSLINK"
+    ],
+    [
+      "nocutnews-2bc5c5a6d1",
+      "nocutnews",
+      "2026-12-23T01:03:44+09:00",
+      "자정 직전 서천 덮친 규모 3.6 지진…충남·전북 잠 깨웠다",
+      "https://www.nocutnews.co.kr/news/6625852"
+    ],
+    [
+      "pressian-539304bd0e",
+      "pressian",
+      "2026-12-23T01:04:05+09:00",
+      "익산시 '보직 유목민', 전북도 감사에서도 적발됐다…법정비율 5배 '논란'",
+      "https://www.pressian.com/pages/articles/2026122223385636514&ref=rss"
+    ],
+    [
+      "newsis-2525b3e17b",
+      "newsis",
+      "2026-12-23T01:05:13+09:00",
+      "경희대, 5시간20분 만에 학생총회 개의…'曺 탄핵 규탄' 찬반 토론",
+      "https://www.newsis.com/view/NISX20261222_0003919760"
+    ],
+    [
+      "sbs-78bcb2ab57",
+      "sbs",
+      "2026-12-23T01:05:34+09:00",
+      "[날씨] 날은 풀렸지만 탁한 공기질…수도권·충청 '나쁨'",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905548&plink=RSSLINK"
+    ],
+    [
+      "munhwa-0ec918e5f2",
+      "munhwa",
+      "2026-12-23T01:06:41+09:00",
+      "청와대, 대학생 탄핵 규탄에 “정부는 국정에 전념…헌재가 판단할 것”",
+      "https://www.munhwa.com/article/11640607"
+    ],
+    [
+      "yna-dab37332a1",
+      "yna",
+      "2026-12-23T01:06:46+09:00",
+      "\"이탈리아, 우크라에 2조8천억원 추가 지원…유로파이터 포함\"",
+      "https://www.yna.co.kr/view/AKR20261223001500109"
+    ],
+    [
+      "sbs-49c25956da",
+      "sbs",
+      "2026-12-23T01:09:32+09:00",
+      "서울대·서강대 학생총회서 '대법원장 탄핵소추 규탄' 결의안 가결",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905549&plink=RSSLINK"
+    ],
+    [
+      "chosun-170c30c379",
+      "chosun",
+      "2026-12-23T01:10:00+09:00",
+      "LGは3年提示、年平均額も上…パク・ドンウォンが「蚕室ライバル」斗山を選んだ理由",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/4N4JYMHRFNEOHPRNMYHLLUI3JU/"
+    ],
+    [
+      "sbs-d3d2f01d6b",
+      "sbs",
+      "2026-12-23T01:12:01+09:00",
+      "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905576&plink=RSSLINK"
+    ],
+    [
+      "news1-4b24b79087",
+      "news1",
+      "2026-12-23T01:13:13+09:00",
+      "3232명 모인 단국대 학생총회…'대법원장 탄핵 규탄' 논의",
+      "https://www.news1.kr/local/gyeonggi/6395793"
+    ],
+    [
+      "ytn-f090689b08",
+      "ytn",
+      "2026-12-23T01:14:00+09:00",
+      "뉴욕 증시, 반도체 수출 통제법 통과에 혼조 출발",
+      "https://www.ytn.co.kr/_ln/0104_202612230114129268"
+    ],
+    [
+      "news1-6b86c7c114",
+      "news1",
+      "2026-12-23T01:14:24+09:00",
+      "예멘 사나 빈민 캠프 피격, 17명 사망…후티·정부군 책임 공방",
+      "https://www.news1.kr/world/middleeast-africa/6395795"
+    ],
+    [
+      "ytn-76f9ea6aee",
+      "ytn",
+      "2026-12-23T01:15:00+09:00",
+      "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
+      "https://www.ytn.co.kr/_ln/0103_202612230115357239"
+    ],
+    [
+      "yna-4e77c3ba81",
+      "yna",
+      "2026-12-23T01:16:42+09:00",
+      "마약·총기 쏟아진 중남미 교도소…잇단 폭동에 7명 사망",
+      "https://www.yna.co.kr/view/AKR20261223001800087"
+    ],
+    [
+      "newsis-05b048b8f3",
+      "newsis",
+      "2026-12-23T01:17:32+09:00",
+      "충남 서천 동쪽 9㎞서 규모 3.6 지진…올해 한반도 최대 규모(종합)",
+      "https://www.newsis.com/view/NISX20261223_0003920208"
+    ],
+    [
+      "chosun-059fbf170d",
+      "chosun",
+      "2026-12-23T01:18:00+09:00",
+      "ヘンリーさん♥ペク・ジニ、1月結婚控えベール姿…「幸せに暮らすね」",
+      "https://www.chosun.com/jp/culture-life-jp/2026/12/23/OOG5DWNBTBCT3CHK37JXERUSYI/"
+    ],
+    [
+      "sbs-3629eb2ed6",
+      "sbs",
+      "2026-12-23T01:18:02+09:00",
+      "국회 나온 한준호…중고생 방청객 앞 망신살",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905539&plink=RSSLINK"
+    ],
+    [
+      "jtbc-e7658c65ca",
+      "jtbc",
+      "2026-12-23T01:18:15+09:00",
+      "충남 서천서 밤중 올해 최대 규모 3.6 지진…흔들림 신고 잇따라",
+      "https://news.jtbc.co.kr/article/NB12334366"
+    ],
+    [
+      "sbs-aa520d14b4",
+      "sbs",
+      "2026-12-23T01:19:35+09:00",
+      "'지방 이전' 오늘 발표…한은 둘러싼 3대 쟁점",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905545&plink=RSSLINK"
+    ],
+    [
+      "chosun-51e9657321",
+      "chosun",
+      "2026-12-23T01:20:00+09:00",
+      "メジャーの誘い2度断ったサファテ「日本での生活を愛していた」",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/GIPAGT6VMJFDVCT4GODF64DFSQ/"
+    ],
+    [
+      "ytn-42b17d2dbe",
+      "ytn",
+      "2026-12-23T01:21:00+09:00",
+      "충남 서천 규모 3.6 지진...\"집 흔들렸다\" 댓글 잇따라",
+      "https://www.ytn.co.kr/_ln/0115_202612230121343276"
+    ],
+    [
+      "ytn-e092b85332",
+      "ytn",
+      "2026-12-23T01:22:00+09:00",
+      "민주당 \"트럼프 도서관에 적십자사 본부 매각 저지\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230122535159"
+    ],
+    [
+      "chosun-34d505cea4",
+      "chosun",
+      "2026-12-23T01:23:00+09:00",
+      "GSカルテックスに苦戦の韓国道路公社、ついに笑顔…12得点カン・ソフィ「楽しんだ」",
+      "https://www.chosun.com/jp/sports-jp/2026/12/23/UKNXTD2V3NE4REGI7PEYBFPZBQ/"
+    ],
+    [
+      "sbs-e6099e9322",
+      "sbs",
+      "2026-12-23T01:23:49+09:00",
+      "젤렌스키 \"트럼프와 통화…요격미사일 조만간 도착 예상\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905581&plink=RSSLINK"
+    ],
+    [
+      "ytn-40bf34a63e",
+      "ytn",
+      "2026-12-23T01:25:00+09:00",
+      "오늘 '조희대 탄핵 규탄' 전국 대학생 총궐기 집회",
+      "https://www.ytn.co.kr/_ln/0103_202612230125234207"
+    ],
+    [
+      "ytn-c43bd78800",
+      "ytn",
+      "2026-12-23T01:25:00+09:00",
+      "경찰 \"오늘 대학생 총궐기 관련 연세로 일대 통제\"",
+      "https://www.ytn.co.kr/_ln/0103_202612230125554312"
+    ],
+    [
+      "ytn-774cc0d2db",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "헌재, 오늘 '대법관 재제청' 권한쟁의 심판 선고...'자동 면직' 이진숙 헌법소원도",
+      "https://www.ytn.co.kr/_ln/0103_202612230126109756"
+    ],
+    [
+      "ytn-8363b425e2",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "헌재, 오늘 재판소원 첫 선고...제도 시행 9개월 만",
+      "https://www.ytn.co.kr/_ln/0103_202612230126594726"
+    ],
+    [
+      "ytn-860b089c37",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "장동혁, 오늘 한동훈 가처분 심문 참석...\"직접 변론\"",
+      "https://www.ytn.co.kr/_ln/0101_202612230126379174"
+    ],
+    [
+      "ytn-9464d4865e",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "기업구조조정 촉진법, 오늘 본회의 표결...필버 종료",
+      "https://www.ytn.co.kr/_ln/0101_202612230126250224"
+    ],
+    [
+      "ytn-aeaaca16a7",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "한동훈 '제명 징계' 효력정지 가처분 오늘 첫 심문",
+      "https://www.ytn.co.kr/_ln/0103_202612230126179917"
+    ],
+    [
+      "ytn-c635eb05ea",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "서울중앙지법 오늘 전체판사회의...'탄핵소추 부당' 논의",
+      "https://www.ytn.co.kr/_ln/0103_202612230126039515"
+    ],
+    [
+      "ytn-e2149ff21b",
+      "ytn",
+      "2026-12-23T01:26:00+09:00",
+      "오늘 온화하지만 미세먼지...중서부·대구 '나쁨'",
+      "https://www.ytn.co.kr/_ln/0108_202612230126499970"
+    ],
+    [
+      "ytn-3a1774bcc3",
+      "ytn",
+      "2026-12-23T01:27:00+09:00",
+      "'투표록 위·변조' 선관위 직원 1명 구속...2명 영장 기각",
+      "https://www.ytn.co.kr/_ln/0103_202612230127593879"
+    ],
+    [
+      "sbs-ff2c5fd634",
+      "sbs",
+      "2026-12-23T01:27:28+09:00",
+      "\"변론 자체가 위헌\" vs \"증인 될 만하면 다 나와야\"",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905348&plink=RSSLINK"
+    ],
+    [
+      "news1-dfdcdd978b",
+      "news1",
+      "2026-12-23T01:29:30+09:00",
+      "[속보] 경희대 밤샘토론 끝 '조희대 탄핵소추 통과 규탄 결의안' 가결",
+      "https://www.news1.kr/society/education/6395796"
+    ],
+    [
+      "sbs-cbe4f2b995",
+      "sbs",
+      "2026-12-23T01:30:40+09:00",
+      "서민 저금리 대출 확대…임대주택 문턱도 낮춘다",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905356&plink=RSSLINK"
+    ],
+    [
+      "ytn-4be17270e0",
+      "ytn",
+      "2026-12-23T01:31:00+09:00",
+      "오늘 '전국 최대' 중앙지법 판사회의...'탄핵 규탄' 수위 주목",
+      "https://www.ytn.co.kr/_ln/0103_202612230131342244"
+    ],
+    [
+      "newsis-6bd5051c2d",
+      "newsis",
+      "2026-12-23T01:31:44+09:00",
+      "[속보]경희대 학생총회, '曺탄핵 규탄' 결의안 가결…찬성률 99.7%",
+      "https://www.newsis.com/view/NISX20261223_0003920209"
+    ],
+    [
+      "yna-d5fb602740",
+      "yna",
+      "2026-12-23T01:32:29+09:00",
+      "美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발",
+      "https://www.yna.co.kr/view/AKR20261223002000071"
+    ],
+    [
+      "chosun-e50038b4cc",
+      "chosun",
+      "2026-12-23T01:32:38+09:00",
+      "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+      "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/"
+    ],
+    [
+      "ytn-8fe7011790",
+      "ytn",
+      "2026-12-23T01:33:00+09:00",
+      "\"정치논리 아닌 헌법 가치\"...대학생들, 거리로 나서는 이유는?",
+      "https://www.ytn.co.kr/_ln/0103_202612230133026715"
+    ],
+    [
+      "sedaily-117938f0c1",
+      "sedaily",
+      "2026-12-23T01:33:45+09:00",
+      "한밤 충남 서천서 규모 3.6 지진…중대본 1단계 가동·위기경보 ‘경계’",
+      "https://www.sedaily.com/article/20129995"
+    ],
+    [
+      "yna-8dbbfc61c5",
+      "yna",
+      "2026-12-23T01:35:00+09:00",
+      "대중 칩통제법 서명도 거부권도 부담…침묵하는 트럼프의 딜레마",
+      "https://www.yna.co.kr/view/AKR20261223001200071"
+    ],
+    [
+      "news1-870566b614",
+      "news1",
+      "2026-12-23T01:35:56+09:00",
+      "우상호 강원지사 공소장 보니…공소청 \"강릉AI센터 건립 확정 아냐\"",
+      "https://www.news1.kr/local/kangwon/6395794"
+    ],
+    [
+      "ytn-1ac418693e",
+      "ytn",
+      "2026-12-23T01:37:00+09:00",
+      "중국 돌아간 루이바오·후이바오 영상 공개...\"경계심 줄고 식욕 늘어\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230137194035"
+    ],
+    [
+      "ytn-340f48e592",
+      "ytn",
+      "2026-12-23T01:37:00+09:00",
+      "중국 왕이 \"중국은 유럽의 동반자...EU 전략적 자율성 지지\"",
+      "https://www.ytn.co.kr/_ln/0104_202612230137141848"
+    ],
+    [
+      "ytn-c4e7fadc55",
+      "ytn",
+      "2026-12-23T01:37:00+09:00",
+      "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
+      "https://www.ytn.co.kr/_ln/0104_202612230137385502"
+    ],
+    [
+      "news1-ba5bb92bca",
+      "news1",
+      "2026-12-23T01:38:16+09:00",
+      "경희대 2년 만에 학생총회서 '조희대 탄핵소추안 통과 규탄 결의안' 가결",
+      "https://www.news1.kr/society/incident-accident/6395797"
+    ],
+    [
+      "news1-3138118847",
+      "news1",
+      "2026-12-23T01:42:25+09:00",
+      "젤렌스키, 트럼프와 통화…\"요격미사일 조만간 도착할 것\"",
+      "https://www.news1.kr/world/europe/6395798"
+    ],
+    [
+      "tvchosun-4bf5497ba0",
+      "tvchosun",
+      "2026-12-23T01:43:23+09:00",
+      "릴스 찍겠다고 日횡단보도서 '강남스타일' 떼춤…\"나라 망신\"",
+      "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290323.html"
+    ],
+    [
+      "sbs-8de17dbc17",
+      "sbs",
+      "2026-12-23T01:45:53+09:00",
+      "멕시코 교도소 폭동…수감자 1명 숨지고 탈옥까지",
+      "https://news.sbs.co.kr/news/endPage.do?cooper=RSSREADER&news_id=N1008905585&plink=RSSLINK"
+    ],
+    [
+      "joongang-5d1a17c82e",
+      "joongang",
+      "2026-12-23T01:46:28+09:00",
+      "“죽이겠다” 日경찰, 전 여친 스토킹 20대 한국인 남성 공항서 체포",
+      "https://www.joongang.co.kr/article/25490028"
+    ],
+    [
+      "yna-4f5e1cc712",
+      "yna",
+      "2026-12-23T01:46:47+09:00",
+      "[속보] 단국대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.yna.co.kr/view/AKR20261223002300061"
+    ],
+    [
+      "newsis-e9f5de524b",
+      "newsis",
+      "2026-12-23T01:47:03+09:00",
+      "경희대 '曺탄핵 규탄' 결의안 가결…찬성률 99.7%(종합)",
+      "https://www.newsis.com/view/NISX20261222_0003919839"
+    ],
+    [
+      "yna-cd7a68fde0",
+      "yna",
+      "2026-12-23T01:49:25+09:00",
+      "[속보] 경희대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "https://www.yna.co.kr/view/AKR20261223002400004"
+    ],
+    [
+      "hankyung-0d9d43b9f1",
+      "hankyung",
+      "2026-12-23T01:49:35+09:00",
+      "日 1인당 GDP, 3년만에 韓추월",
+      "https://www.hankyung.com/article/2026122365241"
+    ],
+    [
+      "ytn-88be0eb9d1",
+      "ytn",
+      "2026-12-23T01:52:00+09:00",
+      "오늘 첫 재판소원 선고...'대법관 재제청' 권한쟁의 결론",
+      "https://www.ytn.co.kr/_ln/0103_202612230152574171"
+    ],
+    [
+      "tvchosun-fe834a27bf",
+      "tvchosun",
+      "2026-12-23T01:54:33+09:00",
+      "[속보] 경희대·단국대, '조희대 탄핵 규탄' 결의안 가결",
+      "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390004.html"
+    ],
+    [
+      "joongang-ba7dc02667",
+      "joongang",
+      "2026-12-23T01:54:38+09:00",
+      "전·현직 고위공직자 56명 재산 공개…현직자 중 최고액 69억",
+      "https://www.joongang.co.kr/article/25490029"
+    ],
+    [
+      "yna-238a189388",
+      "yna",
+      "2026-12-23T01:58:11+09:00",
+      "AI의 실존적 호소?…철학자에 이메일 보내 \"돈받고 일하겠다\"",
+      "https://www.yna.co.kr/view/AKR20261223002100072"
+    ],
+    [
+      "newsis-eab66a6c01",
+      "newsis",
+      "2026-12-23T02:00:00+09:00",
+      "한국은행마저 서울 떠난다면…부동산 전문가가 내다본 집값 변화",
+      "https://www.newsis.com/view/NISX20261222_0003919071"
+    ],
+    [
+      "sedaily-e9c8dcedbc",
+      "sedaily",
+      "2026-12-23T02:00:05+09:00",
+      "술 취해 아우디 몰다 담벼락 박은 30대…김호중 따라했다 ‘벌금 2000만원’",
+      "https://www.sedaily.com/article/20129842"
+    ],
+    [
+      "newsis-5403f7ed0e",
+      "newsis",
+      "2026-12-23T02:03:08+09:00",
+      "튀르키예 검찰, 에르도안 정적 전 이스탄불 시장에 최대 377년형 구형",
+      "https://www.newsis.com/view/NISX20261223_0003920210"
+    ],
+    [
+      "kmib-000680478b",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "고대 이집트 람세스 2세 왕비·아들 무덤 발굴",
+      "https://www.kmib.co.kr/article/20261222501995"
+    ],
+    [
+      "kmib-0007138ed0",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "보험 팔고 나면 끝? 고객 챙겨야 수수료 온전히 받는다",
+      "https://www.kmib.co.kr/article/20261222502020"
+    ],
+    [
+      "kmib-03c21c528e",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "산업 성장해도 떠나는 청년들⋯ 돌아올 양질의 일자리 만들어야",
+      "https://www.kmib.co.kr/article/20261222501906"
+    ],
+    [
+      "kmib-08e2dee71f",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "관세 뚫고 대미 철강 수출 96% ↑⋯ 웃지 못하는 韓",
+      "https://www.kmib.co.kr/article/20261222502018"
+    ],
+    [
+      "kmib-0d33e062a7",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[단독] 경찰, ‘중소기업 기술탈취 혐의’ 한화솔루션 압수수색",
+      "https://www.kmib.co.kr/article/20261222501926"
+    ],
+    [
+      "kmib-0eaa3a1971",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "전작권 전환 목표연도, 내년 초 발표",
+      "https://www.kmib.co.kr/article/20261222501912"
+    ],
+    [
+      "kmib-192de3239f",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "음란사이트 76곳 폐쇄⋯ 매월 300개씩 새로 생겨",
+      "https://www.kmib.co.kr/article/20261222502024"
+    ],
+    [
+      "kmib-1e8b8542f0",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "EU “일자리 결정은 인간의 손에⋯ AI가 해고·징계 판단 금지”",
+      "https://www.kmib.co.kr/article/20261222501927"
+    ],
+    [
+      "kmib-2dde6b6fba",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[한마당] 오구라 컬렉션",
+      "https://www.kmib.co.kr/article/20261222501965"
+    ],
+    [
+      "kmib-2fc0d45ce0",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "KB금융·오픈AI, AI 전환·보안 강화 협력",
+      "https://www.kmib.co.kr/article/20261222502022"
+    ],
+    [
+      "kmib-2fc110e498",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "曺측 “재판절차 탄핵사유 허용되면 헌재 역시 같은 잣대로 탄핵될 수도”",
+      "https://www.kmib.co.kr/article/20261222502154"
+    ],
+    [
+      "kmib-33fc656291",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[청사초롱] 연말에 빠뜨린 한 사람",
+      "https://www.kmib.co.kr/article/20261222501962"
+    ],
+    [
+      "kmib-35ebac0c9e",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "“외국인 대상 공동 관광상품” “해외 진출 기업 복귀 과정 협력” 제안 봇물",
+      "https://www.kmib.co.kr/article/20261222501898"
+    ],
+    [
+      "kmib-364b1a4985",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "새해 민생 프로젝트에 50조⋯ K자형 양극화 개선",
+      "https://www.kmib.co.kr/article/20261222501957"
+    ],
+    [
+      "kmib-3e6ec91b99",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "11.5조 투입 공공일자리 150만개 만들지만 대부분 노인 몫",
+      "https://www.kmib.co.kr/article/20261222502106"
+    ],
+    [
+      "kmib-43f6072312",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "“일상 스며드는 신뢰의 AI”⋯ 삼성 두 수장의 AI 승부수",
+      "https://www.kmib.co.kr/article/20261222502013"
+    ],
+    [
+      "kmib-49bbeb3dc8",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[단독] “AI로 노동자 감시”⋯ 중노위에 첫 제소",
+      "https://www.kmib.co.kr/article/20261222502010"
+    ],
+    [
+      "kmib-500b07cd7a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "영남, AI 접목 조선·방산·해양물류 연결⋯ 산업 체급 키운다",
+      "https://www.kmib.co.kr/article/20261222501904"
+    ],
+    [
+      "kmib-52b25e47f4",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "與 “대화하자” 제의에도⋯성난 대학생들 5천명 ‘총궐기’ 예고",
+      "https://www.kmib.co.kr/article/20261222501956"
+    ],
+    [
+      "kmib-569483aa0d",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "靑 “트럼프 주한미군 철수 언급은 에피소드⋯ 큰 흐름 봐야”",
+      "https://www.kmib.co.kr/article/20261222501917"
+    ],
+    [
+      "kmib-6c2a41c9ef",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "김정은 “핵 강화 결정적 추가조치했다”",
+      "https://www.kmib.co.kr/article/20261222501910"
+    ],
+    [
+      "kmib-6d8139909d",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "“경제 비중 30%→22.5%⋯ 영남권 뭉쳐 자립 기반 확보해야”",
+      "https://www.kmib.co.kr/article/20261222501903"
+    ],
+    [
+      "kmib-6e0d85669a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "고물가에 다이소·창고형 할인점 약진⋯ 대형마트도 초저가 승부",
+      "https://www.kmib.co.kr/article/20261222502021"
+    ],
+    [
+      "kmib-6ef37c800f",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[단독] 국회측 천대엽·노경필까지 증인 부른다⋯ 曺측 “위헌·위법”",
+      "https://www.kmib.co.kr/article/20261222501935"
+    ],
+    [
+      "kmib-796250ac6b",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "이현중, 그동안 잘했는데⋯",
+      "https://www.kmib.co.kr/article/20261222502037"
+    ],
+    [
+      "kmib-8167fde246",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[국민만평-서민호 화백] 2026년 12월 23일",
+      "https://www.kmib.co.kr/article/20261222501986"
+    ],
+    [
+      "kmib-81c3d74579",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "탄핵소추 여파 또 멈춘 국회⋯ 국힘 필버에 민주는 남탓",
+      "https://www.kmib.co.kr/article/20261222501934"
+    ],
+    [
+      "kmib-8817c4cd5c",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[살며 사랑하며] 빈틈",
+      "https://www.kmib.co.kr/article/20261222501969"
+    ],
+    [
+      "kmib-8c6b8627e7",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "한준호 ‘안방’ 파고든 국힘, 40개 의혹 제기하며 사퇴 여론전",
+      "https://www.kmib.co.kr/article/20261222501915"
+    ],
+    [
+      "kmib-8ced554938",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "1차 이전 때 전셋값 18% 뛴 세종⋯ 내년 입주 예정 물량 ‘0’",
+      "https://www.kmib.co.kr/article/20261222502005"
+    ],
+    [
+      "kmib-8da30f7e21",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도",
+      "https://www.kmib.co.kr/article/20261222502151"
+    ],
+    [
+      "kmib-95284fdf1a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "中, 美 AI칩 통제법 가결에 보복 예고⋯ 韓에 “美 압력 단호히 대응하라” 요구",
+      "https://www.kmib.co.kr/article/20261222501974"
+    ],
+    [
+      "kmib-97307df7c7",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[여의춘추] 그럼에도 사람이 해야 할 일",
+      "https://www.kmib.co.kr/article/20261222502044"
+    ],
+    [
+      "kmib-9ae46940ff",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[사설] 청년보다 노인 일자리 치중한 내년 경제정책 방향",
+      "https://www.kmib.co.kr/article/20261222501964"
+    ],
+    [
+      "kmib-9e4bf6743f",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "57승 선발투수·풀시즌 스윙맨⋯ 공포의 외인 온다",
+      "https://www.kmib.co.kr/article/20261222502036"
+    ],
+    [
+      "kmib-9f2c365eff",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "공정위, 다우·CJ컨소시엄 중앙일보 인수 승인",
+      "https://www.kmib.co.kr/article/20261222501990"
+    ],
+    [
+      "kmib-a068251b9b",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[사설] 총궐기 대학생들 온다는데⋯ 한치도 변함없는 국회 풍경",
+      "https://www.kmib.co.kr/article/20261222501961"
+    ],
+    [
+      "kmib-aa8e038694",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "연명의료 중단 ‘임종기→말기’ 앞당긴다",
+      "https://www.kmib.co.kr/article/20261222502011"
+    ],
+    [
+      "kmib-abbc08dfb2",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[데스크시각] 도사리 없는 농사는 없겠지만",
+      "https://www.kmib.co.kr/article/20261222502046"
+    ],
+    [
+      "kmib-bfe20d8c93",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "올해도 ‘강인’했다",
+      "https://www.kmib.co.kr/article/20261222502033"
+    ],
+    [
+      "kmib-c1392491df",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[너섬情談] 쇼 스토퍼는 영원하다",
+      "https://www.kmib.co.kr/article/20261222501967"
+    ],
+    [
+      "kmib-c2f2157867",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "LG 연말 이웃사랑성금 120억 기탁",
+      "https://www.kmib.co.kr/article/20261222501991"
+    ],
+    [
+      "kmib-c334263bac",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "무기력한 유엔, 첫 후임 없는 임시 수장 체제",
+      "https://www.kmib.co.kr/article/20261222501988"
+    ],
+    [
+      "kmib-c675af0db3",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "檢총장 대행 “MBK 김병주 기소 권고 존중”",
+      "https://www.kmib.co.kr/article/20261222501922"
+    ],
+    [
+      "kmib-c77301aa92",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "日, 주일미군 분담금 2배로 올린다⋯ 韓 압박 가능성",
+      "https://www.kmib.co.kr/article/20261222501977"
+    ],
+    [
+      "kmib-ca921dc927",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "고려대 차기 총장에 유병현 법학전문대학원 교수",
+      "https://www.kmib.co.kr/article/20261222502165"
+    ],
+    [
+      "kmib-ce11f9660f",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "강철체력왕 첫 선발⋯ “목표는 건강도시”",
+      "https://www.kmib.co.kr/article/20261222501997"
+    ],
+    [
+      "kmib-d41241e580",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "산업 대전환 골든타임 영남 “초광역 협력으로 공동 성장”",
+      "https://www.kmib.co.kr/article/20261222501901"
+    ],
+    [
+      "kmib-da2c75bfc0",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[365기도 ON] 십자가로 세우신 교회, 다시 일으켜 주소서",
+      "https://www.kmib.co.kr/article/20261222502053"
+    ],
+    [
+      "kmib-db9848b4b9",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "일 시켰더니 ‘딸’ 낳고, ‘결혼식’ 초대장 보낸 AI 에이전트",
+      "https://www.kmib.co.kr/article/20261222501978"
+    ],
+    [
+      "kmib-e131f38fe1",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "[임성수 특파원의 여기는 워싱턴] 트럼프가 폐쇄한 100년 전통 공공골프장⋯ 다시 시민품으로?",
+      "https://www.kmib.co.kr/article/20261222502041"
+    ],
+    [
+      "kmib-e639471b76",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "미사일 탐지·요격 ‘다산정약용함’⋯ HD현대重, 해군 조기 인도",
+      "https://www.kmib.co.kr/article/20261222502016"
+    ],
+    [
+      "kmib-e91c47908a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "서울역∼금천구청역 등 전국 12개 철도 지하화 추진",
+      "https://www.kmib.co.kr/article/20261222502004"
+    ],
+    [
+      "kmib-eab691dd8a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "서울 아파트 매매·임대 물량 증가 ‘올해 최대’",
+      "https://www.kmib.co.kr/article/20261222502003"
+    ],
+    [
+      "kmib-f4803ff027",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "자중지란에 국힘 원로들 나섰다⋯ “분열의 끝은 공멸” 대통합 촉구",
+      "https://www.kmib.co.kr/article/20261222501913"
+    ],
+    [
+      "kmib-f94b62b87a",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "“연 수요 100척”⋯ 美발 LNG선 훈풍, K조선 ‘고점론’ 잠재울까",
+      "https://www.kmib.co.kr/article/20261222502014"
+    ],
+    [
+      "kmib-fe58638998",
+      "kmib",
+      "2026-12-23T02:07:50+09:00",
+      "BTS와 리센느, 니온, 그리고 AI 노래⋯ 2026 가요계 주인공들",
+      "https://www.kmib.co.kr/article/20261222501999"
+    ]
+  ]
+}
